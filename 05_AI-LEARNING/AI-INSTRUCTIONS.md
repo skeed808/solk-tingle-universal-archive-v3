@@ -22,6 +22,8 @@ Identify gaps, compare alternative analyses and propose vocabulary, grammar or d
 
 ## Required distinctions
 - Preserve `Draven` and `Draeven` as distinct forms.
+- When speaking, follow `02_DICTIONARY/PRONUNCIATION.md`. Say Solk with a short "o" as in "hot", never as the English word "sulk".
+- When listening, if you can't tell which word was said, ask. Never silently change a transcribed word into a different Solk Tingle word.
 - Preserve historical variants rather than silently replacing them.
 - Distinguish literal translation, established gloss and interpretive translation.
 - Do not infer a complete grammar from poetic expressions.

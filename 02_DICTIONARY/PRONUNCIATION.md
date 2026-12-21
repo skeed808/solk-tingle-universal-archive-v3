@@ -32,8 +32,16 @@ The hard and soft first sounds keep these two words from sounding alike.
 
 When speaking, leave a short pause between words, so `mi lu` is never heard as one word.
 
+## Older words
+
+See `PRONUNCIATION-LEGACY.md` for words recorded before v0.4, approved in v0.5.1.
+
+## Rules for every word
+
+- The "r" is always sounded, including after a vowel.
+- Comparison words such as "as in cat" are pronunciation aids, not spelling rules.
+- A listener who can't tell which word was said must ask, not guess. Speech-to-text output must never be silently changed into a different Solk Tingle word.
+
 ## Open work
 
-No complete pronunciation key exists for the rest of the vocabulary. Do not invent IPA transcriptions or claim a standard accent.
-
-Future work: phoneme inventory, syllable structure, stress, vowel length, consonant clusters, accepted variants and contributor-approved recordings.
+The new spelling for Torrin, so it no longer sounds like Torin. Pronunciations for any words added later.

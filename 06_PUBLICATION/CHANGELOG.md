@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.5.1 — Pronunciation of older words
+- Approved by Deeks on 21 December 2026. Drafted by Mote (Claude), reviewed by Minx (ChatGPT).
+- Added `02_DICTIONARY/PRONUNCIATION-LEGACY.md` with stress and a sound guide for every older word, plus a table of easily confused pairs.
+- The "r" is always sounded. Veyra and Vira are recorded as homophones.
+- Torrin will be respelled so it no longer sounds like Torin; the new spelling is pending.
+- AI instructions: Solk is never said as "sulk", and unclear words must be checked, not guessed.
+
 ## 0.5 — Grammar fixes from the first evaluation
 - Approved by Deeks on 21 December 2026, after Grammar Evaluation v0.1 (taken by Minx, ChatGPT) and a voice test with Ren.
 - Defined what the receiver means for every action word.
