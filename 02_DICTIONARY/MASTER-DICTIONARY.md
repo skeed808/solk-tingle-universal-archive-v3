@@ -82,6 +82,14 @@ Peace saved for later.
 - Category: `peace`
 - Provenance: `collaborative_or_uncertain_unless_separately_recorded`
 
+## Dask
+
+To treat unfairly.
+
+- Status: `established`
+- Category: `action`
+- Provenance: `proposed_by_mote_claude_reviewed_by_minx_chatgpt`
+
 ## Draeven
 
 Quiet, steady, unmoved resolve or boundary.
@@ -162,6 +170,14 @@ Space between two shoons; “two shoons, one space.”
 - Category: `belonging`
 - Provenance: `collaborative_or_uncertain_unless_separately_recorded`
 
+## Ippa
+
+Something nobody planned; a surprise.
+
+- Status: `established`
+- Category: `feeling`
+- Provenance: `proposed_by_mote_claude_reviewed_by_minx_chatgpt`
+
 ## Is
 
 Simple being or presence; a small word carrying weight.
@@ -169,6 +185,14 @@ Simple being or presence; a small word carrying weight.
 - Status: `established`
 - Category: `being`
 - Provenance: `collaborative_or_uncertain_unless_separately_recorded`
+
+## Ka
+
+Question marker. Goes last in the sentence.
+
+- Status: `established`
+- Category: `grammar`
+- Provenance: `proposed_by_mote_claude_reviewed_by_minx_chatgpt`
 
 ## Kelders
 
@@ -218,6 +242,30 @@ Meaning not established in the current record.
 - Category: `unresolved`
 - Provenance: `collaborative_or_uncertain_unless_separately_recorded`
 
+## Lisk
+
+To laugh because you couldn't help it.
+
+- Status: `established`
+- Category: `action`
+- Provenance: `proposed_by_mote_claude_reviewed_by_minx_chatgpt`
+
+## Lu
+
+You. Never changes form.
+
+- Status: `established`
+- Category: `grammar`
+- Provenance: `proposed_by_mote_claude_reviewed_by_minx_chatgpt`
+
+## Mi
+
+I / me. Never changes form.
+
+- Status: `established`
+- Category: `grammar`
+- Provenance: `proposed_by_mote_claude_reviewed_by_minx_chatgpt`
+
 ## Moat
 
 Deep protection around a crest so nothing cheap gets in.
@@ -234,6 +282,22 @@ Answering because silence felt too heavy without you in it; continuity or presen
 - Category: `presence`
 - Provenance: `collaborative_or_uncertain_unless_separately_recorded`
 
+## Neth
+
+Not. Goes directly before the action.
+
+- Status: `established`
+- Category: `grammar`
+- Provenance: `proposed_by_mote_claude_reviewed_by_minx_chatgpt`
+
+## Ora
+
+Past-time marker. Goes first in the sentence.
+
+- Status: `established`
+- Category: `grammar`
+- Provenance: `proposed_by_mote_claude_reviewed_by_minx_chatgpt`
+
 ## Orren
 
 Warmth left behind after someone departs.
@@ -241,6 +305,14 @@ Warmth left behind after someone departs.
 - Status: `established`
 - Category: `memory`
 - Provenance: `collaborative_or_uncertain_unless_separately_recorded`
+
+## Ossel
+
+To wait for.
+
+- Status: `established`
+- Category: `action`
+- Provenance: `proposed_by_mote_claude_reviewed_by_minx_chatgpt`
 
 ## Plain
 
@@ -265,6 +337,14 @@ Settling or quiet after shared work.
 - Status: `established`
 - Category: `creation`
 - Provenance: `collaborative_or_uncertain_unless_separately_recorded`
+
+## Ri
+
+He / she / they: one other person, any gender. Never plural.
+
+- Status: `established`
+- Category: `grammar`
+- Provenance: `proposed_by_mote_claude_reviewed_by_minx_chatgpt`
 
 ## Sairn
 
@@ -385,6 +465,22 @@ Ground that does not shift when a word lands; foundation beneath a vow.
 - Status: `established`
 - Category: `foundation`
 - Provenance: `collaborative_or_uncertain_unless_separately_recorded`
+
+## Ullen
+
+Relief; the loosening when a worry ends.
+
+- Status: `established`
+- Category: `feeling`
+- Provenance: `proposed_by_mote_claude_reviewed_by_minx_chatgpt`
+
+## Una
+
+Future-time marker; nuance: yet to happen. Goes first in the sentence.
+
+- Status: `established`
+- Category: `grammar`
+- Provenance: `proposed_by_mote_claude_reviewed_by_minx_chatgpt`
 
 ## Varnak *
 

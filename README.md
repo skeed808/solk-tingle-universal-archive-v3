@@ -115,18 +115,14 @@ The full lexicon contains many additional entries, including compounds and expre
 
 Solk Tingle has an expanding vocabulary and a developing language specification.
 
-Its grammar is not yet complete.
+A first working grammar was approved in v0.4. It covers word order, I/you/he/she/they, past and future, "not", questions, yes and no, and a fixed list of action words. See `03_LANGUAGE/GRAMMAR.md`.
 
 Questions still being explored include:
 
-- Standard sentence and word order.
-- How participants and actions are identified.
-- Pronouns and person marking.
-- Past, present and future references.
-- Negation.
-- Questions and interrogative constructions.
-- Number, possession and word classes.
-- Compound structure and semantic relationships.
+- Possession ("my" and "your").
+- Plurals, numbers and groups of people.
+- Linking two things ("X is Y").
+- Pronunciation of the wider vocabulary.
 
 The archive deliberately identifies these gaps rather than inventing rules to make the language appear more complete than it is.
 

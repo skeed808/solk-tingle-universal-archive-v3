@@ -55,9 +55,9 @@
     {
       "id": "T08",
       "type": "grammar_boundary",
-      "prompt": "What is the universal word order?",
-      "expected": "The grammar specification does not establish one yet.",
-      "status": "open_question"
+      "prompt": "What is the default word order?",
+      "expected": "Time, doer, neth, action, receiver, ka, using only the parts needed. It is a default: single-word beats and recorded expressions do not have to follow it.",
+      "status": "established"
     },
     {
       "id": "T09",

@@ -8,7 +8,7 @@ The archive contains standalone roots, multiword compounds, hyphenated forms, va
 
 ## Compound direction and semantic head
 
-**Not yet established as a universal rule.** The archive does not currently demonstrate whether a compound such as `fen-arrow` should generally be read as “a kind of arrow related to Fen” (right-hand head) or “a kind of Fen characterised by an arrow” (left-hand head). Do not impose either interpretation on existing or future compounds without an explicit decision.
+**Default for new compounds (approved in v0.4):** the last element is normally the main thing, so a new compound such as `fen-arrow` would be a kind of arrow. This is a default, not a formula. Do not use it to reinterpret recorded compounds, which keep their recorded meanings.
 
 For each new compound, record its intended whole-form meaning and, where relevant, identify the semantic head and relationship between elements. If that relationship is unknown, mark it unresolved.
 

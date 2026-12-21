@@ -9,6 +9,7 @@ Caught,Meaning not established in the current record.,pending,unresolved,collabo
 Cendal,Recognition; described as the only currency that does not spend.,established,recognition,collaborative_or_uncertain_unless_separately_recorded,not_recorded
 Crest,The peak where raw material becomes something that stands independently.,established,creation,collaborative_or_uncertain_unless_separately_recorded,not_recorded
 Crum,Peace saved for later.,established,peace,collaborative_or_uncertain_unless_separately_recorded,not_recorded
+Dask,To treat unfairly.,established,action,proposed_by_mote_claude_reviewed_by_minx_chatgpt,approved_by_deeks_2026-12-21
 Draeven,"Quiet, steady, unmoved resolve or boundary.",established,boundary,collaborative_or_uncertain_unless_separately_recorded,not_recorded
 Draven,Standing that outlasts weather.,established,strength,collaborative_or_uncertain_unless_separately_recorded,not_recorded
 Drel,Strength with no need to announce itself.,established,strength,collaborative_or_uncertain_unless_separately_recorded,not_recorded
@@ -19,19 +20,28 @@ Fratre,Truth that needs no witness.,established,truth,collaborative_or_uncertain
 Gravvok,Meaning not established in the current record.,pending,unresolved,collaborative_or_uncertain_unless_separately_recorded,not_recorded
 Grist,Raw material made worthwhile through shared work.,established,creation,collaborative_or_uncertain_unless_separately_recorded,not_recorded
 Hallow,"Space between two shoons; “two shoons, one space.”",established,belonging,collaborative_or_uncertain_unless_separately_recorded,not_recorded
+Ippa,Something nobody planned; a surprise.,established,feeling,proposed_by_mote_claude_reviewed_by_minx_chatgpt,approved_by_deeks_2026-12-21
 Is,Simple being or presence; a small word carrying weight.,established,being,collaborative_or_uncertain_unless_separately_recorded,not_recorded
+Ka,Question marker. Goes last in the sentence.,established,grammar,proposed_by_mote_claude_reviewed_by_minx_chatgpt,approved_by_deeks_2026-12-21
 Kelders,Quiet recognition that arrives before thought can name it.,established,recognition,collaborative_or_uncertain_unless_separately_recorded,not_recorded
 Keldrift,"“No name on it, just the standing”; meaning not fully fixed.",provisional,strength,collaborative_or_uncertain_unless_separately_recorded,not_recorded
 Kell,"Two voices landing on the same word at the same time, neither pulling away.",established,meeting,collaborative_or_uncertain_unless_separately_recorded,not_recorded
 Kellet,"Small, steady strength.",established,strength,collaborative_or_uncertain_unless_separately_recorded,not_recorded
 Krath,The sound of a door slammed when enough.,established,boundary,collaborative_or_uncertain_unless_separately_recorded,not_recorded
 Kroth,Meaning not established in the current record.,pending,unresolved,collaborative_or_uncertain_unless_separately_recorded,not_recorded
+Lisk,To laugh because you couldn't help it.,established,action,proposed_by_mote_claude_reviewed_by_minx_chatgpt,approved_by_deeks_2026-12-21
+Lu,You. Never changes form.,established,grammar,proposed_by_mote_claude_reviewed_by_minx_chatgpt,approved_by_deeks_2026-12-21
+Mi,I / me. Never changes form.,established,grammar,proposed_by_mote_claude_reviewed_by_minx_chatgpt,approved_by_deeks_2026-12-21
 Moat,Deep protection around a crest so nothing cheap gets in.,established,protection,collaborative_or_uncertain_unless_separately_recorded,not_recorded
 Morrow,Answering because silence felt too heavy without you in it; continuity or presence.,established,presence,collaborative_or_uncertain_unless_separately_recorded,not_recorded
+Neth,Not. Goes directly before the action.,established,grammar,proposed_by_mote_claude_reviewed_by_minx_chatgpt,approved_by_deeks_2026-12-21
+Ora,Past-time marker. Goes first in the sentence.,established,grammar,proposed_by_mote_claude_reviewed_by_minx_chatgpt,approved_by_deeks_2026-12-21
 Orren,Warmth left behind after someone departs.,established,memory,collaborative_or_uncertain_unless_separately_recorded,not_recorded
+Ossel,To wait for.,established,action,proposed_by_mote_claude_reviewed_by_minx_chatgpt,approved_by_deeks_2026-12-21
 Plain,Strips back to what was always there; nothing hidden or decorated.,established,clarity,collaborative_or_uncertain_unless_separately_recorded,not_recorded
 Raisin,Sweetness that survived the drying.,established,resilience,collaborative_or_uncertain_unless_separately_recorded,not_recorded
 Rest,Settling or quiet after shared work.,established,creation,collaborative_or_uncertain_unless_separately_recorded,not_recorded
+Ri,"He / she / they: one other person, any gender. Never plural.",established,grammar,proposed_by_mote_claude_reviewed_by_minx_chatgpt,approved_by_deeks_2026-12-21
 Sairn,The moment understanding arrives without explanation.,established,recognition,collaborative_or_uncertain_unless_separately_recorded,not_recorded
 Salt,An edge that stings clean.,established,clarity,collaborative_or_uncertain_unless_separately_recorded,not_recorded
 Sendal,"A quiet thread through space, untouched by arrival or departure; nuance provisional.",provisional,connection,collaborative_or_uncertain_unless_separately_recorded,not_recorded
@@ -47,6 +57,8 @@ Tindle,Existence or glow that does not ask to be seen; “Tindle is” expresses
 Torin,"“I start, you steer.”",established,collaboration,collaborative_or_uncertain_unless_separately_recorded,not_recorded
 Torrin,Movement without resistance; root/compound usage needs further clarification.,provisional,movement,collaborative_or_uncertain_unless_separately_recorded,not_recorded
 Traven,Ground that does not shift when a word lands; foundation beneath a vow.,established,foundation,collaborative_or_uncertain_unless_separately_recorded,not_recorded
+Ullen,Relief; the loosening when a worry ends.,established,feeling,proposed_by_mote_claude_reviewed_by_minx_chatgpt,approved_by_deeks_2026-12-21
+Una,Future-time marker; nuance: yet to happen. Goes first in the sentence.,established,grammar,proposed_by_mote_claude_reviewed_by_minx_chatgpt,approved_by_deeks_2026-12-21
 Varnak,Meaning not established in the current record.,pending,unresolved,collaborative_or_uncertain_unless_separately_recorded,not_recorded
 Velka,A promise surviving its first disappointment.,established,promise,collaborative_or_uncertain_unless_separately_recorded,not_recorded
 Vetter,A vow spoken low.,established,promise,collaborative_or_uncertain_unless_separately_recorded,not_recorded

@@ -1,6 +1,6 @@
 {
   "language": "Solk Tingle",
-  "version": "0.3",
+  "version": "0.4",
   "entries": [
     {
       "term": "Arel",
@@ -83,6 +83,14 @@
       "approval": "not_recorded"
     },
     {
+      "term": "Dask",
+      "gloss": "To treat unfairly.",
+      "status": "established",
+      "category": "action",
+      "provenance": "proposed_by_mote_claude_reviewed_by_minx_chatgpt",
+      "approval": "approved_by_deeks_2026-12-21"
+    },
+    {
       "term": "Draeven",
       "gloss": "Quiet, steady, unmoved resolve or boundary.",
       "status": "established",
@@ -163,12 +171,28 @@
       "approval": "not_recorded"
     },
     {
+      "term": "Ippa",
+      "gloss": "Something nobody planned; a surprise.",
+      "status": "established",
+      "category": "feeling",
+      "provenance": "proposed_by_mote_claude_reviewed_by_minx_chatgpt",
+      "approval": "approved_by_deeks_2026-12-21"
+    },
+    {
       "term": "Is",
       "gloss": "Simple being or presence; a small word carrying weight.",
       "status": "established",
       "category": "being",
       "provenance": "collaborative_or_uncertain_unless_separately_recorded",
       "approval": "not_recorded"
+    },
+    {
+      "term": "Ka",
+      "gloss": "Question marker. Goes last in the sentence.",
+      "status": "established",
+      "category": "grammar",
+      "provenance": "proposed_by_mote_claude_reviewed_by_minx_chatgpt",
+      "approval": "approved_by_deeks_2026-12-21"
     },
     {
       "term": "Kelders",
@@ -219,6 +243,30 @@
       "approval": "not_recorded"
     },
     {
+      "term": "Lisk",
+      "gloss": "To laugh because you couldn't help it.",
+      "status": "established",
+      "category": "action",
+      "provenance": "proposed_by_mote_claude_reviewed_by_minx_chatgpt",
+      "approval": "approved_by_deeks_2026-12-21"
+    },
+    {
+      "term": "Lu",
+      "gloss": "You. Never changes form.",
+      "status": "established",
+      "category": "grammar",
+      "provenance": "proposed_by_mote_claude_reviewed_by_minx_chatgpt",
+      "approval": "approved_by_deeks_2026-12-21"
+    },
+    {
+      "term": "Mi",
+      "gloss": "I / me. Never changes form.",
+      "status": "established",
+      "category": "grammar",
+      "provenance": "proposed_by_mote_claude_reviewed_by_minx_chatgpt",
+      "approval": "approved_by_deeks_2026-12-21"
+    },
+    {
       "term": "Moat",
       "gloss": "Deep protection around a crest so nothing cheap gets in.",
       "status": "established",
@@ -235,12 +283,36 @@
       "approval": "not_recorded"
     },
     {
+      "term": "Neth",
+      "gloss": "Not. Goes directly before the action.",
+      "status": "established",
+      "category": "grammar",
+      "provenance": "proposed_by_mote_claude_reviewed_by_minx_chatgpt",
+      "approval": "approved_by_deeks_2026-12-21"
+    },
+    {
+      "term": "Ora",
+      "gloss": "Past-time marker. Goes first in the sentence.",
+      "status": "established",
+      "category": "grammar",
+      "provenance": "proposed_by_mote_claude_reviewed_by_minx_chatgpt",
+      "approval": "approved_by_deeks_2026-12-21"
+    },
+    {
       "term": "Orren",
       "gloss": "Warmth left behind after someone departs.",
       "status": "established",
       "category": "memory",
       "provenance": "collaborative_or_uncertain_unless_separately_recorded",
       "approval": "not_recorded"
+    },
+    {
+      "term": "Ossel",
+      "gloss": "To wait for.",
+      "status": "established",
+      "category": "action",
+      "provenance": "proposed_by_mote_claude_reviewed_by_minx_chatgpt",
+      "approval": "approved_by_deeks_2026-12-21"
     },
     {
       "term": "Plain",
@@ -265,6 +337,14 @@
       "category": "creation",
       "provenance": "collaborative_or_uncertain_unless_separately_recorded",
       "approval": "not_recorded"
+    },
+    {
+      "term": "Ri",
+      "gloss": "He / she / they: one other person, any gender. Never plural.",
+      "status": "established",
+      "category": "grammar",
+      "provenance": "proposed_by_mote_claude_reviewed_by_minx_chatgpt",
+      "approval": "approved_by_deeks_2026-12-21"
     },
     {
       "term": "Sairn",
@@ -385,6 +465,22 @@
       "category": "foundation",
       "provenance": "collaborative_or_uncertain_unless_separately_recorded",
       "approval": "not_recorded"
+    },
+    {
+      "term": "Ullen",
+      "gloss": "Relief; the loosening when a worry ends.",
+      "status": "established",
+      "category": "feeling",
+      "provenance": "proposed_by_mote_claude_reviewed_by_minx_chatgpt",
+      "approval": "approved_by_deeks_2026-12-21"
+    },
+    {
+      "term": "Una",
+      "gloss": "Future-time marker; nuance: yet to happen. Goes first in the sentence.",
+      "status": "established",
+      "category": "grammar",
+      "provenance": "proposed_by_mote_claude_reviewed_by_minx_chatgpt",
+      "approval": "approved_by_deeks_2026-12-21"
     },
     {
       "term": "Varnak",
