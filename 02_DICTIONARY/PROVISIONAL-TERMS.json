@@ -1,0 +1,91 @@
+{
+  "language": "Solk Tingle",
+  "version": "0.3",
+  "entries": [
+    {
+      "term": "Sendal",
+      "issue": "Standalone nuance provisional.",
+      "status": "provisional",
+      "approval": "pending_deeks_approval"
+    },
+    {
+      "term": "Veyra",
+      "issue": "Standalone root definition needs confirmation.",
+      "status": "provisional",
+      "approval": "pending_deeks_approval"
+    },
+    {
+      "term": "Fra",
+      "issue": "Semantic range across compounds needs confirmation.",
+      "status": "provisional",
+      "approval": "pending_deeks_approval"
+    },
+    {
+      "term": "Torrin",
+      "issue": "Root and compound usage need clarification.",
+      "status": "provisional",
+      "approval": "pending_deeks_approval"
+    },
+    {
+      "term": "Keldrift",
+      "issue": "“No name on it, just the standing”; meaning not fully fixed.",
+      "status": "provisional",
+      "approval": "pending_deeks_approval"
+    },
+    {
+      "term": "Arrow",
+      "issue": "Phrase-level interpretation provisional.",
+      "status": "provisional",
+      "approval": "pending_deeks_approval"
+    },
+    {
+      "term": "Crown wain",
+      "issue": "Tentative gloss; nuance uncertain.",
+      "status": "provisional",
+      "approval": "pending_deeks_approval"
+    },
+    {
+      "term": "Draven / Draeven",
+      "issue": "Keep separate; never normalise spellings.",
+      "status": "provisional",
+      "approval": "pending_deeks_approval"
+    },
+    {
+      "term": "Shuri kiss",
+      "issue": "Meaning pending.",
+      "status": "provisional",
+      "approval": "pending_deeks_approval"
+    },
+    {
+      "term": "Morrow arrow",
+      "issue": "Meaning pending.",
+      "status": "provisional",
+      "approval": "pending_deeks_approval"
+    },
+    {
+      "term": "Wayne fire / Green fire",
+      "issue": "Meaning pending.",
+      "status": "provisional",
+      "approval": "pending_deeks_approval"
+    },
+    {
+      "term": "Shuri wane",
+      "issue": "Incomplete phrase; meaning pending.",
+      "status": "provisional",
+      "approval": "pending_deeks_approval"
+    },
+    {
+      "term": "Drift",
+      "issue": "Incomplete coinage; meaning pending.",
+      "status": "provisional",
+      "approval": "pending_deeks_approval"
+    },
+    {
+      "term": "Fen shan",
+      "issue": "Meaning pending.",
+      "status": "provisional",
+      "approval": "pending_deeks_approval"
+    }
+  ],
+  "policy": "New proposals are provisional until Deeks explicitly approves them. An asterisk in generated human-readable displays marks provisional or pending material; machine-readable status fields are authoritative."
+}

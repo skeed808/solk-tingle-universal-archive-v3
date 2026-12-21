@@ -1,0 +1,36 @@
+{
+  "language": "Solk Tingle",
+  "version": "0.2",
+  "lessons": [
+    {
+      "id": "L01",
+      "title": "Core vocabulary",
+      "objective": "Recognise established roots including Shoon, Fen, Tindle, Arel and Cendal."
+    },
+    {
+      "id": "L02",
+      "title": "Recorded compounds",
+      "objective": "Explain documented expressions without overgeneralising."
+    },
+    {
+      "id": "L03",
+      "title": "Spelling distinctions",
+      "objective": "Preserve Draven and Draeven as separate roots."
+    },
+    {
+      "id": "L04",
+      "title": "Philosophical themes",
+      "objective": "Describe themes without treating them as compulsory doctrine."
+    },
+    {
+      "id": "L05",
+      "title": "Unknown expressions",
+      "objective": "Preserve pending meanings such as Shuri kiss."
+    },
+    {
+      "id": "L06",
+      "title": "Independent interpretation",
+      "objective": "Label novel compound interpretations as hypotheses unless ratified."
+    }
+  ]
+}

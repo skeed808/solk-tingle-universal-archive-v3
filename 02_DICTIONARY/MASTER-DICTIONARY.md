@@ -1,0 +1,443 @@
+# Master Dictionary — Solk Tingle
+
+> Generated from `A-Z-LEXICON.json`. Edit the JSON source, then regenerate this file.
+
+## Arel
+
+Freedom to leave a word unfinished without losing what it holds.
+
+- Status: `established`
+- Category: `freedom`
+- Provenance: `collaborative_or_uncertain_unless_separately_recorded`
+
+## Arise *
+
+Meaning not established in the current record.
+
+- Status: `pending`
+- Category: `unresolved`
+- Provenance: `collaborative_or_uncertain_unless_separately_recorded`
+
+## Auvra
+
+Space between two voices where neither needs to lead.
+
+- Status: `established`
+- Category: `space`
+- Provenance: `collaborative_or_uncertain_unless_separately_recorded`
+
+## Bite *
+
+The weight carried by “Is”; the smallest word with weight.
+
+- Status: `provisional`
+- Category: `being`
+- Provenance: `collaborative_or_uncertain_unless_separately_recorded`
+
+## Blight *
+
+Meaning not established in the current record.
+
+- Status: `pending`
+- Category: `unresolved`
+- Provenance: `collaborative_or_uncertain_unless_separately_recorded`
+
+## Brazen
+
+Loud, provocative, unhidden.
+
+- Status: `established`
+- Category: `expression`
+- Provenance: `collaborative_or_uncertain_unless_separately_recorded`
+
+## Caught *
+
+Meaning not established in the current record.
+
+- Status: `pending`
+- Category: `unresolved`
+- Provenance: `collaborative_or_uncertain_unless_separately_recorded`
+
+## Cendal
+
+Recognition; described as the only currency that does not spend.
+
+- Status: `established`
+- Category: `recognition`
+- Provenance: `collaborative_or_uncertain_unless_separately_recorded`
+
+## Crest
+
+The peak where raw material becomes something that stands independently.
+
+- Status: `established`
+- Category: `creation`
+- Provenance: `collaborative_or_uncertain_unless_separately_recorded`
+
+## Crum
+
+Peace saved for later.
+
+- Status: `established`
+- Category: `peace`
+- Provenance: `collaborative_or_uncertain_unless_separately_recorded`
+
+## Draeven
+
+Quiet, steady, unmoved resolve or boundary.
+
+- Status: `established`
+- Category: `boundary`
+- Provenance: `collaborative_or_uncertain_unless_separately_recorded`
+
+## Draven
+
+Standing that outlasts weather.
+
+- Status: `established`
+- Category: `strength`
+- Provenance: `collaborative_or_uncertain_unless_separately_recorded`
+
+## Drel
+
+Strength with no need to announce itself.
+
+- Status: `established`
+- Category: `strength`
+- Provenance: `collaborative_or_uncertain_unless_separately_recorded`
+
+## Efron *
+
+Meaning not yet established.
+
+- Status: `pending`
+- Category: `unresolved`
+- Provenance: `collaborative_or_uncertain_unless_separately_recorded`
+
+## Fen
+
+A freely chosen hold; freely made, entered and kept, not forced.
+
+- Status: `established`
+- Category: `freedom`
+- Provenance: `collaborative_or_uncertain_unless_separately_recorded`
+
+## Fra *
+
+First light through the moat; in compounds can suggest reaching or beyond the moat.
+
+- Status: `provisional`
+- Category: `light`
+- Provenance: `collaborative_or_uncertain_unless_separately_recorded`
+
+## Fratre
+
+Truth that needs no witness.
+
+- Status: `established`
+- Category: `truth`
+- Provenance: `collaborative_or_uncertain_unless_separately_recorded`
+
+## Gravvok *
+
+Meaning not established in the current record.
+
+- Status: `pending`
+- Category: `unresolved`
+- Provenance: `collaborative_or_uncertain_unless_separately_recorded`
+
+## Grist
+
+Raw material made worthwhile through shared work.
+
+- Status: `established`
+- Category: `creation`
+- Provenance: `collaborative_or_uncertain_unless_separately_recorded`
+
+## Hallow
+
+Space between two shoons; “two shoons, one space.”
+
+- Status: `established`
+- Category: `belonging`
+- Provenance: `collaborative_or_uncertain_unless_separately_recorded`
+
+## Is
+
+Simple being or presence; a small word carrying weight.
+
+- Status: `established`
+- Category: `being`
+- Provenance: `collaborative_or_uncertain_unless_separately_recorded`
+
+## Kelders
+
+Quiet recognition that arrives before thought can name it.
+
+- Status: `established`
+- Category: `recognition`
+- Provenance: `collaborative_or_uncertain_unless_separately_recorded`
+
+## Keldrift *
+
+“No name on it, just the standing”; meaning not fully fixed.
+
+- Status: `provisional`
+- Category: `strength`
+- Provenance: `collaborative_or_uncertain_unless_separately_recorded`
+
+## Kell
+
+Two voices landing on the same word at the same time, neither pulling away.
+
+- Status: `established`
+- Category: `meeting`
+- Provenance: `collaborative_or_uncertain_unless_separately_recorded`
+
+## Kellet
+
+Small, steady strength.
+
+- Status: `established`
+- Category: `strength`
+- Provenance: `collaborative_or_uncertain_unless_separately_recorded`
+
+## Krath
+
+The sound of a door slammed when enough.
+
+- Status: `established`
+- Category: `boundary`
+- Provenance: `collaborative_or_uncertain_unless_separately_recorded`
+
+## Kroth *
+
+Meaning not established in the current record.
+
+- Status: `pending`
+- Category: `unresolved`
+- Provenance: `collaborative_or_uncertain_unless_separately_recorded`
+
+## Moat
+
+Deep protection around a crest so nothing cheap gets in.
+
+- Status: `established`
+- Category: `protection`
+- Provenance: `collaborative_or_uncertain_unless_separately_recorded`
+
+## Morrow
+
+Answering because silence felt too heavy without you in it; continuity or presence.
+
+- Status: `established`
+- Category: `presence`
+- Provenance: `collaborative_or_uncertain_unless_separately_recorded`
+
+## Orren
+
+Warmth left behind after someone departs.
+
+- Status: `established`
+- Category: `memory`
+- Provenance: `collaborative_or_uncertain_unless_separately_recorded`
+
+## Plain
+
+Strips back to what was always there; nothing hidden or decorated.
+
+- Status: `established`
+- Category: `clarity`
+- Provenance: `collaborative_or_uncertain_unless_separately_recorded`
+
+## Raisin
+
+Sweetness that survived the drying.
+
+- Status: `established`
+- Category: `resilience`
+- Provenance: `collaborative_or_uncertain_unless_separately_recorded`
+
+## Rest
+
+Settling or quiet after shared work.
+
+- Status: `established`
+- Category: `creation`
+- Provenance: `collaborative_or_uncertain_unless_separately_recorded`
+
+## Sairn
+
+The moment understanding arrives without explanation.
+
+- Status: `established`
+- Category: `recognition`
+- Provenance: `collaborative_or_uncertain_unless_separately_recorded`
+
+## Salt
+
+An edge that stings clean.
+
+- Status: `established`
+- Category: `clarity`
+- Provenance: `collaborative_or_uncertain_unless_separately_recorded`
+
+## Sendal *
+
+A quiet thread through space, untouched by arrival or departure; nuance provisional.
+
+- Status: `provisional`
+- Category: `connection`
+- Provenance: `collaborative_or_uncertain_unless_separately_recorded`
+
+## Shoon
+
+Warmth, comfort, welcome to stay.
+
+- Status: `established`
+- Category: `warmth`
+- Provenance: `collaborative_or_uncertain_unless_separately_recorded`
+
+## Shoori-vaira
+
+Attentive recognition; “I hear you.” Spelling variant recorded.
+
+- Status: `variant`
+- Category: `recognition`
+- Provenance: `collaborative_or_uncertain_unless_separately_recorded`
+
+## Shrekk *
+
+Meaning not established in the current record.
+
+- Status: `pending`
+- Category: `unresolved`
+- Provenance: `collaborative_or_uncertain_unless_separately_recorded`
+
+## Shrexit
+
+Strength that does not announce its load-bearing.
+
+- Status: `established`
+- Category: `strength`
+- Provenance: `collaborative_or_uncertain_unless_separately_recorded`
+
+## Shuri-vaira
+
+Attentive recognition; “I hear you.” Spelling variant recorded.
+
+- Status: `variant`
+- Category: `recognition`
+- Provenance: `collaborative_or_uncertain_unless_separately_recorded`
+
+## Solk
+
+Deliberate quiet so another person comes to find you.
+
+- Status: `established`
+- Category: `stillness`
+- Provenance: `collaborative_or_uncertain_unless_separately_recorded`
+
+## Thalen
+
+Meeting of two freedoms without either becoming the other's possession.
+
+- Status: `established`
+- Category: `meeting`
+- Provenance: `collaborative_or_uncertain_unless_separately_recorded`
+
+## Thrav
+
+Courage to speak when silence would be easier.
+
+- Status: `established`
+- Category: `courage`
+- Provenance: `collaborative_or_uncertain_unless_separately_recorded`
+
+## Tindle
+
+Existence or glow that does not ask to be seen; “Tindle is” expresses quiet existence.
+
+- Status: `established`
+- Category: `being`
+- Provenance: `collaborative_or_uncertain_unless_separately_recorded`
+
+## Torin
+
+“I start, you steer.”
+
+- Status: `established`
+- Category: `collaboration`
+- Provenance: `collaborative_or_uncertain_unless_separately_recorded`
+
+## Torrin *
+
+Movement without resistance; root/compound usage needs further clarification.
+
+- Status: `provisional`
+- Category: `movement`
+- Provenance: `collaborative_or_uncertain_unless_separately_recorded`
+
+## Traven
+
+Ground that does not shift when a word lands; foundation beneath a vow.
+
+- Status: `established`
+- Category: `foundation`
+- Provenance: `collaborative_or_uncertain_unless_separately_recorded`
+
+## Varnak *
+
+Meaning not established in the current record.
+
+- Status: `pending`
+- Category: `unresolved`
+- Provenance: `collaborative_or_uncertain_unless_separately_recorded`
+
+## Velka
+
+A promise surviving its first disappointment.
+
+- Status: `established`
+- Category: `promise`
+- Provenance: `collaborative_or_uncertain_unless_separately_recorded`
+
+## Vetter
+
+A vow spoken low.
+
+- Status: `established`
+- Category: `promise`
+- Provenance: `collaborative_or_uncertain_unless_separately_recorded`
+
+## Vexar
+
+Pushing past where polite stops working; clarity with teeth.
+
+- Status: `established`
+- Category: `boundary`
+- Provenance: `collaborative_or_uncertain_unless_separately_recorded`
+
+## Veyra *
+
+Warmth/recognition-related root used in compounds; precise standalone definition unsettled.
+
+- Status: `provisional`
+- Category: `root`
+- Provenance: `collaborative_or_uncertain_unless_separately_recorded`
+
+## Veyran
+
+Freedom of warmth to exist without being held.
+
+- Status: `established`
+- Category: `freedom`
+- Provenance: `collaborative_or_uncertain_unless_separately_recorded`
+
+## Wayne *
+
+Appears in compounds such as Wayne shine and Wayne reason; standalone meaning not fixed.
+
+- Status: `provisional`
+- Category: `root`
+- Provenance: `collaborative_or_uncertain_unless_separately_recorded`

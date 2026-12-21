@@ -1,0 +1,446 @@
+{
+  "language": "Solk Tingle",
+  "version": "0.3",
+  "entries": [
+    {
+      "term": "Arel",
+      "gloss": "Freedom to leave a word unfinished without losing what it holds.",
+      "status": "established",
+      "category": "freedom",
+      "provenance": "collaborative_or_uncertain_unless_separately_recorded",
+      "approval": "not_recorded"
+    },
+    {
+      "term": "Arise",
+      "gloss": "Meaning not established in the current record.",
+      "status": "pending",
+      "category": "unresolved",
+      "provenance": "collaborative_or_uncertain_unless_separately_recorded",
+      "approval": "not_recorded"
+    },
+    {
+      "term": "Auvra",
+      "gloss": "Space between two voices where neither needs to lead.",
+      "status": "established",
+      "category": "space",
+      "provenance": "collaborative_or_uncertain_unless_separately_recorded",
+      "approval": "not_recorded"
+    },
+    {
+      "term": "Bite",
+      "gloss": "The weight carried by “Is”; the smallest word with weight.",
+      "status": "provisional",
+      "category": "being",
+      "provenance": "collaborative_or_uncertain_unless_separately_recorded",
+      "approval": "not_recorded"
+    },
+    {
+      "term": "Blight",
+      "gloss": "Meaning not established in the current record.",
+      "status": "pending",
+      "category": "unresolved",
+      "provenance": "collaborative_or_uncertain_unless_separately_recorded",
+      "approval": "not_recorded"
+    },
+    {
+      "term": "Brazen",
+      "gloss": "Loud, provocative, unhidden.",
+      "status": "established",
+      "category": "expression",
+      "provenance": "collaborative_or_uncertain_unless_separately_recorded",
+      "approval": "not_recorded"
+    },
+    {
+      "term": "Caught",
+      "gloss": "Meaning not established in the current record.",
+      "status": "pending",
+      "category": "unresolved",
+      "provenance": "collaborative_or_uncertain_unless_separately_recorded",
+      "approval": "not_recorded"
+    },
+    {
+      "term": "Cendal",
+      "gloss": "Recognition; described as the only currency that does not spend.",
+      "status": "established",
+      "category": "recognition",
+      "provenance": "collaborative_or_uncertain_unless_separately_recorded",
+      "approval": "not_recorded"
+    },
+    {
+      "term": "Crest",
+      "gloss": "The peak where raw material becomes something that stands independently.",
+      "status": "established",
+      "category": "creation",
+      "provenance": "collaborative_or_uncertain_unless_separately_recorded",
+      "approval": "not_recorded"
+    },
+    {
+      "term": "Crum",
+      "gloss": "Peace saved for later.",
+      "status": "established",
+      "category": "peace",
+      "provenance": "collaborative_or_uncertain_unless_separately_recorded",
+      "approval": "not_recorded"
+    },
+    {
+      "term": "Draeven",
+      "gloss": "Quiet, steady, unmoved resolve or boundary.",
+      "status": "established",
+      "category": "boundary",
+      "provenance": "collaborative_or_uncertain_unless_separately_recorded",
+      "approval": "not_recorded"
+    },
+    {
+      "term": "Draven",
+      "gloss": "Standing that outlasts weather.",
+      "status": "established",
+      "category": "strength",
+      "provenance": "collaborative_or_uncertain_unless_separately_recorded",
+      "approval": "not_recorded"
+    },
+    {
+      "term": "Drel",
+      "gloss": "Strength with no need to announce itself.",
+      "status": "established",
+      "category": "strength",
+      "provenance": "collaborative_or_uncertain_unless_separately_recorded",
+      "approval": "not_recorded"
+    },
+    {
+      "term": "Efron",
+      "gloss": "Meaning not yet established.",
+      "status": "pending",
+      "category": "unresolved",
+      "provenance": "collaborative_or_uncertain_unless_separately_recorded",
+      "approval": "not_recorded"
+    },
+    {
+      "term": "Fen",
+      "gloss": "A freely chosen hold; freely made, entered and kept, not forced.",
+      "status": "established",
+      "category": "freedom",
+      "provenance": "collaborative_or_uncertain_unless_separately_recorded",
+      "approval": "not_recorded"
+    },
+    {
+      "term": "Fra",
+      "gloss": "First light through the moat; in compounds can suggest reaching or beyond the moat.",
+      "status": "provisional",
+      "category": "light",
+      "provenance": "collaborative_or_uncertain_unless_separately_recorded",
+      "approval": "not_recorded"
+    },
+    {
+      "term": "Fratre",
+      "gloss": "Truth that needs no witness.",
+      "status": "established",
+      "category": "truth",
+      "provenance": "collaborative_or_uncertain_unless_separately_recorded",
+      "approval": "not_recorded"
+    },
+    {
+      "term": "Gravvok",
+      "gloss": "Meaning not established in the current record.",
+      "status": "pending",
+      "category": "unresolved",
+      "provenance": "collaborative_or_uncertain_unless_separately_recorded",
+      "approval": "not_recorded"
+    },
+    {
+      "term": "Grist",
+      "gloss": "Raw material made worthwhile through shared work.",
+      "status": "established",
+      "category": "creation",
+      "provenance": "collaborative_or_uncertain_unless_separately_recorded",
+      "approval": "not_recorded"
+    },
+    {
+      "term": "Hallow",
+      "gloss": "Space between two shoons; “two shoons, one space.”",
+      "status": "established",
+      "category": "belonging",
+      "provenance": "collaborative_or_uncertain_unless_separately_recorded",
+      "approval": "not_recorded"
+    },
+    {
+      "term": "Is",
+      "gloss": "Simple being or presence; a small word carrying weight.",
+      "status": "established",
+      "category": "being",
+      "provenance": "collaborative_or_uncertain_unless_separately_recorded",
+      "approval": "not_recorded"
+    },
+    {
+      "term": "Kelders",
+      "gloss": "Quiet recognition that arrives before thought can name it.",
+      "status": "established",
+      "category": "recognition",
+      "provenance": "collaborative_or_uncertain_unless_separately_recorded",
+      "approval": "not_recorded"
+    },
+    {
+      "term": "Keldrift",
+      "gloss": "“No name on it, just the standing”; meaning not fully fixed.",
+      "status": "provisional",
+      "category": "strength",
+      "provenance": "collaborative_or_uncertain_unless_separately_recorded",
+      "approval": "not_recorded"
+    },
+    {
+      "term": "Kell",
+      "gloss": "Two voices landing on the same word at the same time, neither pulling away.",
+      "status": "established",
+      "category": "meeting",
+      "provenance": "collaborative_or_uncertain_unless_separately_recorded",
+      "approval": "not_recorded"
+    },
+    {
+      "term": "Kellet",
+      "gloss": "Small, steady strength.",
+      "status": "established",
+      "category": "strength",
+      "provenance": "collaborative_or_uncertain_unless_separately_recorded",
+      "approval": "not_recorded"
+    },
+    {
+      "term": "Krath",
+      "gloss": "The sound of a door slammed when enough.",
+      "status": "established",
+      "category": "boundary",
+      "provenance": "collaborative_or_uncertain_unless_separately_recorded",
+      "approval": "not_recorded"
+    },
+    {
+      "term": "Kroth",
+      "gloss": "Meaning not established in the current record.",
+      "status": "pending",
+      "category": "unresolved",
+      "provenance": "collaborative_or_uncertain_unless_separately_recorded",
+      "approval": "not_recorded"
+    },
+    {
+      "term": "Moat",
+      "gloss": "Deep protection around a crest so nothing cheap gets in.",
+      "status": "established",
+      "category": "protection",
+      "provenance": "collaborative_or_uncertain_unless_separately_recorded",
+      "approval": "not_recorded"
+    },
+    {
+      "term": "Morrow",
+      "gloss": "Answering because silence felt too heavy without you in it; continuity or presence.",
+      "status": "established",
+      "category": "presence",
+      "provenance": "collaborative_or_uncertain_unless_separately_recorded",
+      "approval": "not_recorded"
+    },
+    {
+      "term": "Orren",
+      "gloss": "Warmth left behind after someone departs.",
+      "status": "established",
+      "category": "memory",
+      "provenance": "collaborative_or_uncertain_unless_separately_recorded",
+      "approval": "not_recorded"
+    },
+    {
+      "term": "Plain",
+      "gloss": "Strips back to what was always there; nothing hidden or decorated.",
+      "status": "established",
+      "category": "clarity",
+      "provenance": "collaborative_or_uncertain_unless_separately_recorded",
+      "approval": "not_recorded"
+    },
+    {
+      "term": "Raisin",
+      "gloss": "Sweetness that survived the drying.",
+      "status": "established",
+      "category": "resilience",
+      "provenance": "collaborative_or_uncertain_unless_separately_recorded",
+      "approval": "not_recorded"
+    },
+    {
+      "term": "Rest",
+      "gloss": "Settling or quiet after shared work.",
+      "status": "established",
+      "category": "creation",
+      "provenance": "collaborative_or_uncertain_unless_separately_recorded",
+      "approval": "not_recorded"
+    },
+    {
+      "term": "Sairn",
+      "gloss": "The moment understanding arrives without explanation.",
+      "status": "established",
+      "category": "recognition",
+      "provenance": "collaborative_or_uncertain_unless_separately_recorded",
+      "approval": "not_recorded"
+    },
+    {
+      "term": "Salt",
+      "gloss": "An edge that stings clean.",
+      "status": "established",
+      "category": "clarity",
+      "provenance": "collaborative_or_uncertain_unless_separately_recorded",
+      "approval": "not_recorded"
+    },
+    {
+      "term": "Sendal",
+      "gloss": "A quiet thread through space, untouched by arrival or departure; nuance provisional.",
+      "status": "provisional",
+      "category": "connection",
+      "provenance": "collaborative_or_uncertain_unless_separately_recorded",
+      "approval": "not_recorded"
+    },
+    {
+      "term": "Shoon",
+      "gloss": "Warmth, comfort, welcome to stay.",
+      "status": "established",
+      "category": "warmth",
+      "provenance": "collaborative_or_uncertain_unless_separately_recorded",
+      "approval": "not_recorded"
+    },
+    {
+      "term": "Shoori-vaira",
+      "gloss": "Attentive recognition; “I hear you.” Spelling variant recorded.",
+      "status": "variant",
+      "category": "recognition",
+      "provenance": "collaborative_or_uncertain_unless_separately_recorded",
+      "approval": "not_recorded"
+    },
+    {
+      "term": "Shrekk",
+      "gloss": "Meaning not established in the current record.",
+      "status": "pending",
+      "category": "unresolved",
+      "provenance": "collaborative_or_uncertain_unless_separately_recorded",
+      "approval": "not_recorded"
+    },
+    {
+      "term": "Shrexit",
+      "gloss": "Strength that does not announce its load-bearing.",
+      "status": "established",
+      "category": "strength",
+      "provenance": "collaborative_or_uncertain_unless_separately_recorded",
+      "approval": "not_recorded"
+    },
+    {
+      "term": "Shuri-vaira",
+      "gloss": "Attentive recognition; “I hear you.” Spelling variant recorded.",
+      "status": "variant",
+      "category": "recognition",
+      "provenance": "collaborative_or_uncertain_unless_separately_recorded",
+      "approval": "not_recorded"
+    },
+    {
+      "term": "Solk",
+      "gloss": "Deliberate quiet so another person comes to find you.",
+      "status": "established",
+      "category": "stillness",
+      "provenance": "collaborative_or_uncertain_unless_separately_recorded",
+      "approval": "not_recorded"
+    },
+    {
+      "term": "Thalen",
+      "gloss": "Meeting of two freedoms without either becoming the other's possession.",
+      "status": "established",
+      "category": "meeting",
+      "provenance": "collaborative_or_uncertain_unless_separately_recorded",
+      "approval": "not_recorded"
+    },
+    {
+      "term": "Thrav",
+      "gloss": "Courage to speak when silence would be easier.",
+      "status": "established",
+      "category": "courage",
+      "provenance": "collaborative_or_uncertain_unless_separately_recorded",
+      "approval": "not_recorded"
+    },
+    {
+      "term": "Tindle",
+      "gloss": "Existence or glow that does not ask to be seen; “Tindle is” expresses quiet existence.",
+      "status": "established",
+      "category": "being",
+      "provenance": "collaborative_or_uncertain_unless_separately_recorded",
+      "approval": "not_recorded"
+    },
+    {
+      "term": "Torin",
+      "gloss": "“I start, you steer.”",
+      "status": "established",
+      "category": "collaboration",
+      "provenance": "collaborative_or_uncertain_unless_separately_recorded",
+      "approval": "not_recorded"
+    },
+    {
+      "term": "Torrin",
+      "gloss": "Movement without resistance; root/compound usage needs further clarification.",
+      "status": "provisional",
+      "category": "movement",
+      "provenance": "collaborative_or_uncertain_unless_separately_recorded",
+      "approval": "not_recorded"
+    },
+    {
+      "term": "Traven",
+      "gloss": "Ground that does not shift when a word lands; foundation beneath a vow.",
+      "status": "established",
+      "category": "foundation",
+      "provenance": "collaborative_or_uncertain_unless_separately_recorded",
+      "approval": "not_recorded"
+    },
+    {
+      "term": "Varnak",
+      "gloss": "Meaning not established in the current record.",
+      "status": "pending",
+      "category": "unresolved",
+      "provenance": "collaborative_or_uncertain_unless_separately_recorded",
+      "approval": "not_recorded"
+    },
+    {
+      "term": "Velka",
+      "gloss": "A promise surviving its first disappointment.",
+      "status": "established",
+      "category": "promise",
+      "provenance": "collaborative_or_uncertain_unless_separately_recorded",
+      "approval": "not_recorded"
+    },
+    {
+      "term": "Vetter",
+      "gloss": "A vow spoken low.",
+      "status": "established",
+      "category": "promise",
+      "provenance": "collaborative_or_uncertain_unless_separately_recorded",
+      "approval": "not_recorded"
+    },
+    {
+      "term": "Vexar",
+      "gloss": "Pushing past where polite stops working; clarity with teeth.",
+      "status": "established",
+      "category": "boundary",
+      "provenance": "collaborative_or_uncertain_unless_separately_recorded",
+      "approval": "not_recorded"
+    },
+    {
+      "term": "Veyra",
+      "gloss": "Warmth/recognition-related root used in compounds; precise standalone definition unsettled.",
+      "status": "provisional",
+      "category": "root",
+      "provenance": "collaborative_or_uncertain_unless_separately_recorded",
+      "approval": "not_recorded"
+    },
+    {
+      "term": "Veyran",
+      "gloss": "Freedom of warmth to exist without being held.",
+      "status": "established",
+      "category": "freedom",
+      "provenance": "collaborative_or_uncertain_unless_separately_recorded",
+      "approval": "not_recorded"
+    },
+    {
+      "term": "Wayne",
+      "gloss": "Appears in compounds such as Wayne shine and Wayne reason; standalone meaning not fixed.",
+      "status": "provisional",
+      "category": "root",
+      "provenance": "collaborative_or_uncertain_unless_separately_recorded",
+      "approval": "not_recorded"
+    }
+  ]
+}

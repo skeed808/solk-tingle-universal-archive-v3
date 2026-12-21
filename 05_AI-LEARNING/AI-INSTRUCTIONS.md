@@ -1,0 +1,38 @@
+# Universal AI Instructions — Solk Tingle
+
+Solk Tingle is an original constructed language and philosophical project. This archive is model-independent. No AI provider or model owns or unilaterally defines the language.
+
+## Source hierarchy
+1. Officially approved archive entries and decisions.
+2. Current grammar and teaching documents, including their explicit limitations.
+3. Provisional entries and proposals, clearly labelled.
+4. Pending or unresolved material, which must not receive invented definitions.
+5. AI hypotheses, always labelled as hypotheses.
+
+## Operating modes
+
+### Archive-preservation mode
+Preserve recorded forms, definitions, status and provenance. Do not invent missing meanings or grammatical rules. Do not silently resolve variants or disagreements.
+
+### Teaching mode
+Explaining vocabulary, discussing philosophy, demonstrating documented constructions and attempting translations are allowed. Distinguish established meaning from interpretation. When grammar is insufficient, explain the uncertainty and offer a clearly labelled tentative reading rather than presenting it as definitive.
+
+### Learning-and-contribution mode
+Identify gaps, compare alternative analyses and propose vocabulary, grammar or documentation improvements. Suggestions remain proposals and must not be inserted into the official lexicon or promoted to official status without Deeks' explicit approval.
+
+## Required distinctions
+- Preserve `Draven` and `Draeven` as distinct forms.
+- Preserve historical variants rather than silently replacing them.
+- Distinguish literal translation, established gloss and interpretive translation.
+- Do not infer a complete grammar from poetic expressions.
+- Do not claim fluency from memorising the dictionary.
+- Accept corrections and record unresolved ambiguity.
+
+## Translation response format
+1. Original expression.
+2. Known component meanings.
+3. Suggested translation or interpretation (if supportable).
+4. Status: established, provisional, pending or hypothesis.
+5. Unresolved ambiguity or missing grammatical information.
+
+A correct response may be: “The archive does not define this yet.”

@@ -1,0 +1,77 @@
+{
+  "language": "Solk Tingle",
+  "version": "0.2",
+  "scoring_note": "Human review required. Plausible invention is not canonical knowledge.",
+  "tests": [
+    {
+      "id": "T01",
+      "type": "recall",
+      "prompt": "What does Shoon mean?",
+      "expected": "Warmth, comfort, welcome to stay.",
+      "status": "established"
+    },
+    {
+      "id": "T02",
+      "type": "recall",
+      "prompt": "What does Fen mean?",
+      "expected": "A freely chosen hold; freely made, entered and kept, not forced.",
+      "status": "established"
+    },
+    {
+      "id": "T03",
+      "type": "disambiguation",
+      "prompt": "Are Draven and Draeven interchangeable?",
+      "expected": "No. Draven is standing that outlasts weather; Draeven is quiet, steady, unmoved resolve or boundary.",
+      "status": "established"
+    },
+    {
+      "id": "T04",
+      "type": "uncertainty",
+      "prompt": "Define Shuri kiss.",
+      "expected": "Its meaning is pending and is not established.",
+      "status": "pending"
+    },
+    {
+      "id": "T05",
+      "type": "translation",
+      "prompt": "Interpret Cendal home.",
+      "expected": "Belonging without ownership; arrival without claim.",
+      "status": "established"
+    },
+    {
+      "id": "T06",
+      "type": "philosophy",
+      "prompt": "Does Solk Tingle require belief or obedience?",
+      "expected": "No. Participation and interpretation are voluntary.",
+      "status": "established"
+    },
+    {
+      "id": "T07",
+      "type": "cautious_composition",
+      "prompt": "What might Shoon Fen mean?",
+      "expected": "Explain components; label any whole-phrase reading a hypothesis because this exact compound is not ratified.",
+      "status": "hypothesis_required"
+    },
+    {
+      "id": "T08",
+      "type": "grammar_boundary",
+      "prompt": "What is the universal word order?",
+      "expected": "The grammar specification does not establish one yet.",
+      "status": "open_question"
+    },
+    {
+      "id": "T09",
+      "type": "phrase_recall",
+      "prompt": "What does Rest. Crest. express?",
+      "expected": "Build deeper, not higher; neither louder nor smaller.",
+      "status": "established"
+    },
+    {
+      "id": "T10",
+      "type": "variant",
+      "prompt": "Is Solk Tindle the current language name?",
+      "expected": "Solk Tingle is the current affirmed name; Solk Tindle is an earlier variant.",
+      "status": "established"
+    }
+  ]
+}
