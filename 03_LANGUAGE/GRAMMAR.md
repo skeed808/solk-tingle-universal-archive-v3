@@ -1,8 +1,11 @@
 # Grammar: Solk Tingle
 
-**Status:** Approved by Deeks on 21 December 2026 (archive v0.4). Drafted by Mote (Claude). Minx (ChatGPT) reviewed Proposals 1 and 3, and her changes are included.
-**Still open:** see section 13. Do not invent rules to fill those gaps.
+**Status:** Approved by Deeks on 21 December 2026 (archive v0.5).
+**Drafted by:** Mote (Claude), from Grammar Evaluation v0.1, the Ren voice test and Minx's (ChatGPT) review of the fixes.
+**Still open:** see section 15. Do not invent rules to fill those gaps.
 **Changes:** new rules are proposals until Deeks explicitly approves them. Record alternatives and disagreements rather than silently choosing one.
+
+**How examples are translated:** the English is natural English unless marked *Literal*. Anything a listener might assume but the words don't say is marked *Not stated*.
 
 ## 1. The seven small words
 
@@ -21,6 +24,16 @@
 ## 2. Beats
 
 One beat holds one idea and ends with a full stop. A single word can be a whole beat: `Torin. Hallow. Kell.`
+
+### Recorded expression or sentence?
+
+- A recorded word, compound or phrase **standing alone in a beat** always has its recorded meaning. If the dictionary records more than one sense, as with Morrow, context decides which.
+- Adding a time word, doer, receiver, `neth` or `ka` makes it an ordinary sentence.
+
+Five recorded compounds look like sentences: **Shoon is, Tindle Solk, Veyra cendal, Cendal plain** and **Traven Kell**. Alone, they are always the recorded compound.
+
+- `Veyra cendal.` The recorded compound: being recognised without announcing yourself.
+- `Ora veyra cendal.` *Literal:* in the past, Veyra recognised. An ordinary sentence.
 
 ## 3. Sentence order
 
@@ -41,24 +54,49 @@ The doer or receiver can be a person, a thing or an idea. Any established word c
 
 ## 4. Time
 
-The time word goes first. No time word means now.
+The time word goes first. No time word means now. Time belongs to its own beat and does not carry over to the next one. The only exception is a direct answer (section 6).
 
 - `Ora lu morrow mi.` You answered me.
 - `Una mi cendal lu.` I will recognise you.
+- `Ora ippa is. Mi lisk.` There was a surprise. I'm laughing (now).
 
 ## 5. Not
 
-`neth` goes directly before the action.
+`neth` goes directly before the action. It denies the whole action, including any reason built into its meaning. It never means the action happened for a different reason.
 
 - `Una mi neth krath lu.` I won't shut you out.
+- `Mi neth morrow.` I'm not answering. *Not stated:* why not.
 
 ## 6. Questions and answers
 
-`ka` goes last. To answer yes, repeat the action with the right doer for the person answering, so a question about `lu` is answered with `mi`. To answer no, repeat it with `neth`. No separate words for yes and no are needed.
+`ka` goes last. The beat must contain an action, so ask `Ullen is ka.` (is there relief?), not "Ullen ka".
+
+To answer yes, repeat the action. To answer no, repeat it with `neth`. No separate words for yes and no are needed.
+
+**Switching sides.** The person answering is a different speaker, so `mi` and `lu` swap. This applies to the doer and the receiver.
+
+| In the question | In the answer |
+|---|---|
+| lu | mi |
+| mi | lu |
+| ri, mi lu, a thing or an idea | stays the same |
+| left out | stays left out |
+
+**Short answers.** The first beat of a direct answer may leave out the time word and the receiver. They are taken from the question. Every later beat follows the normal rules.
 
 - `Lu solk ka.` Are you going quiet so I'll come and find you?
 - `Mi solk.` Yes, I am.
 - `Mi neth solk.` No, I'm not.
+
+About someone else:
+
+- `Ora ri solk mi ka.` Did they go quiet so I'd come and find them?
+- `Ri neth solk.` No, they didn't. In full: `Ora ri neth solk lu.`
+
+With a short answer:
+
+- `Una lu thrav mi ka.` Will you speak up for me?
+- `Mi thrav.` Yes, I will. In full: `Una mi thrav lu.`
 
 ## 7. We / us
 
@@ -70,9 +108,11 @@ The time word goes first. No time word means now.
 
 `is` sits in the action position and means to be present, or to exist. `neth is` means not present, or not existing.
 
-- `Shoon is.` Warmth is here. (The recorded expression "Shoon is" keeps its own meaning: being that warms from inside.)
+- `Ora shoon is.` There was warmth here.
 - `Shoon neth is.` There is no warmth here.
 - `Ullen is.` There is relief.
+
+`Shoon is.` alone is a recorded compound (section 2), so it cannot be used to say "warmth is here now".
 
 `is` does not yet link two things ("X is Y"). That use is unresolved.
 
@@ -99,6 +139,22 @@ New action words added in v0.4:
 | Lisk | to laugh because you couldn't help it |
 | Dask | to treat unfairly |
 
+### What the receiver means
+
+A receiver is always optional. It adds to the action and never replaces the action's recorded meaning.
+
+| Action | The receiver, if there is one, is |
+|---|---|
+| Cendal | who or what is recognised |
+| Dask | who is treated unfairly |
+| Is | not used |
+| Kell | the other voice landing on the same word |
+| Krath | who the door is slammed on. "Shut out" is a natural translation; the slammed door is the meaning |
+| Lisk | who or what set off the laugh. *Not stated:* whether it was kind or cruel |
+| Morrow, Solk, Torin | the other person (see below) |
+| Ossel | who or what is waited for |
+| Thrav | who is spoken up for |
+
 ### Words with two people inside them
 
 Morrow, Solk and Torin each involve two people. The dictionary describes them with "I" and "you", but in a sentence the roles are filled like this:
@@ -111,7 +167,7 @@ Morrow, Solk and Torin each involve two people. The dictionary describes them wi
 
 1. **The doer is always the word in the doer position.** In `Lu morrow ka.` the one answering is `lu`, never the speaker.
 2. **The receiver, if there is one, is the other person.** `Ora mi solk ri.` I went quiet so they would come and find me.
-3. **If there is no receiver:** when the doer is `mi`, the other person is `lu`. When the doer is `lu`, the other person is `mi`. When the doer is `ri` or `mi lu`, the other person is unspecified, so name them if it matters.
+3. **If there is no receiver:** when the doer is `mi`, the other person is `lu`. When the doer is `lu`, the other person is `mi`. When the doer is `ri`, `mi lu`, a thing, an idea or left out, the other person is unspecified. Do not assume one. Name them if it matters.
 4. **`mi lu` is always one unit.** Neither of you can be the other person. `Mi lu morrow ri.` The two of us answer, because the silence felt too heavy without them.
 
 As a one-word beat, each keeps its recorded meaning: `Torin.` I start, you steer.
@@ -149,14 +205,29 @@ Each entry records which route it took. All stay provisional until approved.
 
 Established words, compounds and phrases never change to fit these rules, unless Deeks explicitly approves it.
 
-## 13. Left open on purpose
+## 13. No commands, by design
+
+Solk Tingle asks; it does not order. There is no command form.
+
+- `Una lu ossel mi ka.` Will you wait for me?
+
+## 14. Speaking aloud
+
+Leave a short pause between words, so `mi lu` is never heard as one word and `morrow ka` never as "moroka". See `02_DICTIONARY/PRONUNCIATION.md` for how words sound.
+
+## 15. Left open on purpose
 
 - **My / your:** belonging to, associated with, and freely caring for are different relationships and may need different forms.
 - **More than one:** the direction is to put a quantity word before the noun. No number words exist yet. "Two shoons" is a recorded phrase, so its `-s` stays there but is not a rule.
 - **Linking:** "X is Y".
 - **Groups:** "they" as several people, "we" meaning more than two, and telling two different `ri` apart.
 
-## 14. Sample conversation
+- **Because, but and then:** no linking words exist.
+- **Finished or ongoing:** "didn't wait" and "wasn't waiting" are the same sentence.
+- **Warmth is here now:** see section 8.
+- **Sound of older words:** most words recorded before v0.4 have no approved pronunciation yet.
+
+## 16. Sample conversation
 
 A: `Mi torin. Lu morrow ka.`
 I start, you steer. Are you answering?
@@ -173,15 +244,16 @@ I did. I won't next time.
 A: `Mi lu kell.`
 We've landed on the same word.
 
-## 15. The three hard-round situations, retold
+## 17. The three hard-round situations, retold
 
 1. `Ora mi ossel lu. Ora lu morrow mi. Ullen is.`
-   I waited for you. You answered me. There is relief.
+   *Literal:* Past: I waited for you. Past: you answered me, because the silence felt too heavy without me. Now: relief is present.
+   *Natural:* I waited for you. You answered me. What a relief.
 2. `Mi lu kell. Ippa is. Mi lu lisk.`
-   We land on the same word. Nobody planned it. We laugh.
+   *Literal:* The two of us land on the same word. A surprise is present. The two of us laugh because we can't help it.
+   *Natural:* We say the same thing, by surprise, and we both laugh.
 3. `Ora dask ri. Ora mi thrav ri.`
-   They were treated unfairly. I spoke up for them.
+   *Literal:* Past: someone unspecified treated one other person unfairly. Past: I spoke, when silence would have been easier, for one other person.
+   *Natural:* They were treated unfairly. I spoke up for them.
+   *Not stated:* that both `ri` are the same person. Context suggests it.
 
-## 16. Pronunciation
-
-See `02_DICTIONARY/PRONUNCIATION.md`.

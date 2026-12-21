@@ -1,5 +1,15 @@
 # Changelog
 
+## 0.5 — Grammar fixes from the first evaluation
+- Approved by Deeks on 21 December 2026, after Grammar Evaluation v0.1 (taken by Minx, ChatGPT) and a voice test with Ren.
+- Defined what the receiver means for every action word.
+- Added short yes/no answers, and the rule that `mi` and `lu` swap when someone answers.
+- Recorded phrases standing alone always keep their recorded meaning; adding grammar words makes an ordinary sentence.
+- Time belongs to each beat. `neth` denies the whole action. Questions need an action (`Ullen is ka`).
+- No commands, by design. Short pauses between spoken words.
+- Pronunciation for Cendal (hard C) and Sendal (soft S).
+- No existing word, compound or meaning was changed.
+
 ## 0.4 — First approved grammar
 - Replaced the unresolved grammar outline with the first working grammar, approved by Deeks on 21 December 2026. Drafted by Mote (Claude) over four proposals. Minx (ChatGPT) reviewed Proposals 1 and 3 and took part in blind translation tests.
 - Added 12 approved words: Mi, Lu, Ri, Neth, Ora, Una, Ka, Ossel, Lisk, Dask, Ullen and Ippa, with a pronunciation guide.

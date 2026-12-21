@@ -19,6 +19,19 @@ Approved by Deeks on 21 December 2026. Capitals show the stressed part.
 | Ullen | UL-un, "u" as in "ultra" |
 | Ippa | IP-uh |
 
+## Approved in v0.5
+
+| Word | Say it |
+|---|---|
+| Cendal | hard C, starting like "Ken": KEN-dul |
+| Sendal | soft S, starting like "send": SEN-dul |
+
+The hard and soft first sounds keep these two words from sounding alike.
+
+## Pauses
+
+When speaking, leave a short pause between words, so `mi lu` is never heard as one word.
+
 ## Open work
 
 No complete pronunciation key exists for the rest of the vocabulary. Do not invent IPA transcriptions or claim a standard accent.

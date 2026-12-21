@@ -115,7 +115,7 @@ The full lexicon contains many additional entries, including compounds and expre
 
 Solk Tingle has an expanding vocabulary and a developing language specification.
 
-A first working grammar was approved in v0.4. It covers word order, I/you/he/she/they, past and future, "not", questions, yes and no, and a fixed list of action words. See `03_LANGUAGE/GRAMMAR.md`.
+A first working grammar was approved in v0.4 and refined in v0.5. It covers word order, I/you/he/she/they, past and future, "not", questions, yes and no, and a fixed list of action words. See `03_LANGUAGE/GRAMMAR.md`.
 
 Questions still being explored include:
 
