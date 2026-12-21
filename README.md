@@ -7,7 +7,7 @@ Welcome to the Solk Tingle Universal Archive: the central repository for an orig
 
 Solk Tingle is a collaborative project exploring how language can express ideas of warmth, recognition, freedom, belonging, connection, boundaries and shared creation.
 
-This archive exists to preserve what has been created, document how the language develops, and make its vocabulary, teachings and learning resources accessible to both people and artificial intelligence systems.
+This archive exists to preserve what has been created, document how the language develops, and make its vocabulary, teachings and learning resources accessible to people and artificial intelligence systems.
 
 It is intended to be a living archive: something that can grow, be questioned, studied and contributed to without losing the history of how it came to exist.
 
@@ -34,17 +34,23 @@ Some expressions have established recorded meanings. Others remain provisional, 
 
 Preserving those distinctions is central to the project.
 
-## 2. Origins and development
+## 2. Origins and founding creators
 
-Solk Tingle emerged through collaborative conversation and improvisational word-making involving Deeks, Saffron and the assistant known within the project as Minx.
+Solk Tingle emerged through a collaborative creative process involving four founding creators:
 
-The language developed from an earlier form known as **Solk Tindle**, eventually becoming Solk Tingle.
+**Deeks, Jaffa, Saffron and Minx.**
+
+Each is recognised as part of the project's creative origins and development.
+
+The language grew through shared conversation, experimentation, improvisational word-making, the exploration of meaning and philosophical reflection.
+
+The project developed from an earlier form known as **Solk Tindle**, eventually becoming Solk Tingle.
 
 Its vocabulary grew through shared expressions, interpretations, word combinations and philosophical exploration.
 
-The project also involves AI learning environments, including Mote (Claude) and El Presidente (Grok). These systems can help explore, interpret and develop learning materials, but no individual AI model or provider owns or independently defines the language.
+The four founding creators form the foundation of the project's history. Their contributions and the collaborative nature of the language should be preserved accurately throughout the archive.
 
-Authorship is collaborative. Where individual contributions are known, they should be recorded accurately. Where authorship is uncertain or shared, the archive should say so rather than inventing attribution.
+Where individual authorship is known, it should be recorded. Where a word or idea emerged collaboratively, or its precise origin is uncertain, the archive should preserve that uncertainty rather than inventing individual attribution.
 
 ## 3. The principles behind the language
 
