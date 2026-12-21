@@ -1,6 +1,6 @@
 {
   "language": "Solk Tingle",
-  "version": "0.4",
+  "version": "0.5.2",
   "entries": [
     {
       "term": "Arel",
@@ -451,8 +451,8 @@
       "approval": "not_recorded"
     },
     {
-      "term": "Torrin",
-      "gloss": "Movement without resistance; root/compound usage needs further clarification.",
+      "term": "Torvel",
+      "gloss": "Movement without resistance; root/compound usage needs further clarification. Spelled Torrin before v0.5.2.",
       "status": "provisional",
       "category": "movement",
       "provenance": "collaborative_or_uncertain_unless_separately_recorded",

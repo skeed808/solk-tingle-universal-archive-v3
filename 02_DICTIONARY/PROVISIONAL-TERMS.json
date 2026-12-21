@@ -1,6 +1,6 @@
 {
   "language": "Solk Tingle",
-  "version": "0.3",
+  "version": "0.5.2",
   "entries": [
     {
       "term": "Sendal",
@@ -21,8 +21,8 @@
       "approval": "pending_deeks_approval"
     },
     {
-      "term": "Torrin",
-      "issue": "Root and compound usage need clarification.",
+      "term": "Torvel",
+      "issue": "Root and compound usage need clarification. Respelled from Torrin in v0.5.2 so it no longer sounds like Torin; meaning unchanged.",
       "status": "provisional",
       "approval": "pending_deeks_approval"
     },

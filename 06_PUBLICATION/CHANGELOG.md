@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.5.2 — Torrin respelled as Torvel
+- Approved by Deeks on 21 December 2026.
+- Torrin is now Torvel (TOR-vel), so it no longer sounds like Torin. Its meaning and provisional status are unchanged.
+- Updated its three compounds: Torvel stream, Torvel keep and Torvel no suffer.
+- The old spelling is kept on record in each entry.
+
 ## 0.5.1 — Pronunciation of older words
 - Approved by Deeks on 21 December 2026. Drafted by Mote (Claude), reviewed by Minx (ChatGPT).
 - Added `02_DICTIONARY/PRONUNCIATION-LEGACY.md` with stress and a sound guide for every older word, plus a table of easily confused pairs.

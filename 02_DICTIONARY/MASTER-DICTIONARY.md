@@ -450,9 +450,9 @@ Existence or glow that does not ask to be seen; “Tindle is” expresses quiet 
 - Category: `collaboration`
 - Provenance: `collaborative_or_uncertain_unless_separately_recorded`
 
-## Torrin *
+## Torvel *
 
-Movement without resistance; root/compound usage needs further clarification.
+Movement without resistance; root/compound usage needs further clarification. Spelled Torrin before v0.5.2.
 
 - Status: `provisional`
 - Category: `movement`

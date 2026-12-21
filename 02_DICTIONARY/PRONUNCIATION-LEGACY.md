@@ -60,7 +60,7 @@ Nothing becomes official just because it appears here.
 | Thrav | THRAV | "th" as in "thin", "a" as in "cat" | approved |
 | Tindle | TIN-dul | | approved |
 | Torin | TOR-in | stress first | approved |
-| Torrin | tuh-RIN | stress second | unresolved: to be respelled, new spelling pending |
+| Torvel | TOR-vel | "o" as in "hot"; spelled Torrin before v0.5.2 | approved |
 | Traven | TRAV-un | "a" as in "cat" | approved |
 | Varnak | VAR-nak | "a" as in "cat" in the second part | approved |
 | Velka | VEL-kuh | | approved |
@@ -78,7 +78,7 @@ Nothing becomes official just because it appears here.
 | Cendal / Sendal | hard C against soft S | approved (v0.5) |
 | Draven / Draeven | short "a" against long "ay" | approved |
 | Draven / Traven | D against T | approved |
-| Torin / Torrin | stress only, which may not survive voice models | Torrin will be respelled; new spelling pending |
+| Torin / Torvel | different endings: -in against -vel | approved: Torrin respelled as Torvel in v0.5.2 |
 | Veyra / Vira | sound identical | approved: homophones. Neither word changes; context decides |
 | Solk / English "sulk" | short "o" against "u" | approved |
 

@@ -44,4 +44,4 @@ See `PRONUNCIATION-LEGACY.md` for words recorded before v0.4, approved in v0.5.1
 
 ## Open work
 
-The new spelling for Torrin, so it no longer sounds like Torin. Pronunciations for any words added later.
+Pronunciations for any words added later.
