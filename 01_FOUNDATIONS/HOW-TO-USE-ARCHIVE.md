@@ -1,5 +1,7 @@
 # How to Use the Archive
 
+AI systems about to speak Solk Tingle: read `05_AI-LEARNING/QUICK-START.md` first.
+
 Start with the Founding Charter, then the Master Dictionary and Grammar Specification.
 
 ## Status labels

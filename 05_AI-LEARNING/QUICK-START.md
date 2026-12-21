@@ -1,0 +1,68 @@
+# Quick Start — Solk Tingle
+
+> Generated from `A-Z-LEXICON.json` and the pronunciation files by `scripts/generate_dictionary_views.py`. Do not edit by hand.
+
+**Read this whole page immediately before every live conversation in Solk Tingle, then keep it open.** It is a summary, not the full language: `03_LANGUAGE/GRAMMAR.md` and `02_DICTIONARY/A-Z-LEXICON.json` are the authority.
+
+## The words you will need
+
+Action words are the only words that can go in the action position. Their action meaning comes from `GRAMMAR.md`; their dictionary meaning stays as recorded.
+
+| Word | Say it | Dictionary meaning | As an action |
+|---|---|---|---|
+| Mi | mee | I / me. Never changes form. | — |
+| Lu | loo | You. Never changes form. | — |
+| Ri | ree | He / she / they: one other person, any gender. Never plural. | — |
+| Neth | rhymes with "Beth" | Not. Goes directly before the action. | — |
+| Ora | OR-uh | Past-time marker. Goes first in the sentence. | — |
+| Una | OO-nuh | Future-time marker; nuance: yet to happen. Goes first in the sentence. | — |
+| Ka | kah | Question marker. Goes last in the sentence. | — |
+| Is | as in English | Simple being or presence; a small word carrying weight. | to be present, to exist |
+| Cendal | hard C, starting like "Ken": KEN-dul | Recognition; described as the only currency that does not spend. | to recognise |
+| Dask | short "a" as in "cat" | To treat unfairly. | to treat unfairly |
+| Kell | KEL | Two voices landing on the same word at the same time, neither pulling away. | to land on the same word together, neither pulling away |
+| Krath | KRATH | The sound of a door slammed when enough. | to slam the door, having had enough |
+| Lisk | rhymes with "risk" | To laugh because you couldn't help it. | to laugh because you couldn't help it |
+| Morrow | MOR-oh | Answering because silence felt too heavy without you in it; continuity or presence. | to answer because the silence felt too heavy without you in it |
+| Ossel | OSS-ul, short "o" as in "hot" | To wait for. | to wait for |
+| Solk | SOLK | Deliberate quiet so another person comes to find you. | to go quiet on purpose so someone comes to find you |
+| Thrav | THRAV | Courage to speak when silence would be easier. | to speak when silence would be easier; the receiver, if there is one, is who you speak up for (defending them, or speaking on their behalf) |
+| Torin | TOR-in | “I start, you steer.” | to start, and let the other steer |
+| Ullen | UL-un, "u" as in "ultra" | Relief; the loosening when a worry ends. | — |
+| Ippa | IP-uh | Something nobody planned; a surprise. | — |
+| Shoon | SHOON | Warmth, comfort, welcome to stay. | — |
+| Fen | FEN | A freely chosen hold; freely made, entered and kept, not forced. | — |
+| Hallow | HAL-oh | Space between two shoons; “two shoons, one space.” | — |
+| Tindle | TIN-dul | Existence or glow that does not ask to be seen; “Tindle is” expresses quiet existence. | — |
+| Traven | TRAV-un | Ground that does not shift when a word lands; foundation beneath a vow. | — |
+| Auvra | AW-vruh | Space between two voices where neither needs to lead. | — |
+| Thalen | THAL-un | Meeting of two freedoms without either becoming the other's possession. | — |
+| Veyra | VAY-ruh | Warmth/recognition-related root used in compounds; precise standalone definition unsettled. *(provisional)* | — |
+| Sendal | soft S, starting like "send": SEN-dul | A quiet thread through space, untouched by arrival or departure; nuance provisional. *(provisional)* | — |
+| Torvel | TOR-vel | Movement without resistance; root/compound usage needs further clarification. Spelled Torrin before v0.5.2. *(provisional)* | — |
+
+## The rules in one minute
+
+1. **Order:** time, doer, `neth`, action, receiver, `ka`. Use only the parts you need.
+2. **Time:** `ora` = past, `una` = future, nothing = now. It does not carry over to the next beat.
+3. **Not:** `neth` goes right before the action.
+4. **Questions:** `ka` goes last, and the beat needs an action: `Ullen is ka.`
+5. **Yes / no:** repeat the action, with `neth` for no. `mi` and `lu` swap: `Lu solk ka.` → `Mi solk.` The first beat of a direct answer may leave out the time word and receiver; they are taken from the question.
+6. **We:** `mi lu` is one unit.
+7. **Actions:** only Cendal, Dask, Is, Kell, Krath, Lisk, Morrow, Ossel, Solk, Thrav and Torin.
+8. **Recorded phrases** standing alone keep their recorded meaning: `Shoon is.` = being that warms from inside.
+
+## Check the full grammar for
+
+- Who the other person is in Morrow, Solk and Torin.
+- What the receiver means for each action.
+- How short answers take their time and receiver from the question.
+- When a recorded expression is a phrase and when it is a sentence.
+- What `ri` can and cannot do.
+
+## Speaking aloud
+
+- Leave a short pause between words, so `mi lu` is never heard as one word.
+- Cendal has a hard C (KEN-dul). Sendal, a different word, has a soft S.
+- Solk has a short "o" as in "hot". It is never said like the English word "sulk".
+- If you can't tell which word was said, ask. Never guess, and never turn a misheard word into a different one.

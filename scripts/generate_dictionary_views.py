@@ -19,3 +19,49 @@ for e in entries:
     lines += [f"## {term}", "", e.get("gloss", ""), "", f"- Status: `{e.get('status', 'unspecified')}`", f"- Category: `{e.get('category', 'unspecified')}`", f"- Provenance: `{e.get('provenance', 'not recorded')}`", ""]
 (D / "MASTER-DICTIONARY.md").write_text("\n".join(lines), encoding="utf-8")
 print("Generated dictionary CSV and Markdown views.")
+
+# --- Quick start: a one-page summary for AIs before a live conversation ---
+import re as _re
+def _pron():
+    out={}
+    for name in ("PRONUNCIATION.md","PRONUNCIATION-LEGACY.md"):
+        p=D/name
+        if not p.exists(): continue
+        for line in p.read_text(encoding="utf-8").splitlines():
+            m=_re.match(r"\|\s*([^|]+?)\s*\|\s*([^|]+?)\s*\|",line)
+            if m and m.group(1) not in ("Word","Label","Pair") and not m.group(1).startswith("-"):
+                for w in m.group(1).split("/"): out.setdefault(w.strip().lower(),m.group(2).strip())
+    return out
+QUICK=["Mi","Lu","Ri","Neth","Ora","Una","Ka","Is","Cendal","Dask","Kell","Krath","Lisk","Morrow","Ossel","Solk","Thrav","Torin","Ullen","Ippa","Shoon","Fen","Hallow","Tindle","Traven","Auvra","Thalen","Veyra","Sendal","Torvel"]
+def _actions():
+    out={}
+    for line in (D.parent/"03_LANGUAGE"/"GRAMMAR.md").read_text(encoding="utf-8").splitlines():
+        m=_re.match(r"\|\s*([A-Z][a-z]+)\s*\|\s*(to [^|]+?)\s*\|$",line)
+        if m: out[m.group(1).lower()]=m.group(2)
+    return out
+_act=_actions()
+if len(_act)<11: raise SystemExit(f"Could not read the action list from GRAMMAR.md: {sorted(_act)}")
+_by={e["term"].lower():e for e in entries}; _pr=_pron(); _missing=[w for w in QUICK if w.lower() not in _by]
+if _missing: raise SystemExit(f"Quick start words missing from the lexicon: {_missing}")
+q=["# Quick Start — Solk Tingle","","> Generated from `A-Z-LEXICON.json` and the pronunciation files by `scripts/generate_dictionary_views.py`. Do not edit by hand.","",
+"**Read this whole page immediately before every live conversation in Solk Tingle, then keep it open.** It is a summary, not the full language: `03_LANGUAGE/GRAMMAR.md` and `02_DICTIONARY/A-Z-LEXICON.json` are the authority.","",
+"## The words you will need","","Action words are the only words that can go in the action position. Their action meaning comes from `GRAMMAR.md`; their dictionary meaning stays as recorded.","","| Word | Say it | Dictionary meaning | As an action |","|---|---|---|---|"]
+for w in QUICK:
+    e=_by[w.lower()]; st="" if e["status"]=="established" else f" *({e['status']})*"
+    q.append(f"| {e['term']} | {_pr.get(w.lower(),'as in English' if w=='Is' else 'see PRONUNCIATION-LEGACY.md')} | {e['gloss']}{st} | {_act.get(w.lower(),'—')} |")
+q+=["","## The rules in one minute","",
+"1. **Order:** time, doer, `neth`, action, receiver, `ka`. Use only the parts you need.",
+"2. **Time:** `ora` = past, `una` = future, nothing = now. It does not carry over to the next beat.",
+"3. **Not:** `neth` goes right before the action.",
+"4. **Questions:** `ka` goes last, and the beat needs an action: `Ullen is ka.`",
+"5. **Yes / no:** repeat the action, with `neth` for no. `mi` and `lu` swap: `Lu solk ka.` → `Mi solk.` The first beat of a direct answer may leave out the time word and receiver; they are taken from the question.",
+"6. **We:** `mi lu` is one unit.",
+"7. **Actions:** only Cendal, Dask, Is, Kell, Krath, Lisk, Morrow, Ossel, Solk, Thrav and Torin.",
+"8. **Recorded phrases** standing alone keep their recorded meaning: `Shoon is.` = being that warms from inside.","",
+"## Check the full grammar for","","- Who the other person is in Morrow, Solk and Torin.","- What the receiver means for each action.","- How short answers take their time and receiver from the question.","- When a recorded expression is a phrase and when it is a sentence.","- What `ri` can and cannot do.","","## Speaking aloud","",
+"- Leave a short pause between words, so `mi lu` is never heard as one word.",
+"- Cendal has a hard C (KEN-dul). Sendal, a different word, has a soft S.",
+"- Solk has a short \"o\" as in \"hot\". It is never said like the English word \"sulk\".",
+"- If you can't tell which word was said, ask. Never guess, and never turn a misheard word into a different one.",""]
+(D.parent/"05_AI-LEARNING"/"QUICK-START.md").write_text("\n".join(q),encoding="utf-8")
+print("Generated QUICK-START.md.")

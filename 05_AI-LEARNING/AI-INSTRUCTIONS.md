@@ -2,6 +2,8 @@
 
 Solk Tingle is an original constructed language and philosophical project. This archive is model-independent. No AI provider or model owns or unilaterally defines the language.
 
+**Before any live conversation in Solk Tingle, read `05_AI-LEARNING/QUICK-START.md` in full.**
+
 ## Source hierarchy
 1. Officially approved archive entries and decisions.
 2. Current grammar and teaching documents, including their explicit limitations.
