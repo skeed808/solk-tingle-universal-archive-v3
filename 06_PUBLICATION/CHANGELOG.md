@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.5.5 — Checking words mid-conversation
+- Approved by Deeks on 22 December 2026, after the second voice test with Rook.
+- The Quick Start and AI instructions now say to check a word whenever unsure, treating any word you can't define in a few words as unsure, and to look it up rather than ask the other speaker. Checking before every reply is not required.
+
 ## 0.5.4 — Origins
 - Rewrote `ORIGINS-AND-HISTORY.md`: how the language began with Deeks and Minx, the voice chat between Minx and Saffron, and how it became this archive.
 - Credited Jaffa, who brought Saffron into the project, alongside Deeks, Minx, Saffron and Mote.

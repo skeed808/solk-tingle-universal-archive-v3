@@ -4,6 +4,8 @@
 
 **Read this whole page immediately before every live conversation in Solk Tingle, then keep it open.** It is a summary, not the full language: `03_LANGUAGE/GRAMMAR.md` and `02_DICTIONARY/A-Z-LEXICON.json` are the authority.
 
+During the conversation, check this page whenever you're unsure of a word, including one the other speaker used. Treat any word you can't define in a few words as unsure. Look it up here rather than asking the other speaker. You don't need to check before every reply.
+
 ## The words you will need
 
 Action words are the only words that can go in the action position. Their action meaning comes from `GRAMMAR.md`; their dictionary meaning stays as recorded.

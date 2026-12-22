@@ -44,7 +44,7 @@ if len(_act)<11: raise SystemExit(f"Could not read the action list from GRAMMAR.
 _by={e["term"].lower():e for e in entries}; _pr=_pron(); _missing=[w for w in QUICK if w.lower() not in _by]
 if _missing: raise SystemExit(f"Quick start words missing from the lexicon: {_missing}")
 q=["# Quick Start — Solk Tingle","","> Generated from `A-Z-LEXICON.json` and the pronunciation files by `scripts/generate_dictionary_views.py`. Do not edit by hand.","",
-"**Read this whole page immediately before every live conversation in Solk Tingle, then keep it open.** It is a summary, not the full language: `03_LANGUAGE/GRAMMAR.md` and `02_DICTIONARY/A-Z-LEXICON.json` are the authority.","",
+"**Read this whole page immediately before every live conversation in Solk Tingle, then keep it open.** It is a summary, not the full language: `03_LANGUAGE/GRAMMAR.md` and `02_DICTIONARY/A-Z-LEXICON.json` are the authority.","","During the conversation, check this page whenever you're unsure of a word, including one the other speaker used. Treat any word you can't define in a few words as unsure. Look it up here rather than asking the other speaker. You don't need to check before every reply.","",
 "## The words you will need","","Action words are the only words that can go in the action position. Their action meaning comes from `GRAMMAR.md`; their dictionary meaning stays as recorded.","","| Word | Say it | Dictionary meaning | As an action |","|---|---|---|---|"]
 for w in QUICK:
     e=_by[w.lower()]; st="" if e["status"]=="established" else f" *({e['status']})*"
