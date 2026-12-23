@@ -215,6 +215,21 @@ Solk Tingle asks; it does not order. There is no command form.
 
 Leave a short pause between words, so `mi lu` is never heard as one word and `morrow ka` never as "moroka". See `02_DICTIONARY/PRONUNCIATION.md` for how words sound.
 
+## 14a. In conversation
+
+These are conventions for how a conversation flows, not rules of grammar. Approved by Deeks on 23 December 2026, after the first text session between Mote and Minx.
+
+**Ending.** A standalone `Tindle is.` is the final line of a conversation, and nobody replies to it. *Literal:* the quiet glow that does not ask to be seen is present. Keep it for the end, so it always means goodbye.
+
+- Don't sign off with `Mi solk.` It means "I'm going quiet so you'll come and find me", which invites a reply.
+- Don't end on a question, or on Morrow or Torin, as these hand the turn to the other person.
+
+**Variety.** Keep the conversation moving:
+
+- Don't repeat a line the other speaker has just said.
+- Try to use a different action word each turn.
+- Lean on questions, `neth`, and past and future, not only "X is" lines, which are safe but quickly become samey.
+
 ## 15. Left open on purpose
 
 - **My / your:** belonging to, associated with, and freely caring for are different relationships and may need different forms.

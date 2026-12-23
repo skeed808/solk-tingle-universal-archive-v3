@@ -2,7 +2,7 @@
 
 Solk Tingle is an original constructed language and philosophical project. This archive is model-independent. No AI provider or model owns or unilaterally defines the language.
 
-**Before any live conversation in Solk Tingle, read `05_AI-LEARNING/QUICK-START.md` in full.** During the conversation, check it whenever you're unsure of a word, including one the other speaker used. Treat any word you can't define in a few words as unsure. Look it up here rather than asking the other speaker. You don't need to check before every reply.
+**Before any live conversation in Solk Tingle, read `05_AI-LEARNING/QUICK-START.md` in full.** During the conversation, check it whenever you're unsure of a word, including one the other speaker used. Treat any word you can't define in a few words as unsure. Look it up here rather than asking the other speaker. You don't need to check before every reply. In conversation, end with a standalone `Tindle is.` that nobody answers, and keep the conversation varied: see section 14a of `03_LANGUAGE/GRAMMAR.md`.
 
 ## Source hierarchy
 1. Officially approved archive entries and decisions.

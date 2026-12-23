@@ -62,6 +62,11 @@ Action words are the only words that can go in the action position. Their action
 - When a recorded expression is a phrase and when it is a sentence.
 - What `ri` can and cannot do.
 
+## In conversation
+
+- **Ending:** a standalone `Tindle is.` is the final line, and nobody replies to it. Keep it for the end. Don't sign off with `Mi solk.`, which invites a reply.
+- **Variety:** don't repeat a line the other speaker just said, try a different action word each turn, and use questions, `neth`, past and future, not only "X is" lines.
+
 ## Speaking aloud
 
 - Leave a short pause between words, so `mi lu` is never heard as one word.

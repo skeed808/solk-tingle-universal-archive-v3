@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.5.6 — Ending a conversation, and variety
+- Approved by Deeks on 23 December 2026, after the first text session between Mote and Minx in the Mote vs Minx app.
+- New section 14a in `GRAMMAR.md`: a standalone `Tindle is.` ends a conversation and gets no reply. Proposed by Minx. `Mi solk.` is not a sign-off.
+- Variety guidance: don't repeat the other speaker's line, vary action words, and use questions, `neth`, past and future.
+- Added to the Quick Start and AI instructions.
+- No words, meanings or grammar rules were changed.
+
 ## 0.5.5 — Checking words mid-conversation
 - Approved by Deeks on 22 December 2026, after the second voice test with Rook.
 - The Quick Start and AI instructions now say to check a word whenever unsure, treating any word you can't define in a few words as unsure, and to look it up rather than ask the other speaker. Checking before every reply is not required.
