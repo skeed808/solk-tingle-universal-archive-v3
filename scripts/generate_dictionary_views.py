@@ -32,6 +32,8 @@ def _pron():
             if m and m.group(1) not in ("Word","Label","Pair") and not m.group(1).startswith("-"):
                 for w in m.group(1).split("/"): out.setdefault(w.strip().lower(),m.group(2).strip())
     return out
+VARIETY=["Sairn","Arel","Grist","Crest","Rest","Orren","Crum","Kelders","Drel","Draven","Velka","Vetter","Fratre","Plain","Salt","Raisin","Veyran","Moat"]
+ENGLISH_SOUND={"arise","bite","blight","brazen","caught","crest","grist","is","moat","plain","raisin","rest","salt"}
 QUICK=["Mi","Lu","Ri","Neth","Ora","Una","Ka","Is","Cendal","Dask","Kell","Krath","Lisk","Morrow","Ossel","Solk","Thrav","Torin","Ullen","Ippa","Shoon","Fen","Hallow","Tindle","Traven","Auvra","Thalen","Veyra","Sendal","Torvel"]
 def _actions():
     out={}
@@ -41,7 +43,7 @@ def _actions():
     return out
 _act=_actions()
 if len(_act)<11: raise SystemExit(f"Could not read the action list from GRAMMAR.md: {sorted(_act)}")
-_by={e["term"].lower():e for e in entries}; _pr=_pron(); _missing=[w for w in QUICK if w.lower() not in _by]
+_by={e["term"].lower():e for e in entries}; _pr=_pron(); _missing=[w for w in QUICK+VARIETY if w.lower() not in _by]
 if _missing: raise SystemExit(f"Quick start words missing from the lexicon: {_missing}")
 q=["# Quick Start — Solk Tingle","","> Generated from `A-Z-LEXICON.json` and the pronunciation files by `scripts/generate_dictionary_views.py`. Do not edit by hand.","",
 "**Read this whole page immediately before every live conversation in Solk Tingle, then keep it open.** It is a summary, not the full language: `03_LANGUAGE/GRAMMAR.md` and `02_DICTIONARY/A-Z-LEXICON.json` are the authority.","","During the conversation, check this page whenever you're unsure of a word, including one the other speaker used. Treat any word you can't define in a few words as unsure. Look it up here rather than asking the other speaker. You don't need to check before every reply.","",
@@ -49,6 +51,10 @@ q=["# Quick Start — Solk Tingle","","> Generated from `A-Z-LEXICON.json` and t
 for w in QUICK:
     e=_by[w.lower()]; st="" if e["status"]=="established" else f" *({e['status']})*"
     q.append(f"| {e['term']} | {_pr.get(w.lower(),'as in English' if w=='Is' else 'see PRONUNCIATION-LEGACY.md')} | {e['gloss']}{st} | {_act.get(w.lower(),'—')} |")
+q+=["","## More words for variety","","These are not actions. Use them with `is`, as a doer or receiver, or alone as a one-word beat. With the table above, they are enough for an ordinary conversation, so you don't need to read the master dictionary first. Open `02_DICTIONARY/MASTER-DICTIONARY.md` only to check a word that isn't on this page.","","| Word | Say it | Meaning |","|---|---|---|"]
+for w in VARIETY:
+    e=_by[w.lower()]; st="" if e["status"]=="established" else f" *({e['status']})*"
+    q.append(f"| {e['term']} | {'as in English' if w.lower() in ENGLISH_SOUND else _pr.get(w.lower(),'see PRONUNCIATION-LEGACY.md')} | {e['gloss']}{st} |")
 q+=["","## The rules in one minute","",
 "1. **Order:** time, doer, `neth`, action, receiver, `ka`. Use only the parts you need.",
 "2. **Time:** `ora` = past, `una` = future, nothing = now. It does not carry over to the next beat.",
@@ -58,7 +64,7 @@ q+=["","## The rules in one minute","",
 "6. **We:** `mi lu` is one unit.",
 "7. **Actions:** only Cendal, Dask, Is, Kell, Krath, Lisk, Morrow, Ossel, Solk, Thrav and Torin.",
 "8. **Recorded phrases** standing alone keep their recorded meaning: `Shoon is.` = being that warms from inside.","",
-"## Check the full grammar for","","- Who the other person is in Morrow, Solk and Torin.","- What the receiver means for each action.","- How short answers take their time and receiver from the question.","- When a recorded expression is a phrase and when it is a sentence.","- What `ri` can and cannot do.","","## In conversation","","- **Ending:** a standalone `Tindle is.` is the final line, and nobody replies to it. Keep it for the end. Don't sign off with `Mi solk.`, which invites a reply.","- **Variety:** don't repeat a line the other speaker just said, try a different action word each turn, and use questions, `neth`, past and future, not only \"X is\" lines.","","## Speaking aloud","",
+"## Check the full grammar for","","- Who the other person is in Morrow, Solk and Torin.","- What the receiver means for each action.","- How short answers take their time and receiver from the question.","- When a recorded expression is a phrase and when it is a sentence.","- What `ri` can and cannot do.","","## In conversation","","- **Ending:** a standalone `Tindle is.` is the final line, and nobody replies to it. Keep it for the end, and don't use it until each speaker has had at least 10 turns, unless Deeks asks to end sooner. Don't sign off with `Mi solk.`, which invites a reply.","- **Variety:** don't repeat a line the other speaker just said, try a different action word each turn, and use questions, `neth`, past and future, not only \"X is\" lines.","","## Speaking aloud","",
 "- Leave a short pause between words, so `mi lu` is never heard as one word.",
 "- Cendal has a hard C (KEN-dul). Sendal, a different word, has a soft S.",
 "- Solk has a short \"o\" as in \"hot\". It is never said like the English word \"sulk\".",

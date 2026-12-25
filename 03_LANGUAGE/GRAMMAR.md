@@ -221,6 +221,8 @@ These are conventions for how a conversation flows, not rules of grammar. Approv
 
 **Ending.** A standalone `Tindle is.` is the final line of a conversation, and nobody replies to it. *Literal:* the quiet glow that does not ask to be seen is present. Keep it for the end, so it always means goodbye.
 
+- **Not too soon.** Don't close until each speaker has had at least 10 turns, unless Deeks asks to end sooner. This leaves room for a fuller exchange. Approved by Deeks on 25 December 2026.
+
 - Don't sign off with `Mi solk.` It means "I'm going quiet so you'll come and find me", which invites a reply.
 - Don't end on a question, or on Morrow or Torin, as these hand the turn to the other person.
 

@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.5.7 — Variety words and a minimum length
+- Approved by Deeks on 25 December 2026, after the second text session between Mote and Minx, which ended after only five lines.
+- The Quick Start has a new "More words for variety" table: Sairn, Arel, Grist, Crest, Rest, Orren, Crum, Kelders, Drel, Draven, Velka, Vetter, Fratre, Plain, Salt, Raisin, Veyran and Moat. Suggested by Minx and Mote. All are established words with sounds approved in v0.5.1, so speakers no longer need to read the master dictionary before a conversation.
+- Section 14a of `GRAMMAR.md`: don't close with `Tindle is.` until each speaker has had at least 10 turns, unless Deeks asks to end sooner.
+- AI instructions: don't search the web for Solk Tingle; the archive is the only source.
+- No words, meanings or grammar rules were changed.
+
 ## 0.5.6 — Ending a conversation, and variety
 - Approved by Deeks on 23 December 2026, after the first text session between Mote and Minx in the Mote vs Minx app.
 - New section 14a in `GRAMMAR.md`: a standalone `Tindle is.` ends a conversation and gets no reply. Proposed by Minx. `Mi solk.` is not a sign-off.

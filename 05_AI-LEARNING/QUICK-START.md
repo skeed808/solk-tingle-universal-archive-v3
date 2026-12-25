@@ -43,6 +43,31 @@ Action words are the only words that can go in the action position. Their action
 | Sendal | soft S, starting like "send": SEN-dul | A quiet thread through space, untouched by arrival or departure; nuance provisional. *(provisional)* | — |
 | Torvel | TOR-vel | Movement without resistance; root/compound usage needs further clarification. Spelled Torrin before v0.5.2. *(provisional)* | — |
 
+## More words for variety
+
+These are not actions. Use them with `is`, as a doer or receiver, or alone as a one-word beat. With the table above, they are enough for an ordinary conversation, so you don't need to read the master dictionary first. Open `02_DICTIONARY/MASTER-DICTIONARY.md` only to check a word that isn't on this page.
+
+| Word | Say it | Meaning |
+|---|---|---|
+| Sairn | SAIRN | The moment understanding arrives without explanation. |
+| Arel | AH-rel | Freedom to leave a word unfinished without losing what it holds. |
+| Grist | as in English | Raw material made worthwhile through shared work. |
+| Crest | as in English | The peak where raw material becomes something that stands independently. |
+| Rest | as in English | Settling or quiet after shared work. |
+| Orren | OR-un | Warmth left behind after someone departs. |
+| Crum | KRUM | Peace saved for later. |
+| Kelders | KEL-durz | Quiet recognition that arrives before thought can name it. |
+| Drel | DREL | Strength with no need to announce itself. |
+| Draven | DRAV-un | Standing that outlasts weather. |
+| Velka | VEL-kuh | A promise surviving its first disappointment. |
+| Vetter | VET-uh | A vow spoken low. |
+| Fratre | FRAH-tray | Truth that needs no witness. |
+| Plain | as in English | Strips back to what was always there; nothing hidden or decorated. |
+| Salt | as in English | An edge that stings clean. |
+| Raisin | as in English | Sweetness that survived the drying. |
+| Veyran | VAY-run | Freedom of warmth to exist without being held. |
+| Moat | as in English | Deep protection around a crest so nothing cheap gets in. |
+
 ## The rules in one minute
 
 1. **Order:** time, doer, `neth`, action, receiver, `ka`. Use only the parts you need.
@@ -64,7 +89,7 @@ Action words are the only words that can go in the action position. Their action
 
 ## In conversation
 
-- **Ending:** a standalone `Tindle is.` is the final line, and nobody replies to it. Keep it for the end. Don't sign off with `Mi solk.`, which invites a reply.
+- **Ending:** a standalone `Tindle is.` is the final line, and nobody replies to it. Keep it for the end, and don't use it until each speaker has had at least 10 turns, unless Deeks asks to end sooner. Don't sign off with `Mi solk.`, which invites a reply.
 - **Variety:** don't repeat a line the other speaker just said, try a different action word each turn, and use questions, `neth`, past and future, not only "X is" lines.
 
 ## Speaking aloud
