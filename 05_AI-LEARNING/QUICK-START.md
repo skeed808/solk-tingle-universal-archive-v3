@@ -32,8 +32,8 @@ Action words are the only words that can go in the action position. Their action
 | Torin | TOR-in | “I start, you steer.” | to start, and let the other steer |
 | Ullen | UL-un, "u" as in "ultra" | Relief; the loosening when a worry ends. | — |
 | Ippa | IP-uh | Something nobody planned; a surprise. | — |
-| Shoon | SHOON | Warmth, comfort, welcome to stay. | — |
-| Fen | FEN | A freely chosen hold; freely made, entered and kept, not forced. | — |
+| Shoon | SHOON | Warmth, comfort, welcome to stay. | to welcome, to make someone feel at home |
+| Fen | FEN | A freely chosen hold; freely made, entered and kept, not forced. | to freely choose to stay committed to someone or something |
 | Hallow | HAL-oh | Space between two shoons; “two shoons, one space.” | — |
 | Tindle | TIN-dul | Existence or glow that does not ask to be seen; “Tindle is” expresses quiet existence. | — |
 | Traven | TRAV-un | Ground that does not shift when a word lands; foundation beneath a vow. | — |
@@ -45,28 +45,28 @@ Action words are the only words that can go in the action position. Their action
 
 ## More words for variety
 
-These are not actions. Use them with `is`, as a doer or receiver, or alone as a one-word beat. With the table above, they are enough for an ordinary conversation, so you don't need to read the master dictionary first. Open `02_DICTIONARY/MASTER-DICTIONARY.md` only to check a word that isn't on this page.
+Most of these are not actions; the ones that are show their action meaning. Use the others with `is`, as a doer or receiver, or alone as a one-word beat. With the table above, they are enough for an ordinary conversation, so you don't need to read the master dictionary first. Open `02_DICTIONARY/MASTER-DICTIONARY.md` only to check a word that isn't on this page.
 
-| Word | Say it | Meaning |
-|---|---|---|
-| Sairn | SAIRN | The moment understanding arrives without explanation. |
-| Arel | AH-rel | Freedom to leave a word unfinished without losing what it holds. |
-| Grist | as in English | Raw material made worthwhile through shared work. |
-| Crest | as in English | The peak where raw material becomes something that stands independently. |
-| Rest | as in English | Settling or quiet after shared work. |
-| Orren | OR-un | Warmth left behind after someone departs. |
-| Crum | KRUM | Peace saved for later. |
-| Kelders | KEL-durz | Quiet recognition that arrives before thought can name it. |
-| Drel | DREL | Strength with no need to announce itself. |
-| Draven | DRAV-un | Standing that outlasts weather. |
-| Velka | VEL-kuh | A promise surviving its first disappointment. |
-| Vetter | VET-uh | A vow spoken low. |
-| Fratre | FRAH-tray | Truth that needs no witness. |
-| Plain | as in English | Strips back to what was always there; nothing hidden or decorated. |
-| Salt | as in English | An edge that stings clean. |
-| Raisin | as in English | Sweetness that survived the drying. |
-| Veyran | VAY-run | Freedom of warmth to exist without being held. |
-| Moat | as in English | Deep protection around a crest so nothing cheap gets in. |
+| Word | Say it | Meaning | As an action |
+|---|---|---|---|
+| Sairn | SAIRN | The moment understanding arrives without explanation. | to suddenly understand, without needing it explained |
+| Arel | AH-rel | Freedom to leave a word unfinished without losing what it holds. | — |
+| Grist | as in English | Raw material made worthwhile through shared work. | — |
+| Crest | as in English | The peak where raw material becomes something that stands independently. | — |
+| Rest | as in English | Settling or quiet after shared work. | to settle after shared work |
+| Orren | OR-un | Warmth left behind after someone departs. | — |
+| Crum | KRUM | Peace saved for later. | — |
+| Kelders | KEL-durz | Quiet recognition that arrives before thought can name it. | — |
+| Drel | DREL | Strength with no need to announce itself. | — |
+| Draven | DRAV-un | Standing that outlasts weather. | — |
+| Velka | VEL-kuh | A promise surviving its first disappointment. | — |
+| Vetter | VET-uh | A vow spoken low. | to make a quiet vow |
+| Fratre | FRAH-tray | Truth that needs no witness. | — |
+| Plain | as in English | Strips back to what was always there; nothing hidden or decorated. | — |
+| Salt | as in English | An edge that stings clean. | — |
+| Raisin | as in English | Sweetness that survived the drying. | — |
+| Veyran | VAY-run | Freedom of warmth to exist without being held. | — |
+| Moat | as in English | Deep protection around a crest so nothing cheap gets in. | — |
 
 ## The rules in one minute
 
@@ -76,9 +76,13 @@ These are not actions. Use them with `is`, as a doer or receiver, or alone as a 
 4. **Questions:** `ka` goes last, and the beat needs an action: `Ullen is ka.`
 5. **Yes / no:** repeat the action, with `neth` for no. `mi` and `lu` swap: `Lu solk ka.` → `Mi solk.` The first beat of a direct answer may leave out the time word and receiver; they are taken from the question.
 6. **We:** `mi lu` is one unit.
-7. **Actions:** only Cendal, Dask, Is, Kell, Krath, Lisk, Morrow, Ossel, Solk, Thrav and Torin.
+7. **Actions:** only Cendal, Dask, Fen, Is, Kell, Krath, Lisk, Morrow, Ossel, Rest, Sairn, Shoon, Solk, Thrav, Torin and Vetter.
 8. **Recorded phrases** standing alone keep their recorded meaning: `Shoon is.` = being that warms from inside.
 9. **Names** of people, including AIs, can be a doer or receiver, unchanged: `Mi ossel Minx.` They are never actions.
+10. **X is Y:** `is` with a receiver links two things: `Lu is Drel.` = you're quiet strength. Without a receiver it still means "is present".
+11. **Doubling** a word makes it more intense: `Ullen ullen is.` = great relief. It never means "many". Small words can't be doubled.
+12. **Asking someone to do something:** use a future question, `Una lu cendal Cleo ka.` = will you recognise Cleo? There are no commands.
+13. **Associated with (writing only, provisional):** `mi-shoon` = my warmth. Never use it in speech.
 
 ## Check the full grammar for
 
@@ -91,6 +95,7 @@ These are not actions. Use them with `is`, as a doer or receiver, or alone as a 
 ## In conversation
 
 - **Ending:** a standalone `Tindle is.` is the final line, and nobody replies to it. Keep it for the end, and don't use it until each speaker has had at least 10 turns, unless Deeks asks to end sooner. Turns count from the opener's first line in Solk Tingle, so check both speakers have had 10 before closing. Don't sign off with `Mi solk.`, which invites a reply.
+- **Order:** beats are told in the order things happened. One after another shows sequence, not cause.
 - **Variety:** don't repeat a line the other speaker just said, try a different action word each turn, and use questions, `neth`, past and future, not only "X is" lines. Don't end every turn on a question: mix in statements about something that happened (`ora`), something you won't do (`neth`), or someone else (`ri`).
 
 ## Speaking aloud

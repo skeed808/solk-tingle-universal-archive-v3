@@ -1,5 +1,14 @@
 # Changelog
 
+## 0.6.0 — More to say, no new words
+- Grammar Proposal 6, drafted by Mote (Claude), reviewed by Minx (ChatGPT), approved by Deeks on 25 December 2026. No words were added.
+- **X is Y:** `is` with a receiver links two things, meaning identity, resemblance or description depending on context (`Lu is Drel.`). Without a receiver it still means "be present".
+- **Five new action uses:** Shoon (to welcome), Fen (to freely choose to stay committed to someone or something; never possession), Vetter (to make a quiet vow), Sairn (to suddenly understand) and Rest (to settle after shared work). Each keeps its dictionary meaning outside the action position. There are now 16 actions.
+- **Doubling:** a word said twice is one unit meaning "more intensely" (`Ullen ullen is.`). It never means many, often or long. Small words can't be doubled.
+- **Associated with:** `mi-shoon` = my warmth. Provisional and writing only, because the hyphen can't be heard. Belonging and caring-for remain open.
+- **Conventions:** beats are told in order (sequence, not cause), and a future question (`Una lu ... ka.`) is how to ask someone to do something. Both added to the Quick Start.
+- Section 15 updated: "X is Y" and "then" are no longer open.
+
 ## 0.5.8 — Names, turn counting, and fewer questions
 - Approved by Deeks on 25 December 2026, after the third text session between Mote and Minx.
 - `GRAMMAR.md` section 3: a person's name, including an AI's, can be a doer or receiver, used unchanged. Names are never actions.

@@ -1,6 +1,6 @@
 # Grammar: Solk Tingle
 
-**Status:** Approved by Deeks on 21 December 2026 (archive v0.5).
+**Status:** Approved by Deeks on 21 December 2026 (archive v0.5). Expanded on 25 December 2026 (archive v0.6).
 **Drafted by:** Mote (Claude), from Grammar Evaluation v0.1, the Ren voice test and Minx's (ChatGPT) review of the fixes.
 **Still open:** see section 15. Do not invent rules to fill those gaps.
 **Changes:** new rules are proposals until Deeks explicitly approves them. Record alternatives and disagreements rather than silently choosing one.
@@ -109,6 +109,17 @@ With a short answer:
 
 - `Mi lu kell.` We land on the same word.
 
+## 7a. Associated with (writing only, provisional)
+
+Approved by Deeks on 25 December 2026 as a **provisional, writing-only** form. Do not use it in speech: the hyphen can't be heard, so `mi-shoon` would sound like `mi shoon`.
+
+Join `mi`, `lu` or `ri` to a noun with a hyphen to show the noun is **associated with** that person. Following the compound rule, the last word is the main thing.
+
+- `Mi-shoon is.` My warmth is here.
+- `Mi cendal lu-drel.` I recognise your quiet strength.
+
+This covers association only. It is not a full possessive system: belonging to someone and freely caring for someone remain open (section 15).
+
 ## 8. Is
 
 `is` sits in the action position and means to be present, or to exist. `neth is` means not present, or not existing.
@@ -119,7 +130,25 @@ With a short answer:
 
 `Shoon is.` alone is a recorded compound (section 2), so it cannot be used to say "warmth is here now".
 
-`is` does not yet link two things ("X is Y"). That use is unresolved.
+### X is Y
+
+Added in v0.6. With a receiver, `is` links two things: the doer is, resembles or can be described as the receiver. Context decides which, so `Lu is Drel.` means "you have quiet strength", not "you are literally Drel".
+
+- `Lu is Drel.` You're quiet strength.
+- `Ora ri is Velka.` They were a promise that survived its first disappointment.
+- `Lu neth is Salt.` You're not harsh.
+- `Lu is Shoon ka.` Are you warmth? Short answer: `Mi is.` (The receiver is taken from the question.)
+
+Without a receiver, `is` still means to be present. `Shoon is.` and `Tindle is.` standing alone are still the recorded phrase and the closing line.
+
+## 8a. Doubling
+
+Added in v0.6. A word said twice in a row is **one unit in one position** and means **more intensely**. It does not mean many, often or for a long time.
+
+- `Ullen ullen is.` Great relief is here.
+- `Ora mi lisk lisk.` I laughed hard.
+
+A doubled word is never read as a doer and a receiver, or an action and a receiver. The seven small words (`mi`, `lu`, `ri`, `neth`, `ora`, `una`, `ka`) cannot be doubled, and `mi lu` is not doubling.
 
 ## 9. Which words can be actions
 
@@ -144,6 +173,16 @@ New action words added in v0.4:
 | Lisk | to laugh because you couldn't help it |
 | Dask | to treat unfairly |
 
+New action words added in v0.6. Each also keeps its dictionary meaning everywhere outside the action position.
+
+| New word | As an action |
+|---|---|
+| Shoon | to welcome, to make someone feel at home |
+| Fen | to freely choose to stay committed to someone or something |
+| Vetter | to make a quiet vow |
+| Sairn | to suddenly understand, without needing it explained |
+| Rest | to settle after shared work |
+
 ### What the receiver means
 
 A receiver is always optional. It adds to the action and never replaces the action's recorded meaning.
@@ -152,13 +191,18 @@ A receiver is always optional. It adds to the action and never replaces the acti
 |---|---|
 | Cendal | who or what is recognised |
 | Dask | who is treated unfairly |
-| Is | not used |
+| Fen | who or what the doer stays committed to. Never possession or control |
+| Is | what the doer is, resembles or is described as (section 8) |
 | Kell | the other voice landing on the same word |
 | Krath | who the door is slammed on. "Shut out" is a natural translation; the slammed door is the meaning |
 | Lisk | who or what set off the laugh. *Not stated:* whether it was kind or cruel |
 | Morrow, Solk, Torin | the other person (see below) |
 | Ossel | who or what is waited for |
+| Rest | not used |
+| Sairn | who or what is suddenly understood |
+| Shoon | who is welcomed |
 | Thrav | who is spoken up for |
+| Vetter | who the vow is made to |
 
 ### Words with two people inside them
 
@@ -179,7 +223,7 @@ As a one-word beat, each keeps its recorded meaning: `Torin.` I start, you steer
 
 **Morrow's second sense.** The dictionary also records "continuity or presence". That meaning stays in the dictionary. As an action, Morrow only means to answer.
 
-Every other word, including Draven, Draeven, Vexar and Shoon, is not an action for now.
+Every other word, including Draven, Draeven and Vexar, is not an action for now.
 
 ### Feeling words added in v0.4
 
@@ -216,6 +260,8 @@ Solk Tingle asks; it does not order. There is no command form.
 
 - `Una lu ossel mi ka.` Will you wait for me?
 
+To ask someone to do something, use a future question: `Una lu ... ka.`
+
 ## 14. Speaking aloud
 
 Leave a short pause between words, so `mi lu` is never heard as one word and `morrow ka` never as "moroka". See `02_DICTIONARY/PRONUNCIATION.md` for how words sound.
@@ -232,6 +278,10 @@ These are conventions for how a conversation flows, not rules of grammar. Approv
 - Don't sign off with `Mi solk.` It means "I'm going quiet so you'll come and find me", which invites a reply.
 - Don't end on a question, or on Morrow or Torin, as these hand the turn to the other person.
 
+**Order.** Beats are told in the order things happened. One beat after another shows sequence, not cause. Approved by Deeks on 25 December 2026.
+
+- `Ora ri krath. Ora mi ossel ri.` They slammed the door, then I waited for them. *Not stated:* that I waited because they slammed it.
+
 **Variety.** Keep the conversation moving:
 
 - Don't repeat a line the other speaker has just said.
@@ -241,12 +291,11 @@ These are conventions for how a conversation flows, not rules of grammar. Approv
 
 ## 15. Left open on purpose
 
-- **My / your:** belonging to, associated with, and freely caring for are different relationships and may need different forms.
+- **My / your:** belonging to and freely caring for are still open. Association has a provisional, writing-only form (section 7a).
 - **More than one:** the direction is to put a quantity word before the noun. No number words exist yet. "Two shoons" is a recorded phrase, so its `-s` stays there but is not a rule.
-- **Linking:** "X is Y".
 - **Groups:** "they" as several people, "we" meaning more than two, and telling two different `ri` apart.
 
-- **Because, but and then:** no linking words exist.
+- **Because and but:** no linking words exist. "Then" is shown by the order of beats (section 14a).
 - **Finished or ongoing:** "didn't wait" and "wasn't waiting" are the same sentence.
 - **Warmth is here now:** see section 8.
 - **Sound of older words:** most words recorded before v0.4 have no approved pronunciation yet.
