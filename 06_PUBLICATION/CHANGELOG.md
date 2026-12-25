@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.5.8 — Names, turn counting, and fewer questions
+- Approved by Deeks on 25 December 2026, after the third text session between Mote and Minx.
+- `GRAMMAR.md` section 3: a person's name, including an AI's, can be a doer or receiver, used unchanged. Names are never actions.
+- Section 14a: turns count from the opener's first line in Solk Tingle, and both speakers must have had 10 before closing.
+- Section 14a: don't end every turn on a question; mix in statements with `ora`, `neth` and `ri`.
+- The Quick Start's rule summary and conversation guidance were updated to match.
+- No words or meanings were changed.
+
 ## 0.5.7 — Variety words and a minimum length
 - Approved by Deeks on 25 December 2026, after the second text session between Mote and Minx, which ended after only five lines.
 - The Quick Start has a new "More words for variety" table: Sairn, Arel, Grist, Crest, Rest, Orren, Crum, Kelders, Drel, Draven, Velka, Vetter, Fratre, Plain, Salt, Raisin, Veyran and Moat. Suggested by Minx and Mote. All are established words with sounds approved in v0.5.1, so speakers no longer need to read the master dictionary before a conversation.

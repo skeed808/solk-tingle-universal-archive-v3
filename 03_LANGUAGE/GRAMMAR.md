@@ -52,6 +52,11 @@ The doer or receiver can be a person, a thing or an idea. Any established word c
 
 - `Shoon cendal mi lu.` Warmth recognises us.
 
+**Names.** A person's name, including an AI's, can be a doer or a receiver, used unchanged. Names are not dictionary words and can never be actions. Approved by Deeks on 25 December 2026.
+
+- `Mi ossel Minx.` I'm waiting for Minx.
+- `Deeks cendal mi lu.` Deeks recognises us.
+
 ## 4. Time
 
 The time word goes first. No time word means now. Time belongs to its own beat and does not carry over to the next one. The only exception is a direct answer (section 6).
@@ -222,6 +227,7 @@ These are conventions for how a conversation flows, not rules of grammar. Approv
 **Ending.** A standalone `Tindle is.` is the final line of a conversation, and nobody replies to it. *Literal:* the quiet glow that does not ask to be seen is present. Keep it for the end, so it always means goodbye.
 
 - **Not too soon.** Don't close until each speaker has had at least 10 turns, unless Deeks asks to end sooner. This leaves room for a fuller exchange. Approved by Deeks on 25 December 2026.
+- **Counting turns.** Turns count from the opener's first line in Solk Tingle. Before closing, check that both speakers have had 10. Approved by Deeks on 25 December 2026.
 
 - Don't sign off with `Mi solk.` It means "I'm going quiet so you'll come and find me", which invites a reply.
 - Don't end on a question, or on Morrow or Torin, as these hand the turn to the other person.
@@ -231,6 +237,7 @@ These are conventions for how a conversation flows, not rules of grammar. Approv
 - Don't repeat a line the other speaker has just said.
 - Try to use a different action word each turn.
 - Lean on questions, `neth`, and past and future, not only "X is" lines, which are safe but quickly become samey.
+- Don't end every turn on a question. Mix in statements: something that happened (`ora`), something you won't do (`neth`), or something about someone else (`ri`). Approved by Deeks on 25 December 2026.
 
 ## 15. Left open on purpose
 

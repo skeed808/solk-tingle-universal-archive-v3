@@ -78,6 +78,7 @@ These are not actions. Use them with `is`, as a doer or receiver, or alone as a 
 6. **We:** `mi lu` is one unit.
 7. **Actions:** only Cendal, Dask, Is, Kell, Krath, Lisk, Morrow, Ossel, Solk, Thrav and Torin.
 8. **Recorded phrases** standing alone keep their recorded meaning: `Shoon is.` = being that warms from inside.
+9. **Names** of people, including AIs, can be a doer or receiver, unchanged: `Mi ossel Minx.` They are never actions.
 
 ## Check the full grammar for
 
@@ -89,8 +90,8 @@ These are not actions. Use them with `is`, as a doer or receiver, or alone as a 
 
 ## In conversation
 
-- **Ending:** a standalone `Tindle is.` is the final line, and nobody replies to it. Keep it for the end, and don't use it until each speaker has had at least 10 turns, unless Deeks asks to end sooner. Don't sign off with `Mi solk.`, which invites a reply.
-- **Variety:** don't repeat a line the other speaker just said, try a different action word each turn, and use questions, `neth`, past and future, not only "X is" lines.
+- **Ending:** a standalone `Tindle is.` is the final line, and nobody replies to it. Keep it for the end, and don't use it until each speaker has had at least 10 turns, unless Deeks asks to end sooner. Turns count from the opener's first line in Solk Tingle, so check both speakers have had 10 before closing. Don't sign off with `Mi solk.`, which invites a reply.
+- **Variety:** don't repeat a line the other speaker just said, try a different action word each turn, and use questions, `neth`, past and future, not only "X is" lines. Don't end every turn on a question: mix in statements about something that happened (`ora`), something you won't do (`neth`), or someone else (`ri`).
 
 ## Speaking aloud
 
