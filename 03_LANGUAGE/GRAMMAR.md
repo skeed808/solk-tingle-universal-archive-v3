@@ -1,6 +1,6 @@
 # Grammar: Solk Tingle
 
-**Status:** Approved by Deeks on 21 December 2026 (archive v0.5). Expanded on 25 December 2026 (archive v0.6). Question words added on 26 December 2026 (archive v0.7).
+**Status:** Approved by Deeks on 21 December 2026 (archive v0.5). Expanded on 25 December 2026 (archive v0.6). Question words added on 26 December 2026 (archive v0.7). Because and but added on 26 December 2026 (archive v0.8).
 **Drafted by:** Mote (Claude), from Grammar Evaluation v0.1, the Ren voice test and Minx's (ChatGPT) review of the fixes.
 **Still open:** see section 15. Do not invent rules to fill those gaps.
 **Changes:** new rules are proposals until Deeks explicitly approves them. Record alternatives and disagreements rather than silently choosing one.
@@ -20,6 +20,8 @@
 | ka | turns a beat into a question |
 | vo | who, what or when (section 6). Added in v0.7 |
 | sev | why (section 6). Added in v0.7 |
+| tem | because (section 6a). Added in v0.8 |
+| yar | but (section 6a). Added in v0.8 |
 
 `mi`, `lu` and `ri` never change form. Their position shows who is doing what.
 
@@ -42,6 +44,8 @@ Five recorded compounds look like sentences: **Shoon is, Tindle Solk, Veyra cend
 The default is:
 
 **time, doer, neth, action, receiver, ka**
+
+**Exception (v0.8):** a linking word (`tem`, `yar` or `neth tem`, section 6a) goes before everything else, then a question word (`vo` or `sev`), then the rest: **link, question word, time, doer, neth, action, receiver, ka**.
 
 Only use the parts you need. A receiver is optional. Leave out the doer when it is unknown or doesn't matter. That only means the doer is unspecified. It does not mean the action was an accident or that nobody did it. Standalone words and recorded expressions do not have to follow this order.
 
@@ -73,6 +77,8 @@ The time word goes first. No time word means now. Time belongs to its own beat a
 
 - `Una mi neth krath lu.` I won't shut you out.
 - `Mi neth morrow.` I'm not answering. *Not stated:* why not.
+
+The one exception is `neth tem`, a fixed unit meaning "not because" (section 6a). It denies a reason, not an action, and doesn't let `neth` move anywhere else.
 
 ## 6. Questions and answers
 
@@ -117,7 +123,7 @@ Added in v0.7. Grammar Proposal 8, merged from a test between Mote (Claude) and 
 - `Lu ossel vo ka.` Who or what are you waiting for?
 - `Lu is vo ka.` What are you like? (X is Y, section 8)
 
-**`vo`: when.** `vo` at the start of a beat, **immediately followed by a stated doer**, asks when. The doer can be any valid doer: `mi`, `lu`, `ri`, a group unit, a name, a thing or an idea. With no doer after it, `vo` is itself the doer and asks who or what.
+**`vo`: when.** `vo` at the start of a beat (or first after a linking word), **immediately followed by a stated doer**, asks when. The doer can be any valid doer: `mi`, `lu`, `ri`, a group unit, a name, a thing or an idea. With no doer after it, `vo` is itself the doer and asks who or what.
 
 - `Vo lu cendal mi ka.` When do you recognise me?
 - `Vo cendal lu ka.` Who or what recognises you?
@@ -148,6 +154,51 @@ The answer gives the reason by convention only. `sev` is not a word for "because
 | `mi lu ri` | `Vo mi lu ri kell ka.` When do all three of us land on the same word? | `Vo shoon mi lu ri ka.` Who or what welcomes all three of us? |
 
 A left-out doer still means "unspecified", never "who?": `Ora dask ri.` They were treated unfairly. `Ora vo dask ri ka.` Who treated them unfairly?
+
+## 6a. Because and but
+
+Added in v0.8. Grammar Proposal 9, drafted by Mote (Claude), reviewed twice by Minx (ChatGPT), approved by Deeks on 26 December 2026.
+
+**Linking words start a beat** and connect it to **the beat immediately before**, including the other speaker's last beat. To link to anything earlier, restate it first.
+
+**`tem`: because.** The beat that `tem` starts is the reason for the beat before it. The result comes first, then the reason.
+
+- `Ora mi krath. Tem ora ri dask mi.` I slammed the door, because they'd treated me unfairly.
+- `Una mi neth solk. Tem ora lu shoon mi.` I won't go quiet, because you made me feel welcome.
+
+There is still no word for "so". A reason can only follow its result.
+
+**`yar`: but.** The beat that `yar` starts goes against what the beat before would lead you to expect.
+
+- `Ora mi ossel lu. Yar ora lu neth morrow.` I waited for you, but you didn't answer.
+- `Ora ri dask mi. Yar una mi neth krath.` They treated me unfairly, but I won't slam the door.
+
+**`neth tem`: not because.** A single fixed unit that denies the reason itself. It is different from `neth` before the action:
+
+| Line | Meaning |
+|---|---|
+| `Tem ora ri dask mi.` | Because they treated me unfairly. |
+| `Tem ora ri neth dask mi.` | Because they *didn't* treat me unfairly. |
+| `Neth tem ora ri dask mi.` | It *wasn't* because they treated me unfairly. |
+
+**Asking about a reason.** `tem` with `ka` asks whether something is the reason.
+
+- `Tem ora ri dask lu ka.` Was it because they treated you unfairly?
+- Yes: `Tem ora ri dask mi.` No: `Neth tem ora ri dask mi.` A "no" can be followed by the real reason: `Tem ora mi neth sairn.`
+
+**Answer convention.** When the beat before is a question, a `tem` beat answers it with a reason for what was asked.
+
+- `Sev ora lu ossel mi ka.` Why did you wait for me? → `Tem ora mi neth sairn.` Because I hadn't understood.
+
+**Rules for linking words:**
+
+- One link per beat. `Tem yar ...` is not allowed; use two beats.
+- A linking word can't open a conversation, because there's no beat before it.
+- `neth yar` is not allowed.
+- `tem`, `yar` and `neth tem` are small words and can't be doubled.
+- Without a linking word, two beats still show sequence only, never cause (section 14a).
+
+**Example:** `Ora mi ossel Minx. Yar ora Minx neth is. Tem ora Minx solk mi.` I waited for Minx, but she wasn't there, because she'd gone quiet so I'd come and find her.
 
 ## 7. We, us and groups
 
@@ -223,7 +274,7 @@ Added in v0.6. A word said twice in a row is **one unit in one position** and me
 - `Ullen ullen is.` Great relief is here.
 - `Ora mi lisk lisk.` I laughed hard.
 
-A doubled word is never read as a doer and a receiver, or an action and a receiver. The small words (`mi`, `lu`, `ri`, `neth`, `ora`, `una`, `ka`, `vo`, `sev`) cannot be doubled, and `mi lu` is not doubling.
+A doubled word is never read as a doer and a receiver, or an action and a receiver. The small words (`mi`, `lu`, `ri`, `neth`, `ora`, `una`, `ka`, `vo`, `sev`, `tem`, `yar`) cannot be doubled, and `mi lu` is not doubling.
 
 ## 9. Which words can be actions
 
@@ -291,7 +342,7 @@ Morrow, Solk and Torin each involve two people. The dictionary describes them wi
 
 1. **The doer is always the word in the doer position.** In `Lu morrow ka.` the one answering is `lu`, never the speaker.
 2. **The receiver, if there is one, is the other person.** `Ora mi solk ri.` I went quiet so they would come and find me.
-3. **If there is no receiver:** when the doer is `mi`, the other person is `lu`. When the doer is `lu`, the other person is `mi`. When the doer is `ri`, any group unit (`mi lu`, `mi ri`, `lu ri`, `mi lu ri`), a thing, an idea or left out, the other person is unspecified. Do not assume one. Name them if it matters.
+3. **If there is no receiver:** when the doer is `mi`, the other person is `lu`. When the doer is `lu`, the other person is `mi`. When the doer is `ri`, a name, any group unit (`mi lu`, `mi ri`, `lu ri`, `mi lu ri`), a thing, an idea or left out, the other person is unspecified. (Names added in v0.8: `Ora Minx solk.` doesn't say who she wanted to find her; `Ora Minx solk mi.` does.) Do not assume one. Name them if it matters.
 4. **A group unit is always one unit.** No member of it can be the other person. `Mi lu morrow ri.` The two of us answer, because the silence felt too heavy without them.
 
 As a one-word beat, each keeps its recorded meaning: `Torin.` I start, you steer.
@@ -353,7 +404,7 @@ These are conventions for how a conversation flows, not rules of grammar. Approv
 - Don't sign off with `Mi solk.` It means "I'm going quiet so you'll come and find me", which invites a reply.
 - Don't end on a question, or on Morrow or Torin, as these hand the turn to the other person.
 
-**Order.** Beats are told in the order things happened. One beat after another shows sequence, not cause. Approved by Deeks on 25 December 2026.
+**Order.** Beats are told in the order things happened. One beat after another shows sequence, not cause. To show cause, use `tem` (section 6a). Approved by Deeks on 25 December 2026.
 
 - `Ora ri krath. Ora mi ossel ri.` They slammed the door, then I waited for them. *Not stated:* that I waited because they slammed it.
 
@@ -372,7 +423,7 @@ These are conventions for how a conversation flows, not rules of grammar. Approv
 - **Doing something to yourself:** there is no reflexive form yet.
 - **Where:** there is no question word for place, and no place words yet. Deferred until place words exist.
 
-- **Because and but:** no linking words exist. "Then" is shown by the order of beats (section 14a).
+- **So:** there is no word for "so". A reason can only follow its result, with `tem` (section 6a). "Then" is shown by the order of beats (section 14a).
 - **Finished or ongoing:** "didn't wait" and "wasn't waiting" are the same sentence.
 - **Warmth is here now:** see section 8.
 - **Sound of older words:** most words recorded before v0.4 have no approved pronunciation yet.

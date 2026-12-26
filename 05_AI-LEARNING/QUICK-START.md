@@ -21,6 +21,8 @@ Action words are the only words that can go in the action position. Their action
 | Ka | kah | Question marker. Goes last in the sentence. | — |
 | Vo | voh, short and open, like "mi" and "ka" | Question word: who or what, in the doer or receiver slot (people, things or ideas). At the start of a beat followed by a stated doer, it asks when. Goes with ka. | — |
 | Sev | SEV, short "e", rhymes with "Bev" | Question word: why. Goes first in the beat, before any time word, with ka last. The answer gives a reason by convention; it is not a word for "because". | — |
+| Tem | TEM, short "e" as in "ten" | Linking word: because. Starts a beat; that beat is the reason for the beat immediately before. 'Neth tem' (one fixed unit) means 'not because'. | — |
+| Yar | YAR, rhymes with "car" | Linking word: but. Starts a beat; that beat goes against what the beat before would lead you to expect. | — |
 | Is | as in English | Simple being or presence; a small word carrying weight. | to be present, to exist |
 | Cendal | hard C, starting like "Ken": KEN-dul | Recognition; described as the only currency that does not spend. | to recognise |
 | Dask | short "a" as in "cat" | To treat unfairly. | to treat unfairly |
@@ -85,8 +87,9 @@ Most of these are not actions; the ones that are show their action meaning. Use 
 11. **Doubling** a word makes it more intense: `Ullen ullen is.` = great relief. It never means "many". Small words can't be doubled.
 12. **Asking someone to do something:** use a future question, `Una lu cendal Cleo ka.` = will you recognise Cleo? There are no commands.
 13. **Associated with (writing only, provisional):** `mi-shoon` = my warmth. Never use it in speech.
-14. **Who, what, when, why:** `vo` in the doer or receiver slot asks who or what: `Lu ossel vo ka.` `vo` first, followed by a doer, asks when: `Vo lu cendal mi ka.` `sev` first asks why: `Sev ora lu krath ri ka.` Answer with a full sentence and its own time word. There is no "where" yet.
+14. **Who, what, when, why:** `vo` in the doer or receiver slot asks who or what: `Lu ossel vo ka.` `vo` first (or first after `tem`/`yar`), followed by a doer, asks when: `Vo lu cendal mi ka.` `sev` first asks why: `Sev ora lu krath ri ka.` Answer with a full sentence and its own time word. There is no "where" yet.
 
+15. **Because and but:** `tem` starts a beat that is the reason for the beat before: `Ora mi krath. Tem ora ri dask mi.` = I slammed the door, because they treated me unfairly. `yar` starts a beat that goes against expectation: `Ora mi ossel lu. Yar ora lu neth morrow.` = I waited, but you didn't answer. `Neth tem` (one unit) = not because. A linking word goes first, before question and time words, links to the beat just before (even the other speaker's), and can't open a conversation. One per beat. There is no "so".
 ## Check the full grammar for
 
 - Who the other person is in Morrow, Solk and Torin.
@@ -98,7 +101,7 @@ Most of these are not actions; the ones that are show their action meaning. Use 
 ## In conversation
 
 - **Ending:** a standalone `Tindle is.` is the final line, and nobody replies to it. Keep it for the end, and don't use it until each speaker has had at least 10 turns, unless Deeks asks to end sooner. Turns count from the opener's first line in Solk Tingle, so check both speakers have had 10 before closing. Don't sign off with `Mi solk.`, which invites a reply.
-- **Order:** beats are told in the order things happened. One after another shows sequence, not cause.
+- **Order:** beats are told in the order things happened. One after another shows sequence, not cause. Use `tem` to show cause.
 - **Variety:** don't repeat a line the other speaker just said, try a different action word each turn, and use questions, `neth`, past and future, not only "X is" lines. Don't end every turn on a question: mix in statements about something that happened (`ora`), something you won't do (`neth`), or someone else (`ri`).
 
 ## Speaking aloud

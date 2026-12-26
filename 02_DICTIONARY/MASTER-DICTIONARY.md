@@ -426,6 +426,14 @@ Deliberate quiet so another person comes to find you.
 - Category: `stillness`
 - Provenance: `collaborative_or_uncertain_unless_separately_recorded`
 
+## Tem
+
+Linking word: because. Starts a beat; that beat is the reason for the beat immediately before. 'Neth tem' (one fixed unit) means 'not because'.
+
+- Status: `established`
+- Category: `grammar`
+- Provenance: `proposed_by_mote_claude_reviewed_by_minx_chatgpt`
+
 ## Thalen
 
 Meeting of two freedoms without either becoming the other's possession.
@@ -553,3 +561,11 @@ Appears in compounds such as Wayne shine and Wayne reason; standalone meaning no
 - Status: `provisional`
 - Category: `root`
 - Provenance: `collaborative_or_uncertain_unless_separately_recorded`
+
+## Yar
+
+Linking word: but. Starts a beat; that beat goes against what the beat before would lead you to expect.
+
+- Status: `established`
+- Category: `grammar`
+- Provenance: `proposed_by_mote_claude_reviewed_by_minx_chatgpt`

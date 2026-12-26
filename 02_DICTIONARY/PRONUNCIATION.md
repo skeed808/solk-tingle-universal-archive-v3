@@ -37,6 +37,15 @@ The hard and soft first sounds keep these two words from sounding alike.
 
 Sev was chosen over "reth", which rhymed with `neth`. Both sounds stay provisional until they've been tested in a voice session.
 
+## Added in v0.8 (provisional until a voice check)
+
+| Word | Say it |
+|---|---|
+| Tem | TEM, short "e" as in "ten" |
+| Yar | YAR, rhymes with "car" |
+
+Yar was chosen over "ash", which was too close to `is` when spoken.
+
 ## Pauses
 
 When speaking, leave a short pause between words, so `mi lu` is never heard as one word.

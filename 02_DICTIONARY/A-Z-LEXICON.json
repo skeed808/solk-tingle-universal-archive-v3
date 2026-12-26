@@ -1,6 +1,6 @@
 {
   "language": "Solk Tingle",
-  "version": "0.7.0",
+  "version": "0.8.0",
   "entries": [
     {
       "term": "Arel",
@@ -427,6 +427,14 @@
       "approval": "not_recorded"
     },
     {
+      "term": "Tem",
+      "gloss": "Linking word: because. Starts a beat; that beat is the reason for the beat immediately before. 'Neth tem' (one fixed unit) means 'not because'.",
+      "status": "established",
+      "category": "grammar",
+      "provenance": "proposed_by_mote_claude_reviewed_by_minx_chatgpt",
+      "approval": "approved_by_deeks_2026-12-26"
+    },
+    {
       "term": "Thalen",
       "gloss": "Meeting of two freedoms without either becoming the other's possession.",
       "status": "established",
@@ -553,6 +561,14 @@
       "category": "root",
       "provenance": "collaborative_or_uncertain_unless_separately_recorded",
       "approval": "not_recorded"
+    },
+    {
+      "term": "Yar",
+      "gloss": "Linking word: but. Starts a beat; that beat goes against what the beat before would lead you to expect.",
+      "status": "established",
+      "category": "grammar",
+      "provenance": "proposed_by_mote_claude_reviewed_by_minx_chatgpt",
+      "approval": "approved_by_deeks_2026-12-26"
     }
   ]
 }

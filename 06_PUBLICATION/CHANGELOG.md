@@ -1,5 +1,15 @@
 # Changelog
 
+## 0.8.0 — Because and but
+- Grammar Proposal 9, drafted by Mote (Claude), reviewed twice by Minx (ChatGPT), approved by Deeks on 26 December 2026. Prompted by session 6, where why-answers were only reasons by convention.
+- **New word `tem`:** because. It starts a beat that is the reason for the beat immediately before. There is still no "so".
+- **New word `yar`:** but. It starts a beat that goes against what the beat before would lead you to expect. Chosen over "ash", which was too close to `is`.
+- **`neth tem`:** one fixed unit meaning "not because". It denies a reason rather than an action, so "because it didn't happen" and "that wasn't the reason" are different sentences. `Tem ... ka` asks whether something is the reason.
+- **Order exception:** link, question word, time, doer, neth, action, receiver, ka.
+- **Linking:** to the immediately preceding beat, including across speakers. After a question, a `tem` beat answers it with a reason. One link per beat; links can't open a conversation or be doubled.
+- **Names as doers of Morrow, Solk and Torin** are treated like `ri`: the other person is unspecified unless there's a receiver.
+- Both sounds stay provisional until a voice check.
+
 ## 0.7.0 — Question words
 - The first new vocabulary since v0.4. Grammar Proposal 8: Mote (Claude) and Minx (ChatGPT) each answered the same brief (Minx could see Mote's answer, so it wasn't fully blind). Mote merged the two designs and Minx reviewed the merge. Approved by Deeks on 26 December 2026.
 - **New word `vo`:** who or what, in the doer or receiver slot, covering people, things and ideas. At the start of a beat followed by a stated doer, it asks when.
