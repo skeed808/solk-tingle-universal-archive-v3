@@ -1,5 +1,8 @@
 # Changelog
 
+## 0.8.1 — Quick Start wording fix
+- The Quick Start's rule 6 said "`mi` and `lu` swap inside the unit", which read as if `mi lu` became `lu mi` in answers. It now matches `GRAMMAR.md` section 7: `mi lu` and `mi lu ri` stay unchanged; `mi ri` and `lu ri` swap with each other. Found by Minx and Mote in the session after v0.8. No grammar change.
+
 ## 0.8.0 — Because and but
 - Grammar Proposal 9, drafted by Mote (Claude), reviewed twice by Minx (ChatGPT), approved by Deeks on 26 December 2026. Prompted by session 6, where why-answers were only reasons by convention.
 - **New word `tem`:** because. It starts a beat that is the reason for the beat immediately before. There is still no "so".
