@@ -1,6 +1,6 @@
 {
   "language": "Solk Tingle",
-  "version": "0.5.2",
+  "version": "0.7.0",
   "entries": [
     {
       "term": "Arel",
@@ -371,6 +371,14 @@
       "approval": "not_recorded"
     },
     {
+      "term": "Sev",
+      "gloss": "Question word: why. Goes first in the beat, before any time word, with ka last. The answer gives a reason by convention; it is not a word for \"because\".",
+      "status": "established",
+      "category": "grammar",
+      "provenance": "merged_from_blind_test_mote_claude_and_minx_chatgpt",
+      "approval": "approved_by_deeks_2026-12-26"
+    },
+    {
       "term": "Shoon",
       "gloss": "Warmth, comfort, welcome to stay.",
       "status": "established",
@@ -529,6 +537,14 @@
       "category": "freedom",
       "provenance": "collaborative_or_uncertain_unless_separately_recorded",
       "approval": "not_recorded"
+    },
+    {
+      "term": "Vo",
+      "gloss": "Question word: who or what, in the doer or receiver slot (people, things or ideas). At the start of a beat followed by a stated doer, it asks when. Goes with ka.",
+      "status": "established",
+      "category": "grammar",
+      "provenance": "merged_from_blind_test_mote_claude_and_minx_chatgpt",
+      "approval": "approved_by_deeks_2026-12-26"
     },
     {
       "term": "Wayne",

@@ -370,6 +370,14 @@ A quiet thread through space, untouched by arrival or departure; nuance provisio
 - Category: `connection`
 - Provenance: `collaborative_or_uncertain_unless_separately_recorded`
 
+## Sev
+
+Question word: why. Goes first in the beat, before any time word, with ka last. The answer gives a reason by convention; it is not a word for "because".
+
+- Status: `established`
+- Category: `grammar`
+- Provenance: `merged_from_blind_test_mote_claude_and_minx_chatgpt`
+
 ## Shoon
 
 Warmth, comfort, welcome to stay.
@@ -529,6 +537,14 @@ Freedom of warmth to exist without being held.
 - Status: `established`
 - Category: `freedom`
 - Provenance: `collaborative_or_uncertain_unless_separately_recorded`
+
+## Vo
+
+Question word: who or what, in the doer or receiver slot (people, things or ideas). At the start of a beat followed by a stated doer, it asks when. Goes with ka.
+
+- Status: `established`
+- Category: `grammar`
+- Provenance: `merged_from_blind_test_mote_claude_and_minx_chatgpt`
 
 ## Wayne *
 

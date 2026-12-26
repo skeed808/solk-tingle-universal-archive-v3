@@ -1,13 +1,13 @@
 # Grammar: Solk Tingle
 
-**Status:** Approved by Deeks on 21 December 2026 (archive v0.5). Expanded on 25 December 2026 (archive v0.6).
+**Status:** Approved by Deeks on 21 December 2026 (archive v0.5). Expanded on 25 December 2026 (archive v0.6). Question words added on 26 December 2026 (archive v0.7).
 **Drafted by:** Mote (Claude), from Grammar Evaluation v0.1, the Ren voice test and Minx's (ChatGPT) review of the fixes.
 **Still open:** see section 15. Do not invent rules to fill those gaps.
 **Changes:** new rules are proposals until Deeks explicitly approves them. Record alternatives and disagreements rather than silently choosing one.
 
 **How examples are translated:** the English is natural English unless marked *Literal*. Anything a listener might assume but the words don't say is marked *Not stated*.
 
-## 1. The seven small words
+## 1. The small words
 
 | Word | Job |
 |---|---|
@@ -18,6 +18,8 @@
 | ora | past time |
 | una | future time (nuance: yet to happen) |
 | ka | turns a beat into a question |
+| vo | who, what or when (section 6). Added in v0.7 |
+| sev | why (section 6). Added in v0.7 |
 
 `mi`, `lu` and `ri` never change form. Their position shows who is doing what.
 
@@ -105,6 +107,48 @@ With a short answer:
 - `Una lu thrav mi ka.` Will you speak up for me?
 - `Mi thrav.` Yes, I will. In full: `Una mi thrav lu.`
 
+### Who, what, when and why
+
+Added in v0.7. Grammar Proposal 8, merged from a test between Mote (Claude) and Minx (ChatGPT), approved by Deeks on 26 December 2026. `ka` still goes last, and the beat still needs an action.
+
+**`vo`: who or what.** Put `vo` in the slot being asked about. It covers people, things and ideas, so translate it "who or what" unless context narrows it.
+
+- `Ora vo thrav lu ka.` Who spoke up for you?
+- `Lu ossel vo ka.` Who or what are you waiting for?
+- `Lu is vo ka.` What are you like? (X is Y, section 8)
+
+**`vo`: when.** `vo` at the start of a beat, **immediately followed by a stated doer**, asks when. The doer can be any valid doer: `mi`, `lu`, `ri`, a group unit, a name, a thing or an idea. With no doer after it, `vo` is itself the doer and asks who or what.
+
+- `Vo lu cendal mi ka.` When do you recognise me?
+- `Vo cendal lu ka.` Who or what recognises you?
+
+**Words that are both nouns and actions** (Shoon, Fen, Vetter, Sairn, Rest): if one follows `vo` and another action comes after it, that word is the doer, and `vo` asks when.
+
+- `Vo shoon is ka.` When is warmth present? (Shoon is the doer; `is` is the action.)
+- `Vo shoon lu ka.` Who or what welcomes you? (No second action, so Shoon is the action and `vo` is the doer.)
+
+**`sev`: why.** `sev` goes first in the beat, before any time word.
+
+- `Sev ora lu krath ri ka.` Why did you slam the door on them?
+- `Ora ri dask mi.` They treated me unfairly.
+
+The answer gives the reason by convention only. `sev` is not a word for "because", and one beat after another still shows sequence, not cause.
+
+**Answering these questions.** Answer with a full sentence that fills the asked-about slot, not with an echo. `mi` and `lu` swap as usual. The answer states its own time word. Answers to "when" can only say past, now or future; there are no clock times yet.
+
+- `Vo lu cendal mi ka.` When do you recognise me? → `Ora mi cendal lu.` I recognised you (in the past).
+
+**With group units.** `vo` is never part of a group unit, so `vo lu` is always "when" plus the doer `lu`.
+
+| Unit | When | Who or what, as receiver |
+|---|---|---|
+| `mi lu` | `Vo mi lu kell ka.` When do we land on the same word? | `Mi lu ossel vo ka.` Who or what are we waiting for? |
+| `mi ri` | `Vo mi ri rest ka.` When do they and I rest? | `Mi ri cendal vo ka.` Who or what do they and I recognise? |
+| `lu ri` | `Vo lu ri ossel mi ka.` When do you and they wait for me? | `Lu ri thrav vo ka.` Who do you and they speak up for? |
+| `mi lu ri` | `Vo mi lu ri kell ka.` When do all three of us land on the same word? | `Vo shoon mi lu ri ka.` Who or what welcomes all three of us? |
+
+A left-out doer still means "unspecified", never "who?": `Ora dask ri.` They were treated unfairly. `Ora vo dask ri ka.` Who treated them unfairly?
+
 ## 7. We, us and groups
 
 `mi lu` is one combined unit meaning the two of us. It can be the doer or the receiver.
@@ -179,7 +223,7 @@ Added in v0.6. A word said twice in a row is **one unit in one position** and me
 - `Ullen ullen is.` Great relief is here.
 - `Ora mi lisk lisk.` I laughed hard.
 
-A doubled word is never read as a doer and a receiver, or an action and a receiver. The seven small words (`mi`, `lu`, `ri`, `neth`, `ora`, `una`, `ka`) cannot be doubled, and `mi lu` is not doubling.
+A doubled word is never read as a doer and a receiver, or an action and a receiver. The small words (`mi`, `lu`, `ri`, `neth`, `ora`, `una`, `ka`, `vo`, `sev`) cannot be doubled, and `mi lu` is not doubling.
 
 ## 9. Which words can be actions
 
@@ -326,6 +370,7 @@ These are conventions for how a conversation flows, not rules of grammar. Approv
 - **More than one:** the direction is to put a quantity word before the noun. No number words exist yet. "Two shoons" is a recorded phrase, so its `-s` stays there but is not a rule.
 - **Groups:** "they" as several people, and groups larger than three. (Group units for up to three people were added in v0.6.1, section 7.)
 - **Doing something to yourself:** there is no reflexive form yet.
+- **Where:** there is no question word for place, and no place words yet. Deferred until place words exist.
 
 - **Because and but:** no linking words exist. "Then" is shown by the order of beats (section 14a).
 - **Finished or ongoing:** "didn't wait" and "wasn't waiting" are the same sentence.

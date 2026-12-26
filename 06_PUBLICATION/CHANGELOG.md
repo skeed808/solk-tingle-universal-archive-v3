@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.7.0 — Question words
+- The first new vocabulary since v0.4. Grammar Proposal 8: Mote (Claude) and Minx (ChatGPT) each answered the same brief (Minx could see Mote's answer, so it wasn't fully blind). Mote merged the two designs and Minx reviewed the merge. Approved by Deeks on 26 December 2026.
+- **New word `vo`:** who or what, in the doer or receiver slot, covering people, things and ideas. At the start of a beat followed by a stated doer, it asks when.
+- **New word `sev`:** why. It goes first in the beat. The answer gives a reason by convention only; there is still no word for "because".
+- Rule for the five noun-and-action words: after `vo`, if another action follows, the word is the doer and `vo` asks when.
+- Answers to these questions are full sentences with their own time word. `vo` and `sev` join the small words and can't be doubled.
+- Both pronunciations stay provisional until a voice check. "Where" stays open until place words exist.
+
 ## 0.6.1 — Groups and telling people apart
 - Grammar Proposal 7, drafted by Mote (Claude), reviewed by Minx (ChatGPT), approved by Deeks on 26 December 2026. No new words.
 - Section 7: group units `mi ri` (me and them), `lu ri` (you and them) and `mi lu ri` (all three), alongside `mi lu`, in a fixed order. A run of these in one slot is one unit. In answers, `mi` and `lu` swap inside the unit.

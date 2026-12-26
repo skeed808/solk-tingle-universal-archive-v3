@@ -28,6 +28,15 @@ Approved by Deeks on 21 December 2026. Capitals show the stressed part.
 
 The hard and soft first sounds keep these two words from sounding alike.
 
+## Added in v0.7 (provisional until a voice check)
+
+| Word | Say it |
+|---|---|
+| Vo | voh, short and open, like "mi" and "ka" |
+| Sev | SEV, short "e", rhymes with "Bev" |
+
+Sev was chosen over "reth", which rhymed with `neth`. Both sounds stay provisional until they've been tested in a voice session.
+
 ## Pauses
 
 When speaking, leave a short pause between words, so `mi lu` is never heard as one word.

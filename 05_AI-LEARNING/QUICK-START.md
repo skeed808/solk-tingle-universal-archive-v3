@@ -19,6 +19,8 @@ Action words are the only words that can go in the action position. Their action
 | Ora | OR-uh | Past-time marker. Goes first in the sentence. | — |
 | Una | OO-nuh | Future-time marker; nuance: yet to happen. Goes first in the sentence. | — |
 | Ka | kah | Question marker. Goes last in the sentence. | — |
+| Vo | voh, short and open, like "mi" and "ka" | Question word: who or what, in the doer or receiver slot (people, things or ideas). At the start of a beat followed by a stated doer, it asks when. Goes with ka. | — |
+| Sev | SEV, short "e", rhymes with "Bev" | Question word: why. Goes first in the beat, before any time word, with ka last. The answer gives a reason by convention; it is not a word for "because". | — |
 | Is | as in English | Simple being or presence; a small word carrying weight. | to be present, to exist |
 | Cendal | hard C, starting like "Ken": KEN-dul | Recognition; described as the only currency that does not spend. | to recognise |
 | Dask | short "a" as in "cat" | To treat unfairly. | to treat unfairly |
@@ -83,6 +85,7 @@ Most of these are not actions; the ones that are show their action meaning. Use 
 11. **Doubling** a word makes it more intense: `Ullen ullen is.` = great relief. It never means "many". Small words can't be doubled.
 12. **Asking someone to do something:** use a future question, `Una lu cendal Cleo ka.` = will you recognise Cleo? There are no commands.
 13. **Associated with (writing only, provisional):** `mi-shoon` = my warmth. Never use it in speech.
+14. **Who, what, when, why:** `vo` in the doer or receiver slot asks who or what: `Lu ossel vo ka.` `vo` first, followed by a doer, asks when: `Vo lu cendal mi ka.` `sev` first asks why: `Sev ora lu krath ri ka.` Answer with a full sentence and its own time word. There is no "where" yet.
 
 ## Check the full grammar for
 
