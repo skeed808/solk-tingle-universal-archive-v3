@@ -75,7 +75,7 @@ Most of these are not actions; the ones that are show their action meaning. Use 
 3. **Not:** `neth` goes right before the action.
 4. **Questions:** `ka` goes last, and the beat needs an action: `Ullen is ka.`
 5. **Yes / no:** repeat the action, with `neth` for no. `mi` and `lu` swap: `Lu solk ka.` → `Mi solk.` The first beat of a direct answer may leave out the time word and receiver; they are taken from the question.
-6. **We:** `mi lu` is one unit.
+6. **We and groups:** `mi lu` (you and me), `mi ri` (me and them), `lu ri` (you and them) and `mi lu ri` (all three) are each one unit in one slot. In answers, `mi` and `lu` swap inside the unit. A unit in the receiver slot can't include the doer. Name people when there's more than one other person.
 7. **Actions:** only Cendal, Dask, Fen, Is, Kell, Krath, Lisk, Morrow, Ossel, Rest, Sairn, Shoon, Solk, Thrav, Torin and Vetter.
 8. **Recorded phrases** standing alone keep their recorded meaning: `Shoon is.` = being that warms from inside.
 9. **Names** of people, including AIs, can be a doer or receiver, unchanged: `Mi ossel Minx.` They are never actions.

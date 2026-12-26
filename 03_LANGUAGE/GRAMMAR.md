@@ -84,7 +84,9 @@ To answer yes, repeat the action. To answer no, repeat it with `neth`. No separa
 |---|---|
 | lu | mi |
 | mi | lu |
-| ri, mi lu, a thing or an idea | stays the same |
+| mi ri | lu ri |
+| lu ri | mi ri |
+| ri, mi lu, mi lu ri, a thing or an idea | stays the same |
 | left out | stays left out |
 
 **Short answers.** The first beat of a direct answer may leave out the time word and the receiver. They are taken from the question. Every later beat follows the normal rules.
@@ -103,11 +105,40 @@ With a short answer:
 - `Una lu thrav mi ka.` Will you speak up for me?
 - `Mi thrav.` Yes, I will. In full: `Una mi thrav lu.`
 
-## 7. We / us
+## 7. We, us and groups
 
 `mi lu` is one combined unit meaning the two of us. It can be the doer or the receiver.
 
 - `Mi lu kell.` We land on the same word.
+
+### Group units
+
+Added in v0.6.1. Three more units are built the same way:
+
+| Unit | Meaning |
+|---|---|
+| `mi lu` | the two of us: you and me |
+| `mi ri` | me and them, not including you |
+| `lu ri` | you and them, not including me |
+| `mi lu ri` | the three of us: you, me and them |
+
+- **One unit, one slot.** An uninterrupted run of these small words in the doer or receiver position is always one unit. Its parts never split into a doer and a receiver. Only these four combinations are valid.
+- **Fixed order:** `mi`, then `lu`, then `ri`. `ri mi` is not a unit.
+- **Answers:** `mi` and `lu` swap inside a unit, as they do on their own (section 6). `ri`, `mi lu` and `mi lu ri` stay the same.
+- **Not the same person in both slots:** a unit in the receiver position can't include the doer. `Mi cendal mi ri.` is not valid. Doing something to yourself is still open (section 15).
+- **Not a plural.** These are fixed combinations of the people already in the conversation. `ri` is still one person, `ri ri` is not allowed, and a plural "they" waits for quantity words.
+
+| Unit | As doer | As receiver | Question, then short answer |
+|---|---|---|---|
+| `mi ri` | `Ora mi ri ossel lu.` They and I waited for you. | `Lu cendal mi ri.` You recognise them and me. | `Ora mi ri ossel lu ka.` → `Lu ri ossel.` |
+| `lu ri` | `Una lu ri rest.` You and they will rest. | `Mi thrav lu ri.` I speak up for you and them. | `Ora lu ri ossel mi ka.` → `Mi ri ossel.` |
+| `mi lu ri` | `Mi lu ri kell.` All three of us land on the same word. | `Ri shoon mi lu ri.` They welcome all three of us. | `Una mi lu ri rest ka.` → `Mi lu ri rest.` |
+
+### Telling people apart
+
+When more than one other person is involved, name each one when they're introduced. Use `ri` only when it's obvious who is meant, and repeat the name whenever there could be confusion.
+
+- `Ora Cleo dask Anita. Ora mi thrav Anita. Ora Anita lisk.` Cleo treated Anita unfairly. I spoke up for Anita. Anita laughed.
 
 ## 7a. Associated with (writing only, provisional)
 
@@ -216,8 +247,8 @@ Morrow, Solk and Torin each involve two people. The dictionary describes them wi
 
 1. **The doer is always the word in the doer position.** In `Lu morrow ka.` the one answering is `lu`, never the speaker.
 2. **The receiver, if there is one, is the other person.** `Ora mi solk ri.` I went quiet so they would come and find me.
-3. **If there is no receiver:** when the doer is `mi`, the other person is `lu`. When the doer is `lu`, the other person is `mi`. When the doer is `ri`, `mi lu`, a thing, an idea or left out, the other person is unspecified. Do not assume one. Name them if it matters.
-4. **`mi lu` is always one unit.** Neither of you can be the other person. `Mi lu morrow ri.` The two of us answer, because the silence felt too heavy without them.
+3. **If there is no receiver:** when the doer is `mi`, the other person is `lu`. When the doer is `lu`, the other person is `mi`. When the doer is `ri`, any group unit (`mi lu`, `mi ri`, `lu ri`, `mi lu ri`), a thing, an idea or left out, the other person is unspecified. Do not assume one. Name them if it matters.
+4. **A group unit is always one unit.** No member of it can be the other person. `Mi lu morrow ri.` The two of us answer, because the silence felt too heavy without them.
 
 As a one-word beat, each keeps its recorded meaning: `Torin.` I start, you steer.
 
@@ -293,7 +324,8 @@ These are conventions for how a conversation flows, not rules of grammar. Approv
 
 - **My / your:** belonging to and freely caring for are still open. Association has a provisional, writing-only form (section 7a).
 - **More than one:** the direction is to put a quantity word before the noun. No number words exist yet. "Two shoons" is a recorded phrase, so its `-s` stays there but is not a rule.
-- **Groups:** "they" as several people, "we" meaning more than two, and telling two different `ri` apart.
+- **Groups:** "they" as several people, and groups larger than three. (Group units for up to three people were added in v0.6.1, section 7.)
+- **Doing something to yourself:** there is no reflexive form yet.
 
 - **Because and but:** no linking words exist. "Then" is shown by the order of beats (section 14a).
 - **Finished or ongoing:** "didn't wait" and "wasn't waiting" are the same sentence.

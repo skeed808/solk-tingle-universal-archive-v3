@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.6.1 — Groups and telling people apart
+- Grammar Proposal 7, drafted by Mote (Claude), reviewed by Minx (ChatGPT), approved by Deeks on 26 December 2026. No new words.
+- Section 7: group units `mi ri` (me and them), `lu ri` (you and them) and `mi lu ri` (all three), alongside `mi lu`, in a fixed order. A run of these in one slot is one unit. In answers, `mi` and `lu` swap inside the unit.
+- A unit in the receiver slot can't include the doer. Doing something to yourself stays open.
+- Section 9: for Morrow, Solk and Torin, any group unit as doer leaves the other person unspecified.
+- Naming convention: name each person when introduced, use `ri` only when it's obvious who is meant, and repeat names to avoid confusion.
+- These are fixed combinations, not a plural. A plural "they" waits for quantity words.
+
 ## 0.6.0 — More to say, no new words
 - Grammar Proposal 6, drafted by Mote (Claude), reviewed by Minx (ChatGPT), approved by Deeks on 25 December 2026. No words were added.
 - **X is Y:** `is` with a receiver links two things, meaning identity, resemblance or description depending on context (`Lu is Drel.`). Without a receiver it still means "be present".
