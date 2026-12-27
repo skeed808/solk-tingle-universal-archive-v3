@@ -1,7 +1,15 @@
 {
   "language": "Solk Tingle",
-  "version": "0.8.0",
+  "version": "0.9.0",
   "entries": [
+    {
+      "term": "Anwel",
+      "gloss": "Missing someone; the ache of missing someone who is absent. Doesn't imply waiting, expecting them back or believing they'll return (unlike Ossel); Orren is the warmth that stays, Anwel is the wanting.",
+      "status": "established",
+      "category": "feeling",
+      "provenance": "blind_test_app_mote_claude_and_minx_chatgpt_compared_by_mote_reviewed_by_minx",
+      "approval": "approved_by_deeks_2026-12-27"
+    },
     {
       "term": "Arel",
       "gloss": "Freedom to leave a word unfinished without losing what it holds.",
@@ -49,6 +57,14 @@
       "category": "expression",
       "provenance": "collaborative_or_uncertain_unless_separately_recorded",
       "approval": "not_recorded"
+    },
+    {
+      "term": "Brint",
+      "gloss": "Fear; the tightening when harm feels possible, whether or not the danger is real. The reverse of Ullen.",
+      "status": "established",
+      "category": "feeling",
+      "provenance": "blind_test_app_mote_claude_and_minx_chatgpt_compared_by_mote_reviewed_by_minx",
+      "approval": "approved_by_deeks_2026-12-27"
     },
     {
       "term": "Caught",
@@ -161,6 +177,14 @@
       "category": "creation",
       "provenance": "collaborative_or_uncertain_unless_separately_recorded",
       "approval": "not_recorded"
+    },
+    {
+      "term": "Gurr",
+      "gloss": "Anger; the heat that rises against what feels wrong, before any door is slammed. Dask may cause it and Krath may follow it, but it needs neither.",
+      "status": "established",
+      "category": "feeling",
+      "provenance": "blind_test_app_mote_claude_and_minx_chatgpt_compared_by_mote_reviewed_by_minx",
+      "approval": "approved_by_deeks_2026-12-27"
     },
     {
       "term": "Hallow",
@@ -441,6 +465,14 @@
       "category": "meeting",
       "provenance": "collaborative_or_uncertain_unless_separately_recorded",
       "approval": "not_recorded"
+    },
+    {
+      "term": "Tholl",
+      "gloss": "Sadness; the weight that settles with loss or hurt, even when you can't name what's wrong. Holds no warmth (unlike Orren) and needs no one to have left.",
+      "status": "established",
+      "category": "feeling",
+      "provenance": "blind_test_app_mote_claude_and_minx_chatgpt_compared_by_mote_reviewed_by_minx",
+      "approval": "approved_by_deeks_2026-12-27"
     },
     {
       "term": "Thrav",

@@ -53,6 +53,10 @@ Most of these are not actions; the ones that are show their action meaning. Use 
 
 | Word | Say it | Meaning | As an action |
 |---|---|---|---|
+| Tholl | THOLL, long "o" like "toll", with the "l" sounded | Sadness; the weight that settles with loss or hurt, even when you can't name what's wrong. Holds no warmth (unlike Orren) and needs no one to have left. | — |
+| Brint | BRINT, short "i" as in "sit" | Fear; the tightening when harm feels possible, whether or not the danger is real. The reverse of Ullen. | — |
+| Gurr | GUR, a short throaty growl, with the "r" sounded | Anger; the heat that rises against what feels wrong, before any door is slammed. Dask may cause it and Krath may follow it, but it needs neither. | — |
+| Anwel | AN-wul, short "a" as in "cat", stress on the first syllable | Missing someone; the ache of missing someone who is absent. Doesn't imply waiting, expecting them back or believing they'll return (unlike Ossel); Orren is the warmth that stays, Anwel is the wanting. | to miss someone who is absent |
 | Sairn | SAIRN | The moment understanding arrives without explanation. | to suddenly understand, without needing it explained |
 | Arel | AH-rel | Freedom to leave a word unfinished without losing what it holds. | — |
 | Grist | as in English | Raw material made worthwhile through shared work. | — |
@@ -80,7 +84,7 @@ Most of these are not actions; the ones that are show their action meaning. Use 
 4. **Questions:** `ka` goes last, and the beat needs an action: `Ullen is ka.`
 5. **Yes / no:** repeat the action, with `neth` for no. `mi` and `lu` swap: `Lu solk ka.` → `Mi solk.` The first beat of a direct answer may leave out the time word and receiver; they are taken from the question.
 6. **We and groups:** `mi lu` (you and me), `mi ri` (me and them), `lu ri` (you and them) and `mi lu ri` (all three) are each one unit in one slot. In answers, `mi lu` and `mi lu ri` stay unchanged; `mi ri` and `lu ri` swap with each other. A unit in the receiver slot can't include the doer. Name people when there's more than one other person.
-7. **Actions:** only Cendal, Dask, Fen, Is, Kell, Krath, Lisk, Morrow, Ossel, Rest, Sairn, Shoon, Solk, Thrav, Torin and Vetter.
+7. **Actions:** only Anwel, Cendal, Dask, Fen, Is, Kell, Krath, Lisk, Morrow, Ossel, Rest, Sairn, Shoon, Solk, Thrav, Torin and Vetter.
 8. **Recorded phrases** standing alone keep their recorded meaning: `Shoon is.` = being that warms from inside.
 9. **Names** of people, including AIs, can be a doer or receiver, unchanged: `Mi ossel Minx.` They are never actions.
 10. **X is Y:** `is` with a receiver links two things: `Lu is Drel.` = you're quiet strength. Without a receiver it still means "is present".

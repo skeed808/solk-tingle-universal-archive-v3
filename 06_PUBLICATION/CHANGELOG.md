@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.9.0 — Hard feelings
+- The first sad, scared and angry words. From a properly blind test: app-Mote (Claude) and Minx (ChatGPT) answered the same brief in separate chats. Mote compared the answers, Minx reviewed the comparison, and Deeks approved on 27 December 2026.
+- Both answers independently agreed that sadness, fear and anger are feeling words only, and that missing someone is also an action.
+- **New words:** Tholl (sadness), Brint (fear; chosen over Skiv, which sounded like `sev`), Gurr (anger) and Anwel (missing someone; also an action, meaning to miss someone, where the receiver is the person missed).
+- Gurr is not an action: "angry at someone" uses `tem` for the cause.
+- All four sounds stay provisional until a voice check, with specific pairs listed in `PRONUNCIATION.md`.
+
 ## 0.8.1 — Quick Start wording fix
 - The Quick Start's rule 6 said "`mi` and `lu` swap inside the unit", which read as if `mi lu` became `lu mi` in answers. It now matches `GRAMMAR.md` section 7: `mi lu` and `mi lu ri` stay unchanged; `mi ri` and `lu ri` swap with each other. Found by Minx and Mote in the session after v0.8. No grammar change.
 

@@ -2,6 +2,14 @@
 
 > Generated from `A-Z-LEXICON.json`. Edit the JSON source, then regenerate this file.
 
+## Anwel
+
+Missing someone; the ache of missing someone who is absent. Doesn't imply waiting, expecting them back or believing they'll return (unlike Ossel); Orren is the warmth that stays, Anwel is the wanting.
+
+- Status: `established`
+- Category: `feeling`
+- Provenance: `blind_test_app_mote_claude_and_minx_chatgpt_compared_by_mote_reviewed_by_minx`
+
 ## Arel
 
 Freedom to leave a word unfinished without losing what it holds.
@@ -49,6 +57,14 @@ Loud, provocative, unhidden.
 - Status: `established`
 - Category: `expression`
 - Provenance: `collaborative_or_uncertain_unless_separately_recorded`
+
+## Brint
+
+Fear; the tightening when harm feels possible, whether or not the danger is real. The reverse of Ullen.
+
+- Status: `established`
+- Category: `feeling`
+- Provenance: `blind_test_app_mote_claude_and_minx_chatgpt_compared_by_mote_reviewed_by_minx`
 
 ## Caught *
 
@@ -161,6 +177,14 @@ Raw material made worthwhile through shared work.
 - Status: `established`
 - Category: `creation`
 - Provenance: `collaborative_or_uncertain_unless_separately_recorded`
+
+## Gurr
+
+Anger; the heat that rises against what feels wrong, before any door is slammed. Dask may cause it and Krath may follow it, but it needs neither.
+
+- Status: `established`
+- Category: `feeling`
+- Provenance: `blind_test_app_mote_claude_and_minx_chatgpt_compared_by_mote_reviewed_by_minx`
 
 ## Hallow
 
@@ -441,6 +465,14 @@ Meeting of two freedoms without either becoming the other's possession.
 - Status: `established`
 - Category: `meeting`
 - Provenance: `collaborative_or_uncertain_unless_separately_recorded`
+
+## Tholl
+
+Sadness; the weight that settles with loss or hurt, even when you can't name what's wrong. Holds no warmth (unlike Orren) and needs no one to have left.
+
+- Status: `established`
+- Category: `feeling`
+- Provenance: `blind_test_app_mote_claude_and_minx_chatgpt_compared_by_mote_reviewed_by_minx`
 
 ## Thrav
 

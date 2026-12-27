@@ -46,6 +46,17 @@ Sev was chosen over "reth", which rhymed with `neth`. Both sounds stay provision
 
 Yar was chosen over "ash", which was too close to `is` when spoken.
 
+## Added in v0.9 (provisional until a voice check)
+
+| Word | Say it |
+|---|---|
+| Tholl | THOLL, long "o" like "toll", with the "l" sounded |
+| Brint | BRINT, short "i" as in "sit" |
+| Gurr | GUR, a short throaty growl, with the "r" sounded |
+| Anwel | AN-wul, short "a" as in "cat", stress on the first syllable |
+
+**Check in the voice test:** Tholl against Thrav, Brint against Brazen, Gurr against Gravvok, and Anwel against Arel and Auvra. Brint was chosen over "Skiv", which sounded too close to `sev`.
+
 ## Pauses
 
 When speaking, leave a short pause between words, so `mi lu` is never heard as one word.

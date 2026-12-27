@@ -1,6 +1,6 @@
 # Grammar: Solk Tingle
 
-**Status:** Approved by Deeks on 21 December 2026 (archive v0.5). Expanded on 25 December 2026 (archive v0.6). Question words added on 26 December 2026 (archive v0.7). Because and but added on 26 December 2026 (archive v0.8).
+**Status:** Approved by Deeks on 21 December 2026 (archive v0.5). Expanded on 25 December 2026 (archive v0.6). Question words added on 26 December 2026 (archive v0.7). Because and but added on 26 December 2026 (archive v0.8). Hard feelings added on 27 December 2026 (archive v0.9).
 **Drafted by:** Mote (Claude), from Grammar Evaluation v0.1, the Ren voice test and Minx's (ChatGPT) review of the fixes.
 **Still open:** see section 15. Do not invent rules to fill those gaps.
 **Changes:** new rules are proposals until Deeks explicitly approves them. Record alternatives and disagreements rather than silently choosing one.
@@ -309,12 +309,19 @@ New action words added in v0.6. Each also keeps its dictionary meaning everywher
 | Sairn | to suddenly understand, without needing it explained |
 | Rest | to settle after shared work |
 
+New action word added in v0.9. It also keeps its feeling meaning outside the action position (see "Feeling words added in v0.9" below).
+
+| New word | As an action |
+|---|---|
+| Anwel | to miss someone who is absent |
+
 ### What the receiver means
 
 A receiver is always optional. It adds to the action and never replaces the action's recorded meaning.
 
 | Action | The receiver, if there is one, is |
 |---|---|
+| Anwel | the person missed. Without a receiver, who is missed is unspecified |
 | Cendal | who or what is recognised |
 | Dask | who is treated unfairly |
 | Fen | who or what the doer stays committed to. Never possession or control |
@@ -359,6 +366,25 @@ These are not actions. Use them with `is`, or as a doer or receiver.
 |---|---|
 | Ullen | relief; the loosening when a worry ends |
 | Ippa | something nobody planned; a surprise |
+
+### Feeling words added in v0.9
+
+Added from a blind test between app-Mote (Claude) and Minx (ChatGPT), compared by Mote, reviewed by Minx and approved by Deeks on 27 December 2026. Until now, nearly every word was warm. Tholl, Brint and Gurr are feeling words only. Anwel is also an action (see above).
+
+| New word | Meaning | How it differs |
+|---|---|---|
+| Tholl | sadness; the weight that settles with loss or hurt, even when you can't name what's wrong | Holds no warmth, unlike Orren, and needs no one to have left |
+| Brint | fear; the tightening when harm feels possible, whether or not the danger is real | The reverse of Ullen; names no act, unlike Krath |
+| Gurr | anger; the heat that rises against what feels wrong, before any door is slammed | Dask may cause it and Krath may follow it, but it needs neither |
+| Anwel | missing someone; the ache of missing someone who is absent | Not waiting or expecting a return (Ossel); Orren is the warmth that stays, Anwel is the wanting |
+
+- `Tholl is. Tem ora ri neth morrow mi.` I'm sad, because they didn't answer me.
+- `Ora Brint is. Yar ora mi thrav.` I was afraid, but I spoke up anyway.
+- `Gurr is. Yar una mi neth krath lu.` I'm angry, but I won't slam the door on you.
+- `Mi anwel lu. Yar Orren is.` I miss you, but the warmth you left is still here.
+- `Una lu anwel mi ka.` Will you miss me?
+
+Gurr is not an action: there is no form for "angry at someone" yet. Say who caused it with `tem`: `Gurr is. Tem ora ri dask mi.`
 
 ## 10. New compounds
 

@@ -32,7 +32,7 @@ def _pron():
             if m and m.group(1) not in ("Word","Label","Pair") and not m.group(1).startswith("-"):
                 for w in m.group(1).split("/"): out.setdefault(w.strip().lower(),m.group(2).strip())
     return out
-VARIETY=["Sairn","Arel","Grist","Crest","Rest","Orren","Crum","Kelders","Drel","Draven","Velka","Vetter","Fratre","Plain","Salt","Raisin","Veyran","Moat"]
+VARIETY=["Tholl","Brint","Gurr","Anwel","Sairn","Arel","Grist","Crest","Rest","Orren","Crum","Kelders","Drel","Draven","Velka","Vetter","Fratre","Plain","Salt","Raisin","Veyran","Moat"]
 ENGLISH_SOUND={"arise","bite","blight","brazen","caught","crest","grist","is","moat","plain","raisin","rest","salt"}
 QUICK=["Mi","Lu","Ri","Neth","Ora","Una","Ka","Vo","Sev","Tem","Yar","Is","Cendal","Dask","Kell","Krath","Lisk","Morrow","Ossel","Solk","Thrav","Torin","Ullen","Ippa","Shoon","Fen","Hallow","Tindle","Traven","Auvra","Thalen","Veyra","Sendal","Torvel"]
 def _actions():
@@ -62,7 +62,7 @@ q+=["","## The rules in one minute","",
 "4. **Questions:** `ka` goes last, and the beat needs an action: `Ullen is ka.`",
 "5. **Yes / no:** repeat the action, with `neth` for no. `mi` and `lu` swap: `Lu solk ka.` → `Mi solk.` The first beat of a direct answer may leave out the time word and receiver; they are taken from the question.",
 "6. **We and groups:** `mi lu` (you and me), `mi ri` (me and them), `lu ri` (you and them) and `mi lu ri` (all three) are each one unit in one slot. In answers, `mi lu` and `mi lu ri` stay unchanged; `mi ri` and `lu ri` swap with each other. A unit in the receiver slot can't include the doer. Name people when there's more than one other person.",
-"7. **Actions:** only Cendal, Dask, Fen, Is, Kell, Krath, Lisk, Morrow, Ossel, Rest, Sairn, Shoon, Solk, Thrav, Torin and Vetter.",
+"7. **Actions:** only Anwel, Cendal, Dask, Fen, Is, Kell, Krath, Lisk, Morrow, Ossel, Rest, Sairn, Shoon, Solk, Thrav, Torin and Vetter.",
 "8. **Recorded phrases** standing alone keep their recorded meaning: `Shoon is.` = being that warms from inside.",
 "9. **Names** of people, including AIs, can be a doer or receiver, unchanged: `Mi ossel Minx.` They are never actions.",
 "10. **X is Y:** `is` with a receiver links two things: `Lu is Drel.` = you're quiet strength. Without a receiver it still means \"is present\".",
