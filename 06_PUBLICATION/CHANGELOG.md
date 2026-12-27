@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.9.2 — Licensing decided
+- Decided by Deeks on 27 December 2026, and confirmed by Jaffa for Saffron's part in the project.
+- The archive's documentation and datasets: CC BY-NC 4.0, now decided rather than proposed.
+- New `06_PUBLICATION/LICENSING.md`: the language itself is free to use for any purpose, including commercially; commercial use of the archive's material is by permission; AI services may process the archive; "official Solk Tingle" means the version approved by Deeks; how to give credit; contributor credits.
+- New `scripts/LICENSE`: the code is MIT-licensed.
+- `LICENSE`, README section 12 and the publication plan updated to match. This fixes the broken link to `LICENSING.md`.
+
 ## 0.9.1 — Documentation consistency
 - Found by Minx (ChatGPT) on a fresh read of the repo. No language changes.
 - README: the "questions still being explored" list now matches `GRAMMAR.md` section 15. "X is Y" (resolved in v0.6) was removed, and the current open items were added.

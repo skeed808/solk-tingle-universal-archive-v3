@@ -18,4 +18,4 @@ The archive uses numbered working releases. Canonical vocabulary and compound da
 | 0.6 | X is Y, five new action uses, doubling, "associated with" (writing only); group units and naming people (0.6.1) |
 | 0.7 | Question words `vo` (who, what, when) and `sev` (why) |
 | 0.8 | Linking words `tem` (because) and `yar` (but), and `neth tem`; Quick Start wording fix (0.8.1) |
-| 0.9 | Hard feelings: Tholl, Brint, Gurr and Anwel; documentation consistency fixes (0.9.1) |
+| 0.9 | Hard feelings: Tholl, Brint, Gurr and Anwel; documentation consistency fixes (0.9.1); licensing decided (0.9.2) |

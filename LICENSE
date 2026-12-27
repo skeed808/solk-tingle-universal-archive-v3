@@ -1,7 +1,10 @@
-# Project licence status
+# Licence
 
-The project currently proposes Creative Commons Attribution-NonCommercial 4.0 International (CC BY-NC 4.0) for documentation and datasets, subject to contributor-rights review and legal review. This repository copy is a statement of intended licensing, not a substitute for obtaining the necessary permissions or completing that review.
-
-The project is intended to be open-access and non-commercial. CC BY-NC 4.0 is not an OSI-approved open-source software licence. See `06_PUBLICATION/LICENSING.md` for the detailed project policy and limitations.
-
+**Documentation and datasets:** Creative Commons Attribution-NonCommercial 4.0 International (CC BY-NC 4.0).
 Licence text: https://creativecommons.org/licenses/by-nc/4.0/
+
+**Code in `scripts/`:** MIT Licence. See `scripts/LICENSE`.
+
+**The language itself** is free for anyone to speak, write and use, including commercially. The licence covers this archive's text and data, not the language.
+
+Decided by Deeks on 27 December 2026. See `06_PUBLICATION/LICENSING.md` for the full policy: what you can do, how to give credit, commercial permission, and what "official Solk Tingle" means.

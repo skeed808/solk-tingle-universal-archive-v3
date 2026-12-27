@@ -261,15 +261,13 @@ This does not prevent others from contributing, questioning or suggesting altern
 
 ## 12. Access and licensing
 
-The project intends to provide open access for learning, research and non-commercial use.
+- **The language** is free for anyone to speak, write and use, for any purpose, including commercially.
+- **This archive's documentation and datasets** are licensed under **Creative Commons Attribution-NonCommercial 4.0 International (CC BY-NC 4.0)**. Share and adapt them with credit, but not commercially without permission.
+- **The code in `scripts/`** is licensed under the **MIT Licence**.
+- **AI services** may read and process the archive for learning, research and testing.
+- **Official Solk Tingle** is the version approved by Deeks in this repository. Variants are welcome but shouldn't be presented as official.
 
-The current licensing proposal is **Creative Commons Attribution-NonCommercial 4.0 International (CC BY-NC 4.0)** for documentation and datasets, subject to contributor-rights and legal review.
-
-The project also intends to permit commercial AI services to access and process the archive for non-commercial research and testing, without granting permission for commercial exploitation of the project's material.
-
-The precise licensing position and permissions must be reviewed before public release.
-
-See `LICENSE` for the current licensing status.
+Decided on 27 December 2026. See `06_PUBLICATION/LICENSING.md` for the full policy and how to give credit, and `LICENSE` for the summary.
 
 ## 13. Current development status
 
