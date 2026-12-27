@@ -1,6 +1,6 @@
 {
   "language": "Solk Tingle",
-  "version": "0.10.0",
+  "version": "0.10.1",
   "entries": [
     {
       "term": "Ammet",
@@ -121,6 +121,14 @@
       "category": "everyday",
       "provenance": "blind_test_app_mote_claude_and_minx_chatgpt_compared_by_mote_reviewed_by_minx",
       "approval": "held_until_place_slot_approved"
+    },
+    {
+      "term": "Domra",
+      "gloss": "Home; the place someone lives or treats as their base, whether shared or alone. It doesn't require warmth, welcome, ownership or company, unlike Shoon (warmth, welcome) and Hallow (the space between two warmths). Coined from Latin 'domus'.",
+      "status": "established",
+      "category": "everyday",
+      "provenance": "proposed_by_mote_claude_reviewed_by_minx_chatgpt",
+      "approval": "approved_by_deeks_2026-12-27"
     },
     {
       "term": "Draeven",

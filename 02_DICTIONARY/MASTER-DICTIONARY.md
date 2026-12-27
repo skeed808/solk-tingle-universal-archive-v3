@@ -122,6 +122,14 @@ There; a place away from the speaker, shown by context, not necessarily far. Not
 - Category: `everyday`
 - Provenance: `blind_test_app_mote_claude_and_minx_chatgpt_compared_by_mote_reviewed_by_minx`
 
+## Domra
+
+Home; the place someone lives or treats as their base, whether shared or alone. It doesn't require warmth, welcome, ownership or company, unlike Shoon (warmth, welcome) and Hallow (the space between two warmths). Coined from Latin 'domus'.
+
+- Status: `established`
+- Category: `everyday`
+- Provenance: `proposed_by_mote_claude_reviewed_by_minx_chatgpt`
+
 ## Draeven
 
 Quiet, steady, unmoved resolve or boundary.

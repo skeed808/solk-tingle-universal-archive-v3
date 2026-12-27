@@ -416,13 +416,15 @@ From a blind test between app-Mote (Claude) and app-Minx (ChatGPT), compared by 
 | Welm | water, drinkable or not | coined |
 | Lael | day; the daylight part of the daily cycle, not a 24-hour unit | coined |
 | Nox | night; the dark part of the daily cycle. Unlike Tindle, it's darkness, not glow | loanword (Latin *nox*) |
+| Domra | home; the place someone lives or treats as their base, shared or alone. Unlike Shoon (warmth, welcome) or Hallow (space between two warmths), it needs no warmth or company. Added in v0.10.1 | coined from Latin *domus* |
 
 - `Mi anwel pellan.` I miss my family. *Literal:* I miss family.
 - `Ora sovan thrav mi.` A friend spoke up for me.
 - `Ora welm neth is.` There was no water.
 - `Ora nox is.` It was night. (`is` means present; it doesn't mean "night fell".)
+- `Mi anwel domra.` I miss home.
 
-**Held back:** Ammet (here) and Dessen (there) are recorded as pending. They can't be used yet, because as ordinary receivers they'd be misread (`Mi is ammet` would mean "I resemble here"). They wait for the place slot (section 15). The word for home is still to be chosen.
+**Held back:** Ammet (here) and Dessen (there) are recorded as pending. They can't be used yet, because as ordinary receivers they'd be misread (`Mi is ammet` would mean "I resemble here"). They wait for the place slot (section 15).
 
 ## 12. Recorded phrases come first
 

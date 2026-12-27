@@ -67,6 +67,7 @@ Yar was chosen over "ash", which was too close to `is` when spoken.
 | Welm | WELM |
 | Lael | LAYL |
 | Nox | NOKS, short "o" as in "hot" |
+| Domra | DOM-ruh, short "o" as in "hot" (added in v0.10.1) |
 | Ammet | AM-et (held until the place slot exists) |
 | Dessen | DESS-un (held until the place slot exists) |
 

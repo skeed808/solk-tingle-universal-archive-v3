@@ -63,6 +63,7 @@ Most of these are not actions; the ones that are show their action meaning. Use 
 | Welm | WELM | Water; water as a liquid, drinkable or not. | — |
 | Lael | LAYL | Day; the daylight part of the daily cycle, from waking to dark. Not a 24-hour unit. | — |
 | Nox | NOKS, short "o" as in "hot" | Night; the dark part of the daily cycle, from sunset to sunrise. Loanword from Latin 'nox'. Unlike Tindle, it is darkness, not quiet glow. | — |
+| Domra | DOM-ruh, short "o" as in "hot" (added in v0.10.1) | Home; the place someone lives or treats as their base, whether shared or alone. It doesn't require warmth, welcome, ownership or company, unlike Shoon (warmth, welcome) and Hallow (the space between two warmths). Coined from Latin 'domus'. | — |
 | Sairn | SAIRN | The moment understanding arrives without explanation. | to suddenly understand, without needing it explained |
 | Arel | AH-rel | Freedom to leave a word unfinished without losing what it holds. | — |
 | Grist | as in English | Raw material made worthwhile through shared work. | — |

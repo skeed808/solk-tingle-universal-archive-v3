@@ -1,5 +1,8 @@
 # Changelog
 
+## 0.10.1 — Home
+- **New word Domra** (DOM-ruh): home, the place someone lives or treats as their base, shared or alone. Coined from Latin *domus*, matching Nox. Chosen by Deeks on 27 December 2026 over "Kavren", which began with the same sound as `ka` and was close to Traven.
+
 ## 0.10.0 — First everyday words
 - From a blind test: app-Mote (Claude) and app-Minx (ChatGPT) answered in separate chats. Mote compared the answers, Minx reviewed the comparison, and Deeks approved on 27 December 2026.
 - **New words:** Pellan (family), Sovan (friend), Nurrel (food), Welm (water), Lael (day) and Nox (night). Both answers independently chose Nox, from Latin. Meanings merge app-Minx's precision with app-Mote's coined forms.

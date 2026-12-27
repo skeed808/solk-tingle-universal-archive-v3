@@ -1,6 +1,6 @@
 {
   "language": "Solk Tingle",
-  "version": "0.10.0",
+  "version": "0.10.1",
   "entries": [
     {
       "term": "Sendal",
@@ -95,12 +95,6 @@
     {
       "term": "Dessen",
       "issue": "There. Held until the place-slot grammar is approved; ordinary receivers would misread it.",
-      "status": "provisional",
-      "approval": "pending_deeks_approval"
-    },
-    {
-      "term": "(home)",
-      "issue": "Word for home still to be chosen: Domra or Kavren.",
       "status": "provisional",
       "approval": "pending_deeks_approval"
     }
