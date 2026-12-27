@@ -119,10 +119,13 @@ A first working grammar was approved in v0.4, refined in v0.5 and expanded in v0
 
 Questions still being explored include:
 
-- Possession ("my" and "your").
-- Plurals, numbers and groups of people.
-- Linking two things ("X is Y").
-- Pronunciation of the wider vocabulary.
+- Possession ("my" and "your"). Only a provisional, writing-only "associated with" form exists.
+- Plurals, numbers, and groups larger than three.
+- A word for "so", and a way to ask "where" (there are no place words yet).
+- Doing something to yourself, and telling "finished" from "ongoing".
+- How the newest words sound: the words added in v0.7 to v0.9 are provisional until a voice check.
+
+See section 15 of `03_LANGUAGE/GRAMMAR.md` for the full list.
 
 The archive deliberately identifies these gaps rather than inventing rules to make the language appear more complete than it is.
 

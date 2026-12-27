@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.9.1 — Documentation consistency
+- Found by Minx (ChatGPT) on a fresh read of the repo. No language changes.
+- README: the "questions still being explored" list now matches `GRAMMAR.md` section 15. "X is Y" (resolved in v0.6) was removed, and the current open items were added.
+- `GRAMMAR.md` section 15: older words' pronunciation was approved in v0.5.1, so that item now covers only the provisional sounds of the v0.7 to v0.9 words.
+- `VERSIONING.md` now explains how version numbers are chosen and lists every release up to 0.9.
+
 ## 0.9.0 — Hard feelings
 - The first sad, scared and angry words. From a properly blind test: app-Mote (Claude) and Minx (ChatGPT) answered the same brief in separate chats. Mote compared the answers, Minx reviewed the comparison, and Deeks approved on 27 December 2026.
 - Both answers independently agreed that sadness, fear and anger are feeling words only, and that missing someone is also an action.

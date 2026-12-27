@@ -452,7 +452,7 @@ These are conventions for how a conversation flows, not rules of grammar. Approv
 - **So:** there is no word for "so". A reason can only follow its result, with `tem` (section 6a). "Then" is shown by the order of beats (section 14a).
 - **Finished or ongoing:** "didn't wait" and "wasn't waiting" are the same sentence.
 - **Warmth is here now:** see section 8.
-- **Sound of older words:** most words recorded before v0.4 have no approved pronunciation yet.
+- **Sound of the newest words:** `vo`, `sev`, `tem`, `yar`, Tholl, Brint, Gurr and Anwel are provisional until a voice check (`02_DICTIONARY/PRONUNCIATION.md`). Older words were approved in v0.5.1 (`02_DICTIONARY/PRONUNCIATION-LEGACY.md`).
 
 ## 16. Sample conversation
 
