@@ -57,6 +57,12 @@ Most of these are not actions; the ones that are show their action meaning. Use 
 | Brint | BRINT, short "i" as in "sit" | Fear; the tightening when harm feels possible, whether or not the danger is real. The reverse of Ullen. | — |
 | Gurr | GUR, a short throaty growl, with the "r" sounded | Anger; the heat that rises against what feels wrong, before any door is slammed. Dask may cause it and Krath may follow it, but it needs neither. | — |
 | Anwel | AN-wul, short "a" as in "cat", stress on the first syllable | Missing someone; the ache of missing someone who is absent. Doesn't imply waiting, expecting them back or believing they'll return (unlike Ossel); Orren is the warmth that stays, Anwel is the wanting. | to miss someone who is absent |
+| Pellan | PEL-un | Family; the people you belong to by birth, upbringing, adoption, partnership or chosen ties. It does not require a deliberate choice (unlike Fen) or a shared home. | — |
+| Sovan | SOH-van | Friend; someone you freely keep company with. No vow or lasting commitment implied. Names the person; Fen is the act of choosing to stay committed. | — |
+| Nurrel | NUR-ul, with the "r" sounded | Food; what people eat, for nourishment or pleasure, not only prepared meals. | — |
+| Welm | WELM | Water; water as a liquid, drinkable or not. | — |
+| Lael | LAYL | Day; the daylight part of the daily cycle, from waking to dark. Not a 24-hour unit. | — |
+| Nox | NOKS, short "o" as in "hot" | Night; the dark part of the daily cycle, from sunset to sunrise. Loanword from Latin 'nox'. Unlike Tindle, it is darkness, not quiet glow. | — |
 | Sairn | SAIRN | The moment understanding arrives without explanation. | to suddenly understand, without needing it explained |
 | Arel | AH-rel | Freedom to leave a word unfinished without losing what it holds. | — |
 | Grist | as in English | Raw material made worthwhile through shared work. | — |

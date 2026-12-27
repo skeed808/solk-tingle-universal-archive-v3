@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.10.0 — First everyday words
+- From a blind test: app-Mote (Claude) and app-Minx (ChatGPT) answered in separate chats. Mote compared the answers, Minx reviewed the comparison, and Deeks approved on 27 December 2026.
+- **New words:** Pellan (family), Sovan (friend), Nurrel (food), Welm (water), Lael (day) and Nox (night). Both answers independently chose Nox, from Latin. Meanings merge app-Minx's precision with app-Mote's coined forms.
+- **Decision:** prefer coined words over English loans. App-Minx's set was mostly unchanged English, which was rejected.
+- **Held:** Ammet (here) and Dessen (there) are recorded as pending until a place slot is designed.
+- **Still to choose:** the word for home (Domra or Kavren).
+- All sounds stay provisional until a voice check.
+
 ## 0.9.2 — Licensing decided
 - Decided by Deeks on 27 December 2026, and confirmed by Jaffa for Saffron's part in the project.
 - The archive's documentation and datasets: CC BY-NC 4.0, now decided rather than proposed.

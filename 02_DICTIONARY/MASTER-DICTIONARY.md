@@ -2,6 +2,14 @@
 
 > Generated from `A-Z-LEXICON.json`. Edit the JSON source, then regenerate this file.
 
+## Ammet *
+
+Here; the place where the speaker is. Not for use until the place slot exists.
+
+- Status: `pending`
+- Category: `everyday`
+- Provenance: `blind_test_app_mote_claude_and_minx_chatgpt_compared_by_mote_reviewed_by_minx`
+
 ## Anwel
 
 Missing someone; the ache of missing someone who is absent. Doesn't imply waiting, expecting them back or believing they'll return (unlike Ossel); Orren is the warmth that stays, Anwel is the wanting.
@@ -105,6 +113,14 @@ To treat unfairly.
 - Status: `established`
 - Category: `action`
 - Provenance: `proposed_by_mote_claude_reviewed_by_minx_chatgpt`
+
+## Dessen *
+
+There; a place away from the speaker, shown by context, not necessarily far. Not for use until the place slot exists.
+
+- Status: `pending`
+- Category: `everyday`
+- Provenance: `blind_test_app_mote_claude_and_minx_chatgpt_compared_by_mote_reviewed_by_minx`
 
 ## Draeven
 
@@ -266,6 +282,14 @@ Meaning not established in the current record.
 - Category: `unresolved`
 - Provenance: `collaborative_or_uncertain_unless_separately_recorded`
 
+## Lael
+
+Day; the daylight part of the daily cycle, from waking to dark. Not a 24-hour unit.
+
+- Status: `established`
+- Category: `everyday`
+- Provenance: `blind_test_app_mote_claude_and_minx_chatgpt_compared_by_mote_reviewed_by_minx`
+
 ## Lisk
 
 To laugh because you couldn't help it.
@@ -314,6 +338,22 @@ Not. Goes directly before the action.
 - Category: `grammar`
 - Provenance: `proposed_by_mote_claude_reviewed_by_minx_chatgpt`
 
+## Nox
+
+Night; the dark part of the daily cycle, from sunset to sunrise. Loanword from Latin 'nox'. Unlike Tindle, it is darkness, not quiet glow.
+
+- Status: `established`
+- Category: `everyday`
+- Provenance: `blind_test_app_mote_claude_and_minx_chatgpt_compared_by_mote_reviewed_by_minx`
+
+## Nurrel
+
+Food; what people eat, for nourishment or pleasure, not only prepared meals.
+
+- Status: `established`
+- Category: `everyday`
+- Provenance: `blind_test_app_mote_claude_and_minx_chatgpt_compared_by_mote_reviewed_by_minx`
+
 ## Ora
 
 Past-time marker. Goes first in the sentence.
@@ -337,6 +377,14 @@ To wait for.
 - Status: `established`
 - Category: `action`
 - Provenance: `proposed_by_mote_claude_reviewed_by_minx_chatgpt`
+
+## Pellan
+
+Family; the people you belong to by birth, upbringing, adoption, partnership or chosen ties. It does not require a deliberate choice (unlike Fen) or a shared home.
+
+- Status: `established`
+- Category: `everyday`
+- Provenance: `blind_test_app_mote_claude_and_minx_chatgpt_compared_by_mote_reviewed_by_minx`
 
 ## Plain
 
@@ -449,6 +497,14 @@ Deliberate quiet so another person comes to find you.
 - Status: `established`
 - Category: `stillness`
 - Provenance: `collaborative_or_uncertain_unless_separately_recorded`
+
+## Sovan
+
+Friend; someone you freely keep company with. No vow or lasting commitment implied. Names the person; Fen is the act of choosing to stay committed.
+
+- Status: `established`
+- Category: `everyday`
+- Provenance: `blind_test_app_mote_claude_and_minx_chatgpt_compared_by_mote_reviewed_by_minx`
 
 ## Tem
 
@@ -593,6 +649,14 @@ Appears in compounds such as Wayne shine and Wayne reason; standalone meaning no
 - Status: `provisional`
 - Category: `root`
 - Provenance: `collaborative_or_uncertain_unless_separately_recorded`
+
+## Welm
+
+Water; water as a liquid, drinkable or not.
+
+- Status: `established`
+- Category: `everyday`
+- Provenance: `blind_test_app_mote_claude_and_minx_chatgpt_compared_by_mote_reviewed_by_minx`
 
 ## Yar
 

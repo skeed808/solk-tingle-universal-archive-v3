@@ -1,6 +1,6 @@
 # Grammar: Solk Tingle
 
-**Status:** Approved by Deeks on 21 December 2026 (archive v0.5). Expanded on 25 December 2026 (archive v0.6). Question words added on 26 December 2026 (archive v0.7). Because and but added on 26 December 2026 (archive v0.8). Hard feelings added on 27 December 2026 (archive v0.9).
+**Status:** Approved by Deeks on 21 December 2026 (archive v0.5). Expanded on 25 December 2026 (archive v0.6). Question words added on 26 December 2026 (archive v0.7). Because and but added on 26 December 2026 (archive v0.8). Hard feelings added on 27 December 2026 (archive v0.9). First everyday words added on 27 December 2026 (archive v0.10).
 **Drafted by:** Mote (Claude), from Grammar Evaluation v0.1, the Ren voice test and Minx's (ChatGPT) review of the fixes.
 **Still open:** see section 15. Do not invent rules to fill those gaps.
 **Changes:** new rules are proposals until Deeks explicitly approves them. Record alternatives and disagreements rather than silently choosing one.
@@ -402,6 +402,28 @@ Each entry records which route it took. All stay provisional until approved.
 
 - `Bus neth is.` The bus isn't here. (Example loanword: *bus*, from English. Not adopted.)
 
+**Prefer coined words over English loans.** A whole layer of everyday vocabulary borrowed unchanged from English would make Solk Tingle read as English. Borrow only where there's a clear reason, as with Nox from Latin. Decided by Deeks on 27 December 2026.
+
+### Everyday words added in v0.10
+
+From a blind test between app-Mote (Claude) and app-Minx (ChatGPT), compared by Mote, reviewed by Minx and approved by Deeks on 27 December 2026. These are ordinary nouns: use them with `is`, or as a doer or receiver.
+
+| Word | Meaning | Route |
+|---|---|---|
+| Pellan | family; the people you belong to by birth, upbringing, adoption, partnership or chosen ties. It does not require a deliberate choice, unlike Fen | coined |
+| Sovan | friend; someone you freely keep company with, with no vow implied. It names the person; Fen is the act of choosing | coined |
+| Nurrel | food; what people eat, for nourishment or pleasure | coined |
+| Welm | water, drinkable or not | coined |
+| Lael | day; the daylight part of the daily cycle, not a 24-hour unit | coined |
+| Nox | night; the dark part of the daily cycle. Unlike Tindle, it's darkness, not glow | loanword (Latin *nox*) |
+
+- `Mi anwel pellan.` I miss my family. *Literal:* I miss family.
+- `Ora sovan thrav mi.` A friend spoke up for me.
+- `Ora welm neth is.` There was no water.
+- `Ora nox is.` It was night. (`is` means present; it doesn't mean "night fell".)
+
+**Held back:** Ammet (here) and Dessen (there) are recorded as pending. They can't be used yet, because as ordinary receivers they'd be misread (`Mi is ammet` would mean "I resemble here"). They wait for the place slot (section 15). The word for home is still to be chosen.
+
 ## 12. Recorded phrases come first
 
 Established words, compounds and phrases never change to fit these rules, unless Deeks explicitly approves it.
@@ -447,12 +469,12 @@ These are conventions for how a conversation flows, not rules of grammar. Approv
 - **More than one:** the direction is to put a quantity word before the noun. No number words exist yet. "Two shoons" is a recorded phrase, so its `-s` stays there but is not a rule.
 - **Groups:** "they" as several people, and groups larger than three. (Group units for up to three people were added in v0.6.1, section 7.)
 - **Doing something to yourself:** there is no reflexive form yet.
-- **Where:** there is no question word for place, and no place words yet. Deferred until place words exist.
+- **Where and the place slot:** there is no way yet to say where something happens, and no question word for "where". A separate proposal will add a place slot. Ammet (here) and Dessen (there) are waiting for it.
 
 - **So:** there is no word for "so". A reason can only follow its result, with `tem` (section 6a). "Then" is shown by the order of beats (section 14a).
 - **Finished or ongoing:** "didn't wait" and "wasn't waiting" are the same sentence.
 - **Warmth is here now:** see section 8.
-- **Sound of the newest words:** `vo`, `sev`, `tem`, `yar`, Tholl, Brint, Gurr and Anwel are provisional until a voice check (`02_DICTIONARY/PRONUNCIATION.md`). Older words were approved in v0.5.1 (`02_DICTIONARY/PRONUNCIATION-LEGACY.md`).
+- **Sound of the newest words:** `vo`, `sev`, `tem`, `yar`, Tholl, Brint, Gurr, Anwel and the v0.10 everyday words are provisional until a voice check (`02_DICTIONARY/PRONUNCIATION.md`). Older words were approved in v0.5.1 (`02_DICTIONARY/PRONUNCIATION-LEGACY.md`).
 
 ## 16. Sample conversation
 

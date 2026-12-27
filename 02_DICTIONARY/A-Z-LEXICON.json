@@ -1,7 +1,15 @@
 {
   "language": "Solk Tingle",
-  "version": "0.9.0",
+  "version": "0.10.0",
   "entries": [
+    {
+      "term": "Ammet",
+      "gloss": "Here; the place where the speaker is. Not for use until the place slot exists.",
+      "status": "pending",
+      "category": "everyday",
+      "provenance": "blind_test_app_mote_claude_and_minx_chatgpt_compared_by_mote_reviewed_by_minx",
+      "approval": "held_until_place_slot_approved"
+    },
     {
       "term": "Anwel",
       "gloss": "Missing someone; the ache of missing someone who is absent. Doesn't imply waiting, expecting them back or believing they'll return (unlike Ossel); Orren is the warmth that stays, Anwel is the wanting.",
@@ -105,6 +113,14 @@
       "category": "action",
       "provenance": "proposed_by_mote_claude_reviewed_by_minx_chatgpt",
       "approval": "approved_by_deeks_2026-12-21"
+    },
+    {
+      "term": "Dessen",
+      "gloss": "There; a place away from the speaker, shown by context, not necessarily far. Not for use until the place slot exists.",
+      "status": "pending",
+      "category": "everyday",
+      "provenance": "blind_test_app_mote_claude_and_minx_chatgpt_compared_by_mote_reviewed_by_minx",
+      "approval": "held_until_place_slot_approved"
     },
     {
       "term": "Draeven",
@@ -267,6 +283,14 @@
       "approval": "not_recorded"
     },
     {
+      "term": "Lael",
+      "gloss": "Day; the daylight part of the daily cycle, from waking to dark. Not a 24-hour unit.",
+      "status": "established",
+      "category": "everyday",
+      "provenance": "blind_test_app_mote_claude_and_minx_chatgpt_compared_by_mote_reviewed_by_minx",
+      "approval": "approved_by_deeks_2026-12-27"
+    },
+    {
       "term": "Lisk",
       "gloss": "To laugh because you couldn't help it.",
       "status": "established",
@@ -315,6 +339,22 @@
       "approval": "approved_by_deeks_2026-12-21"
     },
     {
+      "term": "Nox",
+      "gloss": "Night; the dark part of the daily cycle, from sunset to sunrise. Loanword from Latin 'nox'. Unlike Tindle, it is darkness, not quiet glow.",
+      "status": "established",
+      "category": "everyday",
+      "provenance": "blind_test_app_mote_claude_and_minx_chatgpt_compared_by_mote_reviewed_by_minx",
+      "approval": "approved_by_deeks_2026-12-27"
+    },
+    {
+      "term": "Nurrel",
+      "gloss": "Food; what people eat, for nourishment or pleasure, not only prepared meals.",
+      "status": "established",
+      "category": "everyday",
+      "provenance": "blind_test_app_mote_claude_and_minx_chatgpt_compared_by_mote_reviewed_by_minx",
+      "approval": "approved_by_deeks_2026-12-27"
+    },
+    {
       "term": "Ora",
       "gloss": "Past-time marker. Goes first in the sentence.",
       "status": "established",
@@ -337,6 +377,14 @@
       "category": "action",
       "provenance": "proposed_by_mote_claude_reviewed_by_minx_chatgpt",
       "approval": "approved_by_deeks_2026-12-21"
+    },
+    {
+      "term": "Pellan",
+      "gloss": "Family; the people you belong to by birth, upbringing, adoption, partnership or chosen ties. It does not require a deliberate choice (unlike Fen) or a shared home.",
+      "status": "established",
+      "category": "everyday",
+      "provenance": "blind_test_app_mote_claude_and_minx_chatgpt_compared_by_mote_reviewed_by_minx",
+      "approval": "approved_by_deeks_2026-12-27"
     },
     {
       "term": "Plain",
@@ -449,6 +497,14 @@
       "category": "stillness",
       "provenance": "collaborative_or_uncertain_unless_separately_recorded",
       "approval": "not_recorded"
+    },
+    {
+      "term": "Sovan",
+      "gloss": "Friend; someone you freely keep company with. No vow or lasting commitment implied. Names the person; Fen is the act of choosing to stay committed.",
+      "status": "established",
+      "category": "everyday",
+      "provenance": "blind_test_app_mote_claude_and_minx_chatgpt_compared_by_mote_reviewed_by_minx",
+      "approval": "approved_by_deeks_2026-12-27"
     },
     {
       "term": "Tem",
@@ -593,6 +649,14 @@
       "category": "root",
       "provenance": "collaborative_or_uncertain_unless_separately_recorded",
       "approval": "not_recorded"
+    },
+    {
+      "term": "Welm",
+      "gloss": "Water; water as a liquid, drinkable or not.",
+      "status": "established",
+      "category": "everyday",
+      "provenance": "blind_test_app_mote_claude_and_minx_chatgpt_compared_by_mote_reviewed_by_minx",
+      "approval": "approved_by_deeks_2026-12-27"
     },
     {
       "term": "Yar",

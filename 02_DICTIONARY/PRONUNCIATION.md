@@ -57,6 +57,21 @@ Yar was chosen over "ash", which was too close to `is` when spoken.
 
 **Check in the voice test:** Tholl against Thrav, Brint against Brazen, Gurr against Gravvok, and Anwel against Arel and Auvra. Brint was chosen over "Skiv", which sounded too close to `sev`.
 
+## Added in v0.10 (provisional until a voice check)
+
+| Word | Say it |
+|---|---|
+| Pellan | PEL-un |
+| Sovan | SOH-van |
+| Nurrel | NUR-ul, with the "r" sounded |
+| Welm | WELM |
+| Lael | LAYL |
+| Nox | NOKS, short "o" as in "hot" |
+| Ammet | AM-et (held until the place slot exists) |
+| Dessen | DESS-un (held until the place slot exists) |
+
+**Check in the voice test:** Pellan against Kell, Sovan against Solk, Nurrel against Gurr, Ammet against Anwel, and Dessen against Dask.
+
 ## Pauses
 
 When speaking, leave a short pause between words, so `mi lu` is never heard as one word.

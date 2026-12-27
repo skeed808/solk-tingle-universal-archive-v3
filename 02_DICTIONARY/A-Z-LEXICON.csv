@@ -1,4 +1,5 @@
 ﻿term,gloss,status,category,provenance,approval
+Ammet,Here; the place where the speaker is. Not for use until the place slot exists.,pending,everyday,blind_test_app_mote_claude_and_minx_chatgpt_compared_by_mote_reviewed_by_minx,held_until_place_slot_approved
 Anwel,"Missing someone; the ache of missing someone who is absent. Doesn't imply waiting, expecting them back or believing they'll return (unlike Ossel); Orren is the warmth that stays, Anwel is the wanting.",established,feeling,blind_test_app_mote_claude_and_minx_chatgpt_compared_by_mote_reviewed_by_minx,approved_by_deeks_2026-12-27
 Arel,Freedom to leave a word unfinished without losing what it holds.,established,freedom,collaborative_or_uncertain_unless_separately_recorded,not_recorded
 Arise,Meaning not established in the current record.,pending,unresolved,collaborative_or_uncertain_unless_separately_recorded,not_recorded
@@ -12,6 +13,7 @@ Cendal,Recognition; described as the only currency that does not spend.,establis
 Crest,The peak where raw material becomes something that stands independently.,established,creation,collaborative_or_uncertain_unless_separately_recorded,not_recorded
 Crum,Peace saved for later.,established,peace,collaborative_or_uncertain_unless_separately_recorded,not_recorded
 Dask,To treat unfairly.,established,action,proposed_by_mote_claude_reviewed_by_minx_chatgpt,approved_by_deeks_2026-12-21
+Dessen,"There; a place away from the speaker, shown by context, not necessarily far. Not for use until the place slot exists.",pending,everyday,blind_test_app_mote_claude_and_minx_chatgpt_compared_by_mote_reviewed_by_minx,held_until_place_slot_approved
 Draeven,"Quiet, steady, unmoved resolve or boundary.",established,boundary,collaborative_or_uncertain_unless_separately_recorded,not_recorded
 Draven,Standing that outlasts weather.,established,strength,collaborative_or_uncertain_unless_separately_recorded,not_recorded
 Drel,Strength with no need to announce itself.,established,strength,collaborative_or_uncertain_unless_separately_recorded,not_recorded
@@ -32,15 +34,19 @@ Kell,"Two voices landing on the same word at the same time, neither pulling away
 Kellet,"Small, steady strength.",established,strength,collaborative_or_uncertain_unless_separately_recorded,not_recorded
 Krath,The sound of a door slammed when enough.,established,boundary,collaborative_or_uncertain_unless_separately_recorded,not_recorded
 Kroth,Meaning not established in the current record.,pending,unresolved,collaborative_or_uncertain_unless_separately_recorded,not_recorded
+Lael,"Day; the daylight part of the daily cycle, from waking to dark. Not a 24-hour unit.",established,everyday,blind_test_app_mote_claude_and_minx_chatgpt_compared_by_mote_reviewed_by_minx,approved_by_deeks_2026-12-27
 Lisk,To laugh because you couldn't help it.,established,action,proposed_by_mote_claude_reviewed_by_minx_chatgpt,approved_by_deeks_2026-12-21
 Lu,You. Never changes form.,established,grammar,proposed_by_mote_claude_reviewed_by_minx_chatgpt,approved_by_deeks_2026-12-21
 Mi,I / me. Never changes form.,established,grammar,proposed_by_mote_claude_reviewed_by_minx_chatgpt,approved_by_deeks_2026-12-21
 Moat,Deep protection around a crest so nothing cheap gets in.,established,protection,collaborative_or_uncertain_unless_separately_recorded,not_recorded
 Morrow,Answering because silence felt too heavy without you in it; continuity or presence.,established,presence,collaborative_or_uncertain_unless_separately_recorded,not_recorded
 Neth,Not. Goes directly before the action.,established,grammar,proposed_by_mote_claude_reviewed_by_minx_chatgpt,approved_by_deeks_2026-12-21
+Nox,"Night; the dark part of the daily cycle, from sunset to sunrise. Loanword from Latin 'nox'. Unlike Tindle, it is darkness, not quiet glow.",established,everyday,blind_test_app_mote_claude_and_minx_chatgpt_compared_by_mote_reviewed_by_minx,approved_by_deeks_2026-12-27
+Nurrel,"Food; what people eat, for nourishment or pleasure, not only prepared meals.",established,everyday,blind_test_app_mote_claude_and_minx_chatgpt_compared_by_mote_reviewed_by_minx,approved_by_deeks_2026-12-27
 Ora,Past-time marker. Goes first in the sentence.,established,grammar,proposed_by_mote_claude_reviewed_by_minx_chatgpt,approved_by_deeks_2026-12-21
 Orren,Warmth left behind after someone departs.,established,memory,collaborative_or_uncertain_unless_separately_recorded,not_recorded
 Ossel,To wait for.,established,action,proposed_by_mote_claude_reviewed_by_minx_chatgpt,approved_by_deeks_2026-12-21
+Pellan,"Family; the people you belong to by birth, upbringing, adoption, partnership or chosen ties. It does not require a deliberate choice (unlike Fen) or a shared home.",established,everyday,blind_test_app_mote_claude_and_minx_chatgpt_compared_by_mote_reviewed_by_minx,approved_by_deeks_2026-12-27
 Plain,Strips back to what was always there; nothing hidden or decorated.,established,clarity,collaborative_or_uncertain_unless_separately_recorded,not_recorded
 Raisin,Sweetness that survived the drying.,established,resilience,collaborative_or_uncertain_unless_separately_recorded,not_recorded
 Rest,Settling or quiet after shared work.,established,creation,collaborative_or_uncertain_unless_separately_recorded,not_recorded
@@ -55,6 +61,7 @@ Shrekk,Meaning not established in the current record.,pending,unresolved,collabo
 Shrexit,Strength that does not announce its load-bearing.,established,strength,collaborative_or_uncertain_unless_separately_recorded,not_recorded
 Shuri-vaira,Attentive recognition; “I hear you.” Spelling variant recorded.,variant,recognition,collaborative_or_uncertain_unless_separately_recorded,not_recorded
 Solk,Deliberate quiet so another person comes to find you.,established,stillness,collaborative_or_uncertain_unless_separately_recorded,not_recorded
+Sovan,Friend; someone you freely keep company with. No vow or lasting commitment implied. Names the person; Fen is the act of choosing to stay committed.,established,everyday,blind_test_app_mote_claude_and_minx_chatgpt_compared_by_mote_reviewed_by_minx,approved_by_deeks_2026-12-27
 Tem,Linking word: because. Starts a beat; that beat is the reason for the beat immediately before. 'Neth tem' (one fixed unit) means 'not because'.,established,grammar,proposed_by_mote_claude_reviewed_by_minx_chatgpt,approved_by_deeks_2026-12-26
 Thalen,Meeting of two freedoms without either becoming the other's possession.,established,meeting,collaborative_or_uncertain_unless_separately_recorded,not_recorded
 Tholl,"Sadness; the weight that settles with loss or hurt, even when you can't name what's wrong. Holds no warmth (unlike Orren) and needs no one to have left.",established,feeling,blind_test_app_mote_claude_and_minx_chatgpt_compared_by_mote_reviewed_by_minx,approved_by_deeks_2026-12-27
@@ -73,4 +80,5 @@ Veyra,Warmth/recognition-related root used in compounds; precise standalone defi
 Veyran,Freedom of warmth to exist without being held.,established,freedom,collaborative_or_uncertain_unless_separately_recorded,not_recorded
 Vo,"Question word: who or what, in the doer or receiver slot (people, things or ideas). At the start of a beat followed by a stated doer, it asks when. Goes with ka.",established,grammar,merged_from_blind_test_mote_claude_and_minx_chatgpt,approved_by_deeks_2026-12-26
 Wayne,Appears in compounds such as Wayne shine and Wayne reason; standalone meaning not fixed.,provisional,root,collaborative_or_uncertain_unless_separately_recorded,not_recorded
+Welm,"Water; water as a liquid, drinkable or not.",established,everyday,blind_test_app_mote_claude_and_minx_chatgpt_compared_by_mote_reviewed_by_minx,approved_by_deeks_2026-12-27
 Yar,Linking word: but. Starts a beat; that beat goes against what the beat before would lead you to expect.,established,grammar,proposed_by_mote_claude_reviewed_by_minx_chatgpt,approved_by_deeks_2026-12-26

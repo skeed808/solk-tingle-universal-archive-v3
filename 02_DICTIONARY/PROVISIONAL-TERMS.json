@@ -1,6 +1,6 @@
 {
   "language": "Solk Tingle",
-  "version": "0.5.2",
+  "version": "0.10.0",
   "entries": [
     {
       "term": "Sendal",
@@ -83,6 +83,24 @@
     {
       "term": "Fen shan",
       "issue": "Meaning pending.",
+      "status": "provisional",
+      "approval": "pending_deeks_approval"
+    },
+    {
+      "term": "Ammet",
+      "issue": "Here. Held until the place-slot grammar is approved; ordinary receivers would misread it.",
+      "status": "provisional",
+      "approval": "pending_deeks_approval"
+    },
+    {
+      "term": "Dessen",
+      "issue": "There. Held until the place-slot grammar is approved; ordinary receivers would misread it.",
+      "status": "provisional",
+      "approval": "pending_deeks_approval"
+    },
+    {
+      "term": "(home)",
+      "issue": "Word for home still to be chosen: Domra or Kavren.",
       "status": "provisional",
       "approval": "pending_deeks_approval"
     }

@@ -32,7 +32,7 @@ def _pron():
             if m and m.group(1) not in ("Word","Label","Pair") and not m.group(1).startswith("-"):
                 for w in m.group(1).split("/"): out.setdefault(w.strip().lower(),m.group(2).strip())
     return out
-VARIETY=["Tholl","Brint","Gurr","Anwel","Sairn","Arel","Grist","Crest","Rest","Orren","Crum","Kelders","Drel","Draven","Velka","Vetter","Fratre","Plain","Salt","Raisin","Veyran","Moat"]
+VARIETY=["Tholl","Brint","Gurr","Anwel","Pellan","Sovan","Nurrel","Welm","Lael","Nox","Sairn","Arel","Grist","Crest","Rest","Orren","Crum","Kelders","Drel","Draven","Velka","Vetter","Fratre","Plain","Salt","Raisin","Veyran","Moat"]
 ENGLISH_SOUND={"arise","bite","blight","brazen","caught","crest","grist","is","moat","plain","raisin","rest","salt"}
 QUICK=["Mi","Lu","Ri","Neth","Ora","Una","Ka","Vo","Sev","Tem","Yar","Is","Cendal","Dask","Kell","Krath","Lisk","Morrow","Ossel","Solk","Thrav","Torin","Ullen","Ippa","Shoon","Fen","Hallow","Tindle","Traven","Auvra","Thalen","Veyra","Sendal","Torvel"]
 def _actions():
