@@ -1,5 +1,15 @@
 # Changelog
 
+## 0.11.0 — Places and "where"
+- Grammar Proposal 12, drafted by Mote (Claude), reviewed by Minx (ChatGPT), approved by Deeks on 27 December 2026.
+- **New word `ad`:** at. `ad` + a noun names the place where the beat happens, after the receiver and before `ka`. A test showed a marker was needed, because a bare place noun reads as a receiver, or as X is Y after `is`.
+- **Full order:** link, question word, time, doer, neth, action, receiver, place, ka.
+- **"Where" = `ad vo`.** `vo` may now fill the place slot after `ad`; it gains no new meaning.
+- **Short answers to "where"** must keep the place phrase.
+- **Place names** follow `ad` unchanged. **Times of day** stay out of the place slot.
+- **Ammet (here) and Dessen (there)** are now established, always used with `ad`.
+- `ad` joins the small words and can't be doubled. Its sound stays provisional until a voice check.
+
 ## 0.10.1 — Home
 - **New word Domra** (DOM-ruh): home, the place someone lives or treats as their base, shared or alone. Coined from Latin *domus*, matching Nox. Chosen by Deeks on 27 December 2026 over "Kavren", which began with the same sound as `ka` and was close to Traven.
 

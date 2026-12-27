@@ -115,13 +115,13 @@ The full lexicon contains many additional entries, including compounds and expre
 
 Solk Tingle has an expanding vocabulary and a developing language specification.
 
-A first working grammar was approved in v0.4, refined in v0.5 and expanded in v0.6. It covers word order, I/you/he/she/they, past and future, "not", questions, yes and no, "X is Y", doubling for intensity, group units, question words (who, what, when, why, added in v0.7), because and but (added in v0.8), words for sadness, fear, anger and missing someone (added in v0.9), first everyday words such as family, friend, food, water, day and night (added in v0.10), and a fixed list of action words. See `03_LANGUAGE/GRAMMAR.md`.
+A first working grammar was approved in v0.4, refined in v0.5 and expanded in v0.6. It covers word order, I/you/he/she/they, past and future, "not", questions, yes and no, "X is Y", doubling for intensity, group units, question words (who, what, when, why, added in v0.7), because and but (added in v0.8), words for sadness, fear, anger and missing someone (added in v0.9), first everyday words such as family, friend, food, water, day and night (added in v0.10), places and "where" (added in v0.11), and a fixed list of action words. See `03_LANGUAGE/GRAMMAR.md`.
 
 Questions still being explored include:
 
 - Possession ("my" and "your"). Only a provisional, writing-only "associated with" form exists.
 - Plurals, numbers, and groups larger than three.
-- A word for "so", and a way to ask "where" (there are no place words yet).
+- A word for "so", and a way to say times of day ("at night").
 - Doing something to yourself, and telling "finished" from "ongoing".
 - How the newest words sound: the words added in v0.7 to v0.9 are provisional until a voice check.
 

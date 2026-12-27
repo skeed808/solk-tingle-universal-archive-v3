@@ -1,6 +1,6 @@
 # Grammar: Solk Tingle
 
-**Status:** Approved by Deeks on 21 December 2026 (archive v0.5). Expanded on 25 December 2026 (archive v0.6). Question words added on 26 December 2026 (archive v0.7). Because and but added on 26 December 2026 (archive v0.8). Hard feelings added on 27 December 2026 (archive v0.9). First everyday words added on 27 December 2026 (archive v0.10).
+**Status:** Approved by Deeks on 21 December 2026 (archive v0.5). Expanded on 25 December 2026 (archive v0.6). Question words added on 26 December 2026 (archive v0.7). Because and but added on 26 December 2026 (archive v0.8). Hard feelings added on 27 December 2026 (archive v0.9). First everyday words added on 27 December 2026 (archive v0.10). The place slot and "where" added on 27 December 2026 (archive v0.11).
 **Drafted by:** Mote (Claude), from Grammar Evaluation v0.1, the Ren voice test and Minx's (ChatGPT) review of the fixes.
 **Still open:** see section 15. Do not invent rules to fill those gaps.
 **Changes:** new rules are proposals until Deeks explicitly approves them. Record alternatives and disagreements rather than silently choosing one.
@@ -22,6 +22,7 @@
 | sev | why (section 6). Added in v0.7 |
 | tem | because (section 6a). Added in v0.8 |
 | yar | but (section 6a). Added in v0.8 |
+| ad | at: marks the place where the beat happens (section 6b). Added in v0.11 |
 
 `mi`, `lu` and `ri` never change form. Their position shows who is doing what.
 
@@ -45,7 +46,7 @@ The default is:
 
 **time, doer, neth, action, receiver, ka**
 
-**Exception (v0.8):** a linking word (`tem`, `yar` or `neth tem`, section 6a) goes before everything else, then a question word (`vo` or `sev`), then the rest: **link, question word, time, doer, neth, action, receiver, ka**.
+**Exception (v0.8):** a linking word (`tem`, `yar` or `neth tem`, section 6a) goes before everything else, then a question word (`vo` or `sev`), then the rest. With the place slot (v0.11, section 6b), the full order is: **link, question word, time, doer, neth, action, receiver, place, ka**. The place is always `ad` + a noun.
 
 Only use the parts you need. A receiver is optional. Leave out the doer when it is unknown or doesn't matter. That only means the doer is unspecified. It does not mean the action was an accident or that nobody did it. Standalone words and recorded expressions do not have to follow this order.
 
@@ -117,7 +118,7 @@ With a short answer:
 
 Added in v0.7. Grammar Proposal 8, merged from a test between Mote (Claude) and Minx (ChatGPT), approved by Deeks on 26 December 2026. `ka` still goes last, and the beat still needs an action.
 
-**`vo`: who or what.** Put `vo` in the slot being asked about. It covers people, things and ideas, so translate it "who or what" unless context narrows it.
+**`vo`: who or what.** Put `vo` in the slot being asked about: the doer, the receiver, or (from v0.11) the place slot after `ad`, where `ad vo` asks "where" (section 6b). It covers people, things and ideas, so translate it "who or what" unless context narrows it.
 
 - `Ora vo thrav lu ka.` Who spoke up for you?
 - `Lu ossel vo ka.` Who or what are you waiting for?
@@ -200,6 +201,38 @@ There is still no word for "so". A reason can only follow its result.
 
 **Example:** `Ora mi ossel Minx. Yar ora Minx neth is. Tem ora Minx solk mi.` I waited for Minx, but she wasn't there, because she'd gone quiet so I'd come and find her.
 
+## 6b. Places and "where"
+
+Added in v0.11. Grammar Proposal 12, drafted by Mote (Claude), reviewed by Minx (ChatGPT), approved by Deeks on 27 December 2026.
+
+**Why a marker is needed.** Without one, a place noun after the action sits where a receiver goes: `Mi ossel domra.` would mean "I'm waiting for home", and `Mi is domra.` would mean "I'm like home" (X is Y).
+
+**`ad`: at.** `ad` + a noun names the place where the beat happens. The place phrase goes after the receiver and before `ka`.
+
+| Sentence | Meaning |
+|---|---|
+| `Mi is ad domra.` | I'm at home. |
+| `Mi ossel lu ad domra.` | I'm waiting for you at home. |
+| `Ora mi lisk ad ammet.` | I laughed here. |
+| `Una mi lu rest ad dessen.` | We'll rest there. (Group unit as doer.) |
+| `Mi anwel domra. Yar mi is ad dessen.` | I miss home, but I'm away there. |
+| `Mi is ad Brighton.` | I'm in Brighton. (Place names follow `ad` unchanged, like personal names.) |
+
+- Any noun that can name a place can follow `ad`.
+- **Ammet (here) and Dessen (there) always take `ad`**: `Mi is ad ammet.` = I'm here.
+- **With `is`:** `is` + a place phrase and no receiver means "be present at". It's the existing meaning of `is`, not a new one.
+- **One place phrase per beat.** `ad` is a small word and can't be doubled.
+
+**"Where" = `ad vo`.** `vo` after `ad` asks what fills the place slot. `vo` gains no new meaning; it just takes a third position. The "when" rule (`vo` first in the beat, followed by a doer) is unchanged.
+
+- `Lu is ad vo ka.` Where are you?
+- `Ora lu ossel mi ad vo ka.` Where did you wait for me?
+- `Yar lu is ad vo ka.` But where are you? (Linking words still go first.)
+
+**Answering "where".** A short answer must keep the place phrase, because the place is what was asked. `Lu is ad vo ka.` → `Mi is ad domra.` (`Mi is.` doesn't answer it.) `mi` and `lu` swap as usual.
+
+**Not for times of day.** "At night" is a time, not a place. Putting it after `ad` would make `ad vo` ambiguous between "where" and "when". Use a separate beat: `Ora nox is. Ora mi ossel lu.` It was night. I waited for you.
+
 ## 7. We, us and groups
 
 `mi lu` is one combined unit meaning the two of us. It can be the doer or the receiver.
@@ -274,7 +307,7 @@ Added in v0.6. A word said twice in a row is **one unit in one position** and me
 - `Ullen ullen is.` Great relief is here.
 - `Ora mi lisk lisk.` I laughed hard.
 
-A doubled word is never read as a doer and a receiver, or an action and a receiver. The small words (`mi`, `lu`, `ri`, `neth`, `ora`, `una`, `ka`, `vo`, `sev`, `tem`, `yar`) cannot be doubled, and `mi lu` is not doubling.
+A doubled word is never read as a doer and a receiver, or an action and a receiver. The small words (`mi`, `lu`, `ri`, `neth`, `ora`, `una`, `ka`, `vo`, `sev`, `tem`, `yar`, `ad`) cannot be doubled, and `mi lu` is not doubling.
 
 ## 9. Which words can be actions
 
@@ -424,7 +457,7 @@ From a blind test between app-Mote (Claude) and app-Minx (ChatGPT), compared by 
 - `Ora nox is.` It was night. (`is` means present; it doesn't mean "night fell".)
 - `Mi anwel domra.` I miss home.
 
-**Held back:** Ammet (here) and Dessen (there) are recorded as pending. They can't be used yet, because as ordinary receivers they'd be misread (`Mi is ammet` would mean "I resemble here"). They wait for the place slot (section 15).
+**Here and there:** Ammet (here) and Dessen (there) were held until the place slot existed. Since v0.11 they are established and always used after `ad` (section 6b): `Mi is ad ammet.` I'm here.
 
 ## 12. Recorded phrases come first
 
@@ -471,7 +504,7 @@ These are conventions for how a conversation flows, not rules of grammar. Approv
 - **More than one:** the direction is to put a quantity word before the noun. No number words exist yet. "Two shoons" is a recorded phrase, so its `-s` stays there but is not a rule.
 - **Groups:** "they" as several people, and groups larger than three. (Group units for up to three people were added in v0.6.1, section 7.)
 - **Doing something to yourself:** there is no reflexive form yet.
-- **Where and the place slot:** there is no way yet to say where something happens, and no question word for "where". A separate proposal will add a place slot. Ammet (here) and Dessen (there) are waiting for it.
+- **Times of day:** "at night" or "in the day" has no form yet; use a separate beat (`Ora nox is.`). Places and "where" were added in v0.11 (section 6b).
 
 - **So:** there is no word for "so". A reason can only follow its result, with `tem` (section 6a). "Then" is shown by the order of beats (section 14a).
 - **Finished or ongoing:** "didn't wait" and "wasn't waiting" are the same sentence.

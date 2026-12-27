@@ -20,3 +20,4 @@ The archive uses numbered working releases. Canonical vocabulary and compound da
 | 0.8 | Linking words `tem` (because) and `yar` (but), and `neth tem`; Quick Start wording fix (0.8.1) |
 | 0.9 | Hard feelings: Tholl, Brint, Gurr and Anwel; documentation consistency fixes (0.9.1); licensing decided (0.9.2) |
 | 0.10 | First everyday words: Pellan, Sovan, Nurrel, Welm, Lael and Nox; Ammet and Dessen held for the place slot; Domra for home (0.10.1) |
+| 0.11 | The place slot: `ad` (at) and `ad vo` (where); Ammet and Dessen established |

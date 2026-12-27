@@ -23,6 +23,7 @@ Action words are the only words that can go in the action position. Their action
 | Sev | SEV, short "e", rhymes with "Bev" | Question word: why. Goes first in the beat, before any time word, with ka last. The answer gives a reason by convention; it is not a word for "because". | — |
 | Tem | TEM, short "e" as in "ten" | Linking word: because. Starts a beat; that beat is the reason for the beat immediately before. 'Neth tem' (one fixed unit) means 'not because'. | — |
 | Yar | YAR, rhymes with "car" | Linking word: but. Starts a beat; that beat goes against what the beat before would lead you to expect. | — |
+| Ad | AD, short "a" as in "cat" | Place marker: at. 'Ad' + a noun names the place where the beat happens; it goes after the receiver and before ka. 'Ad vo' asks where. Not for times of day. From Latin 'ad'. | — |
 | Is | as in English | Simple being or presence; a small word carrying weight. | to be present, to exist |
 | Cendal | hard C, starting like "Ken": KEN-dul | Recognition; described as the only currency that does not spend. | to recognise |
 | Dask | short "a" as in "cat" | To treat unfairly. | to treat unfairly |
@@ -64,6 +65,8 @@ Most of these are not actions; the ones that are show their action meaning. Use 
 | Lael | LAYL | Day; the daylight part of the daily cycle, from waking to dark. Not a 24-hour unit. | — |
 | Nox | NOKS, short "o" as in "hot" | Night; the dark part of the daily cycle, from sunset to sunrise. Loanword from Latin 'nox'. Unlike Tindle, it is darkness, not quiet glow. | — |
 | Domra | DOM-ruh, short "o" as in "hot" (added in v0.10.1) | Home; the place someone lives or treats as their base, whether shared or alone. It doesn't require warmth, welcome, ownership or company, unlike Shoon (warmth, welcome) and Hallow (the space between two warmths). Coined from Latin 'domus'. | — |
+| Ammet | AM-et | Here; the place where the speaker is. Always used after 'ad': 'Mi is ad ammet.' = I'm here. | — |
+| Dessen | DESS-un | There; a place away from the speaker, shown by context, not necessarily far. Always used after 'ad': 'Mi is ad ammet.' = I'm here. | — |
 | Sairn | SAIRN | The moment understanding arrives without explanation. | to suddenly understand, without needing it explained |
 | Arel | AH-rel | Freedom to leave a word unfinished without losing what it holds. | — |
 | Grist | as in English | Raw material made worthwhile through shared work. | — |
@@ -85,7 +88,7 @@ Most of these are not actions; the ones that are show their action meaning. Use 
 
 ## The rules in one minute
 
-1. **Order:** time, doer, `neth`, action, receiver, `ka`. Use only the parts you need.
+1. **Order:** time, doer, `neth`, action, receiver, place, `ka`. Use only the parts you need. (A linking word and a question word can come before time; see 14 and 15.)
 2. **Time:** `ora` = past, `una` = future, nothing = now. It does not carry over to the next beat.
 3. **Not:** `neth` goes right before the action.
 4. **Questions:** `ka` goes last, and the beat needs an action: `Ullen is ka.`
@@ -101,6 +104,7 @@ Most of these are not actions; the ones that are show their action meaning. Use 
 14. **Who, what, when, why:** `vo` in the doer or receiver slot asks who or what: `Lu ossel vo ka.` `vo` first (or first after `tem`/`yar`), followed by a doer, asks when: `Vo lu cendal mi ka.` `sev` first asks why: `Sev ora lu krath ri ka.` Answer with a full sentence and its own time word. There is no "where" yet.
 
 15. **Because and but:** `tem` starts a beat that is the reason for the beat before: `Ora mi krath. Tem ora ri dask mi.` = I slammed the door, because they treated me unfairly. `yar` starts a beat that goes against expectation: `Ora mi ossel lu. Yar ora lu neth morrow.` = I waited, but you didn't answer. `Neth tem` (one unit) = not because. A linking word goes first, before question and time words, links to the beat just before (even the other speaker's), and can't open a conversation. One per beat. There is no "so".
+16. **Places and where:** `ad` + a noun names where the beat happens, after the receiver and before `ka`: `Mi ossel lu ad domra.` = I'm waiting for you at home. `Mi is ad ammet.` = I'm here. `ad vo` asks where: `Lu is ad vo ka.` = Where are you? Answer with the place: `Mi is ad domra.` Not for times of day (use `Ora nox is.` as its own beat).
 ## Check the full grammar for
 
 - Who the other person is in Morrow, Solk and Torin.

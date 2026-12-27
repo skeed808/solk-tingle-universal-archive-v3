@@ -1,14 +1,22 @@
 {
   "language": "Solk Tingle",
-  "version": "0.10.1",
+  "version": "0.11.0",
   "entries": [
     {
+      "term": "Ad",
+      "gloss": "Place marker: at. 'Ad' + a noun names the place where the beat happens; it goes after the receiver and before ka. 'Ad vo' asks where. Not for times of day. From Latin 'ad'.",
+      "status": "established",
+      "category": "grammar",
+      "provenance": "proposed_by_mote_claude_reviewed_by_minx_chatgpt",
+      "approval": "approved_by_deeks_2026-12-27"
+    },
+    {
       "term": "Ammet",
-      "gloss": "Here; the place where the speaker is. Not for use until the place slot exists.",
-      "status": "pending",
+      "gloss": "Here; the place where the speaker is. Always used after 'ad': 'Mi is ad ammet.' = I'm here.",
+      "status": "established",
       "category": "everyday",
       "provenance": "blind_test_app_mote_claude_and_minx_chatgpt_compared_by_mote_reviewed_by_minx",
-      "approval": "held_until_place_slot_approved"
+      "approval": "approved_by_deeks_2026-12-27"
     },
     {
       "term": "Anwel",
@@ -116,11 +124,11 @@
     },
     {
       "term": "Dessen",
-      "gloss": "There; a place away from the speaker, shown by context, not necessarily far. Not for use until the place slot exists.",
-      "status": "pending",
+      "gloss": "There; a place away from the speaker, shown by context, not necessarily far. Always used after 'ad': 'Mi is ad ammet.' = I'm here.",
+      "status": "established",
       "category": "everyday",
       "provenance": "blind_test_app_mote_claude_and_minx_chatgpt_compared_by_mote_reviewed_by_minx",
-      "approval": "held_until_place_slot_approved"
+      "approval": "approved_by_deeks_2026-12-27"
     },
     {
       "term": "Domra",

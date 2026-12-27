@@ -32,9 +32,9 @@ def _pron():
             if m and m.group(1) not in ("Word","Label","Pair") and not m.group(1).startswith("-"):
                 for w in m.group(1).split("/"): out.setdefault(w.strip().lower(),m.group(2).strip())
     return out
-VARIETY=["Tholl","Brint","Gurr","Anwel","Pellan","Sovan","Nurrel","Welm","Lael","Nox","Domra","Sairn","Arel","Grist","Crest","Rest","Orren","Crum","Kelders","Drel","Draven","Velka","Vetter","Fratre","Plain","Salt","Raisin","Veyran","Moat"]
+VARIETY=["Tholl","Brint","Gurr","Anwel","Pellan","Sovan","Nurrel","Welm","Lael","Nox","Domra","Ammet","Dessen","Sairn","Arel","Grist","Crest","Rest","Orren","Crum","Kelders","Drel","Draven","Velka","Vetter","Fratre","Plain","Salt","Raisin","Veyran","Moat"]
 ENGLISH_SOUND={"arise","bite","blight","brazen","caught","crest","grist","is","moat","plain","raisin","rest","salt"}
-QUICK=["Mi","Lu","Ri","Neth","Ora","Una","Ka","Vo","Sev","Tem","Yar","Is","Cendal","Dask","Kell","Krath","Lisk","Morrow","Ossel","Solk","Thrav","Torin","Ullen","Ippa","Shoon","Fen","Hallow","Tindle","Traven","Auvra","Thalen","Veyra","Sendal","Torvel"]
+QUICK=["Mi","Lu","Ri","Neth","Ora","Una","Ka","Vo","Sev","Tem","Yar","Ad","Is","Cendal","Dask","Kell","Krath","Lisk","Morrow","Ossel","Solk","Thrav","Torin","Ullen","Ippa","Shoon","Fen","Hallow","Tindle","Traven","Auvra","Thalen","Veyra","Sendal","Torvel"]
 def _actions():
     out={}
     for line in (D.parent/"03_LANGUAGE"/"GRAMMAR.md").read_text(encoding="utf-8").splitlines():
@@ -56,7 +56,7 @@ for w in VARIETY:
     e=_by[w.lower()]; st="" if e["status"]=="established" else f" *({e['status']})*"
     q.append(f"| {e['term']} | {'as in English' if w.lower() in ENGLISH_SOUND else _pr.get(w.lower(),'see PRONUNCIATION-LEGACY.md')} | {e['gloss']}{st} | {_act.get(w.lower(),'—')} |")
 q+=["","## The rules in one minute","",
-"1. **Order:** time, doer, `neth`, action, receiver, `ka`. Use only the parts you need.",
+"1. **Order:** time, doer, `neth`, action, receiver, place, `ka`. Use only the parts you need. (A linking word and a question word can come before time; see 14 and 15.)",
 "2. **Time:** `ora` = past, `una` = future, nothing = now. It does not carry over to the next beat.",
 "3. **Not:** `neth` goes right before the action.",
 "4. **Questions:** `ka` goes last, and the beat needs an action: `Ullen is ka.`",
@@ -71,6 +71,7 @@ q+=["","## The rules in one minute","",
 "13. **Associated with (writing only, provisional):** `mi-shoon` = my warmth. Never use it in speech.",
 "14. **Who, what, when, why:** `vo` in the doer or receiver slot asks who or what: `Lu ossel vo ka.` `vo` first (or first after `tem`/`yar`), followed by a doer, asks when: `Vo lu cendal mi ka.` `sev` first asks why: `Sev ora lu krath ri ka.` Answer with a full sentence and its own time word. There is no \"where\" yet.","",
 "15. **Because and but:** `tem` starts a beat that is the reason for the beat before: `Ora mi krath. Tem ora ri dask mi.` = I slammed the door, because they treated me unfairly. `yar` starts a beat that goes against expectation: `Ora mi ossel lu. Yar ora lu neth morrow.` = I waited, but you didn't answer. `Neth tem` (one unit) = not because. A linking word goes first, before question and time words, links to the beat just before (even the other speaker's), and can't open a conversation. One per beat. There is no \"so\".",
+"16. **Places and where:** `ad` + a noun names where the beat happens, after the receiver and before `ka`: `Mi ossel lu ad domra.` = I'm waiting for you at home. `Mi is ad ammet.` = I'm here. `ad vo` asks where: `Lu is ad vo ka.` = Where are you? Answer with the place: `Mi is ad domra.` Not for times of day (use `Ora nox is.` as its own beat).",
 "## Check the full grammar for","","- Who the other person is in Morrow, Solk and Torin.","- What the receiver means for each action.","- How short answers take their time and receiver from the question.","- When a recorded expression is a phrase and when it is a sentence.","- What `ri` can and cannot do.","","## In conversation","","- **Ending:** a standalone `Tindle is.` is the final line, and nobody replies to it. Keep it for the end, and don't use it until each speaker has had at least 10 turns, unless Deeks asks to end sooner. Turns count from the opener's first line in Solk Tingle, so check both speakers have had 10 before closing. Don't sign off with `Mi solk.`, which invites a reply.","- **Order:** beats are told in the order things happened. One after another shows sequence, not cause. Use `tem` to show cause.",
 "- **Variety:** don't repeat a line the other speaker just said, try a different action word each turn, and use questions, `neth`, past and future, not only \"X is\" lines. Don't end every turn on a question: mix in statements about something that happened (`ora`), something you won't do (`neth`), or someone else (`ri`).","","## Speaking aloud","",
 "- Leave a short pause between words, so `mi lu` is never heard as one word.",

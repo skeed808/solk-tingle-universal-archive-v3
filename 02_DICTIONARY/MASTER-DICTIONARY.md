@@ -2,11 +2,19 @@
 
 > Generated from `A-Z-LEXICON.json`. Edit the JSON source, then regenerate this file.
 
-## Ammet *
+## Ad
 
-Here; the place where the speaker is. Not for use until the place slot exists.
+Place marker: at. 'Ad' + a noun names the place where the beat happens; it goes after the receiver and before ka. 'Ad vo' asks where. Not for times of day. From Latin 'ad'.
 
-- Status: `pending`
+- Status: `established`
+- Category: `grammar`
+- Provenance: `proposed_by_mote_claude_reviewed_by_minx_chatgpt`
+
+## Ammet
+
+Here; the place where the speaker is. Always used after 'ad': 'Mi is ad ammet.' = I'm here.
+
+- Status: `established`
 - Category: `everyday`
 - Provenance: `blind_test_app_mote_claude_and_minx_chatgpt_compared_by_mote_reviewed_by_minx`
 
@@ -114,11 +122,11 @@ To treat unfairly.
 - Category: `action`
 - Provenance: `proposed_by_mote_claude_reviewed_by_minx_chatgpt`
 
-## Dessen *
+## Dessen
 
-There; a place away from the speaker, shown by context, not necessarily far. Not for use until the place slot exists.
+There; a place away from the speaker, shown by context, not necessarily far. Always used after 'ad': 'Mi is ad ammet.' = I'm here.
 
-- Status: `pending`
+- Status: `established`
 - Category: `everyday`
 - Provenance: `blind_test_app_mote_claude_and_minx_chatgpt_compared_by_mote_reviewed_by_minx`
 

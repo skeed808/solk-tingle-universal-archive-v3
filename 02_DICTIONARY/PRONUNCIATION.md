@@ -68,8 +68,14 @@ Yar was chosen over "ash", which was too close to `is` when spoken.
 | Lael | LAYL |
 | Nox | NOKS, short "o" as in "hot" |
 | Domra | DOM-ruh, short "o" as in "hot" (added in v0.10.1) |
-| Ammet | AM-et (held until the place slot exists) |
-| Dessen | DESS-un (held until the place slot exists) |
+| Ammet | AM-et |
+| Dessen | DESS-un |
+
+## Added in v0.11 (provisional until a voice check)
+
+| Word | Say it |
+|---|---|
+| Ad | AD, short "a" as in "cat" |
 
 **Check in the voice test:** Pellan against Kell, Sovan against Solk, Nurrel against Gurr, Ammet against Anwel, and Dessen against Dask.
 
